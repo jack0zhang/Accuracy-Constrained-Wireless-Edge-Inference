@@ -16,7 +16,6 @@ python evaluate.py
 python plot.py
 ```
 
-All scripts can be executed on a standard CPU without requiring a GPU.
 
 ## Data
 
