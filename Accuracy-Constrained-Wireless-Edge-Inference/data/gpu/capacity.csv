@@ -1,0 +1,577 @@
+model_id,short_name,display_name,slot_duration_ms,execution_mode,latency_source,capacity_statistic,service_guard_ms,effective_budget_ms,capacity_tasks_per_slot,capacity_tasks_per_s,best_sequence,num_microbatches,latency_at_cap_ms,verification_stage
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,mean,0.0,10.0,111,11100.0,[111],1,9.8598,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,mean,0.0,10.0,39,3900.0,[39],1,9.8621,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,mean,0.0,10.0,11,1100.0,[11],1,9.697,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,mean,0.0,10.0,1,100.0,[1],1,7.7039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,mean,0.5,9.5,107,10700.0,[107],1,9.4366,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,mean,0.5,9.5,36,3600.0,[36],1,9.3433,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,mean,0.5,9.5,10,1000.0,[10],1,8.9817,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,mean,0.5,9.5,1,100.0,[1],1,7.7039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,mean,1.0,9.0,103,10300.0,[103],1,8.9984,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,mean,1.0,9.0,34,3400.0,[34],1,8.8448,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,mean,1.0,9.0,10,1000.0,[10],1,8.9817,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,mean,1.0,9.0,1,100.0,[1],1,7.7039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,p95,0.0,10.0,108,10800.0,[108],1,9.974,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,p95,0.0,10.0,36,3600.0,[36],1,9.6637,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,p95,0.0,10.0,10,1000.0,[10],1,9.2899,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,p95,0.0,10.0,1,100.0,[1],1,8.1992,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,p95,0.5,9.5,104,10400.0,[104],1,9.4803,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,p95,0.5,9.5,35,3500.0,[35],1,9.3742,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,p95,0.5,9.5,10,1000.0,[10],1,9.2899,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,p95,0.5,9.5,1,100.0,[1],1,8.1992,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,p95,1.0,9.0,96,9600.0,[96],1,8.8848,coarse
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,p95,1.0,9.0,24,2400.0,[24],1,7.1307,coarse
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,p95,1.0,9.0,8,800.0,[8],1,8.4161,coarse
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,p95,1.0,9.0,1,100.0,[1],1,8.1992,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,p99,0.0,10.0,105,10500.0,[105],1,9.7046,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,p99,0.0,10.0,36,3600.0,[36],1,9.7261,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,p99,0.0,10.0,10,1000.0,[10],1,9.3398,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,p99,0.0,10.0,1,100.0,[1],1,9.8625,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,p99,0.5,9.5,102,10200.0,[102],1,9.3534,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,p99,0.5,9.5,34,3400.0,[34],1,9.2539,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,p99,0.5,9.5,10,1000.0,[10],1,9.3398,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,p99,0.5,9.5,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,single_batch,gpu_event,p99,1.0,9.0,94,9400.0,[94],1,8.5806,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,gpu_event,p99,1.0,9.0,24,2400.0,[24],1,7.2119,coarse
+dinov2_large,large,DINOv2-Large,10.0,single_batch,gpu_event,p99,1.0,9.0,8,800.0,[8],1,8.5948,coarse
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,gpu_event,p99,1.0,9.0,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,mean,0.0,10.0,111,11100.0,[111],1,9.906,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,mean,0.0,10.0,39,3900.0,[39],1,9.9023,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,mean,0.0,10.0,11,1100.0,[11],1,9.8631,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,mean,0.0,10.0,1,100.0,[1],1,7.8167,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,mean,0.5,9.5,107,10700.0,[107],1,9.48,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,mean,0.5,9.5,36,3600.0,[36],1,9.3877,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,mean,0.5,9.5,10,1000.0,[10],1,9.0219,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,mean,0.5,9.5,1,100.0,[1],1,7.8167,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,mean,1.0,9.0,102,10200.0,[102],1,8.8848,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,mean,1.0,9.0,34,3400.0,[34],1,8.8916,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,mean,1.0,9.0,9,900.0,[9],1,8.6963,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,mean,1.0,9.0,1,100.0,[1],1,7.8167,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,p95,0.0,10.0,107,10700.0,[107],1,9.8538,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,p95,0.0,10.0,36,3600.0,[36],1,9.7071,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,p95,0.0,10.0,10,1000.0,[10],1,9.33,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,p95,0.0,10.0,1,100.0,[1],1,8.3768,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,p95,0.5,9.5,103,10300.0,[103],1,9.4849,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,p95,0.5,9.5,35,3500.0,[35],1,9.4109,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,p95,0.5,9.5,10,1000.0,[10],1,9.33,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,p95,0.5,9.5,1,100.0,[1],1,8.3768,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,p95,1.0,9.0,96,9600.0,[96],1,8.9303,coarse
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,p95,1.0,9.0,24,2400.0,[24],1,7.1664,coarse
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,p95,1.0,9.0,8,800.0,[8],1,8.4572,coarse
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,p95,1.0,9.0,1,100.0,[1],1,8.3768,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,p99,0.0,10.0,105,10500.0,[105],1,9.7746,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,p99,0.0,10.0,36,3600.0,[36],1,9.7882,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,p99,0.0,10.0,10,1000.0,[10],1,9.3777,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,p99,0.0,10.0,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,p99,0.5,9.5,102,10200.0,[102],1,9.3846,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,p99,0.5,9.5,34,3400.0,[34],1,9.29,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,p99,0.5,9.5,10,1000.0,[10],1,9.3777,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,p99,0.5,9.5,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,single_batch,host_wall_clock,p99,1.0,9.0,94,9400.0,[94],1,8.6356,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,single_batch,host_wall_clock,p99,1.0,9.0,24,2400.0,[24],1,7.2562,coarse
+dinov2_large,large,DINOv2-Large,10.0,single_batch,host_wall_clock,p99,1.0,9.0,8,800.0,[8],1,8.6346,coarse
+dinov2_giant,giant,DINOv2-Giant,10.0,single_batch,host_wall_clock,p99,1.0,9.0,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,mean,0.0,10.0,111,11100.0,[111],1,9.8598,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,mean,0.0,10.0,39,3900.0,[39],1,9.7005,verified_high_repeat
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,mean,0.0,10.0,11,1100.0,[11],1,9.697,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,mean,0.0,10.0,1,100.0,[1],1,7.7039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,mean,0.5,9.5,107,10700.0,[107],1,9.4366,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,mean,0.5,9.5,36,3600.0,[36],1,9.3433,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,mean,0.5,9.5,10,1000.0,[10],1,8.9817,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,mean,0.5,9.5,1,100.0,[1],1,7.7039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,mean,1.0,9.0,103,10300.0,[103],1,8.9984,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,mean,1.0,9.0,34,3400.0,[34],1,8.8448,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,mean,1.0,9.0,10,1000.0,[10],1,8.9817,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,mean,1.0,9.0,1,100.0,[1],1,7.7039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,p95,0.0,10.0,108,10800.0,[108],1,9.8815,verified_high_repeat
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,p95,0.0,10.0,36,3600.0,[36],1,9.6637,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,p95,0.0,10.0,10,1000.0,[10],1,9.2899,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,p95,0.0,10.0,1,100.0,[1],1,8.1992,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,p95,0.5,9.5,104,10400.0,[104],1,9.4803,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,p95,0.5,9.5,35,3500.0,[35],1,9.3742,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,p95,0.5,9.5,10,1000.0,[10],1,9.2899,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,p95,0.5,9.5,1,100.0,[1],1,8.1992,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,p95,1.0,9.0,96,9600.0,[96],1,8.615,verified_high_repeat
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,p95,1.0,9.0,24,2400.0,[24],1,7.1307,coarse
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,p95,1.0,9.0,8,800.0,[8],1,8.3547,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,p95,1.0,9.0,1,100.0,[1],1,8.1992,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,p99,0.0,10.0,105,10500.0,[105],1,9.7046,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,p99,0.0,10.0,36,3600.0,[36],1,9.7261,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,p99,0.0,10.0,10,1000.0,[10],1,9.3398,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,p99,0.0,10.0,1,100.0,[1],1,9.8625,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,p99,0.5,9.5,102,10200.0,[102],1,9.3534,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,p99,0.5,9.5,34,3400.0,[34],1,9.2539,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,p99,0.5,9.5,10,1000.0,[10],1,9.3398,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,p99,0.5,9.5,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,gpu_event,p99,1.0,9.0,96,9600.0,[96],1,8.7194,verified_high_repeat
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,gpu_event,p99,1.0,9.0,24,2400.0,[24],1,7.2119,coarse
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,gpu_event,p99,1.0,9.0,8,800.0,[8],1,8.4419,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,gpu_event,p99,1.0,9.0,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,mean,0.0,10.0,111,11100.0,[111],1,9.906,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,mean,0.0,10.0,39,3900.0,[39],1,9.7455,verified_high_repeat
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,mean,0.0,10.0,11,1100.0,[11],1,9.8631,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,mean,0.0,10.0,1,100.0,[1],1,7.8167,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,mean,0.5,9.5,107,10700.0,[107],1,9.48,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,mean,0.5,9.5,36,3600.0,[36],1,9.3877,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,mean,0.5,9.5,10,1000.0,[10],1,9.0219,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,mean,0.5,9.5,1,100.0,[1],1,7.8167,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,mean,1.0,9.0,102,10200.0,[102],1,8.8848,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,mean,1.0,9.0,34,3400.0,[34],1,8.8916,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,mean,1.0,9.0,9,900.0,[9],1,8.6963,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,mean,1.0,9.0,1,100.0,[1],1,7.8167,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,p95,0.0,10.0,108,10800.0,[108],1,9.9261,verified_high_repeat
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,p95,0.0,10.0,36,3600.0,[36],1,9.7071,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,p95,0.0,10.0,10,1000.0,[10],1,9.33,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,p95,0.0,10.0,1,100.0,[1],1,8.3768,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,p95,0.5,9.5,103,10300.0,[103],1,9.4849,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,p95,0.5,9.5,35,3500.0,[35],1,9.4109,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,p95,0.5,9.5,10,1000.0,[10],1,9.33,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,p95,0.5,9.5,1,100.0,[1],1,8.3768,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,p95,1.0,9.0,96,9600.0,[96],1,8.6594,verified_high_repeat
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,p95,1.0,9.0,24,2400.0,[24],1,7.1664,coarse
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,p95,1.0,9.0,8,800.0,[8],1,8.3946,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,p95,1.0,9.0,1,100.0,[1],1,8.3768,verified_high_repeat
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,p99,0.0,10.0,105,10500.0,[105],1,9.7746,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,p99,0.0,10.0,36,3600.0,[36],1,9.7882,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,p99,0.0,10.0,10,1000.0,[10],1,9.3777,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,p99,0.0,10.0,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,p99,0.5,9.5,102,10200.0,[102],1,9.3846,boundary_refine
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,p99,0.5,9.5,34,3400.0,[34],1,9.29,boundary_refine
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,p99,0.5,9.5,10,1000.0,[10],1,9.3777,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,p99,0.5,9.5,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,10.0,multi_microbatch,host_wall_clock,p99,1.0,9.0,96,9600.0,[96],1,8.7675,verified_high_repeat
+dinov2_base,base,DINOv2-Base,10.0,multi_microbatch,host_wall_clock,p99,1.0,9.0,24,2400.0,[24],1,7.2562,coarse
+dinov2_large,large,DINOv2-Large,10.0,multi_microbatch,host_wall_clock,p99,1.0,9.0,8,800.0,[8],1,8.4878,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,10.0,multi_microbatch,host_wall_clock,p99,1.0,9.0,0,0.0,[],0,,none
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,mean,0.0,20.0,180,9000.0,[180],1,19.9845,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,mean,0.0,20.0,72,3600.0,[72],1,19.9384,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,mean,0.0,20.0,23,1150.0,[23],1,18.5488,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,mean,0.0,20.0,5,250.0,[5],1,17.8117,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,mean,0.5,19.5,176,8800.0,[176],1,19.3808,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,mean,0.5,19.5,69,3450.0,[69],1,19.0704,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,mean,0.5,19.5,23,1150.0,[23],1,18.5488,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,mean,0.5,19.5,5,250.0,[5],1,17.8117,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,mean,1.0,19.0,173,8650.0,[173],1,18.8915,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,mean,1.0,19.0,68,3400.0,[68],1,18.8781,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,mean,1.0,19.0,23,1150.0,[23],1,18.5488,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,mean,1.0,19.0,5,250.0,[5],1,17.8117,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,p95,0.0,20.0,176,8800.0,[176],1,19.8903,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,p95,0.0,20.0,69,3450.0,[69],1,19.5055,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,p95,0.0,20.0,23,1150.0,[23],1,19.3454,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,p95,0.0,20.0,5,250.0,[5],1,19.9742,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,p95,0.5,19.5,173,8650.0,[173],1,19.3492,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,p95,0.5,19.5,68,3400.0,[68],1,19.2513,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,p95,0.5,19.5,23,1150.0,[23],1,19.3454,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,p95,0.5,19.5,4,200.0,[4],1,16.1678,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,p95,1.0,19.0,169,8450.0,[169],1,18.0747,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,p95,1.0,19.0,65,3250.0,[65],1,18.5863,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,p95,1.0,19.0,22,1100.0,[22],1,18.5951,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,p95,1.0,19.0,4,200.0,[4],1,16.1678,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,p99,0.0,20.0,174,8700.0,[174],1,19.5836,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,p99,0.0,20.0,69,3450.0,[69],1,19.6199,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,p99,0.0,20.0,23,1150.0,[23],1,19.877,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,p99,0.0,20.0,4,200.0,[4],1,17.5568,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,p99,0.5,19.5,173,8650.0,[173],1,19.4993,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,p99,0.5,19.5,68,3400.0,[68],1,19.4128,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,p99,0.5,19.5,22,1100.0,[22],1,18.6789,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,p99,0.5,19.5,4,200.0,[4],1,17.5568,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,gpu_event,p99,1.0,19.0,169,8450.0,[169],1,18.1496,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,gpu_event,p99,1.0,19.0,65,3250.0,[65],1,18.6527,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,gpu_event,p99,1.0,19.0,22,1100.0,[22],1,18.6789,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,gpu_event,p99,1.0,19.0,4,200.0,[4],1,17.5568,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,mean,0.0,20.0,179,8950.0,[179],1,19.814,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,mean,0.0,20.0,72,3600.0,[72],1,19.9953,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,mean,0.0,20.0,23,1150.0,[23],1,18.6806,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,mean,0.0,20.0,5,250.0,[5],1,17.9363,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,mean,0.5,19.5,176,8800.0,[176],1,19.4369,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,mean,0.5,19.5,69,3450.0,[69],1,19.1283,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,mean,0.5,19.5,23,1150.0,[23],1,18.6806,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,mean,0.5,19.5,5,250.0,[5],1,17.9363,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,mean,1.0,19.0,173,8650.0,[173],1,18.9427,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,mean,1.0,19.0,68,3400.0,[68],1,18.9353,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,mean,1.0,19.0,23,1150.0,[23],1,18.6806,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,mean,1.0,19.0,5,250.0,[5],1,17.9363,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,p95,0.0,20.0,176,8800.0,[176],1,19.936,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,p95,0.0,20.0,69,3450.0,[69],1,19.5694,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,p95,0.0,20.0,23,1150.0,[23],1,19.5199,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,p95,0.0,20.0,4,200.0,[4],1,16.496,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,p95,0.5,19.5,173,8650.0,[173],1,19.4025,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,p95,0.5,19.5,68,3400.0,[68],1,19.3089,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,p95,0.5,19.5,22,1100.0,[22],1,18.6536,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,p95,0.5,19.5,4,200.0,[4],1,16.496,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,p95,1.0,19.0,169,8450.0,[169],1,18.126,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,p95,1.0,19.0,65,3250.0,[65],1,18.6346,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,p95,1.0,19.0,22,1100.0,[22],1,18.6536,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,p95,1.0,19.0,4,200.0,[4],1,16.496,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,p99,0.0,20.0,174,8700.0,[174],1,19.6315,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,p99,0.0,20.0,69,3450.0,[69],1,19.6791,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,p99,0.0,20.0,22,1100.0,[22],1,18.7286,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,p99,0.0,20.0,3,150.0,[3],1,13.9331,boundary_refine
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,p99,0.5,19.5,172,8600.0,[172],1,19.3502,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,p99,0.5,19.5,68,3400.0,[68],1,19.4945,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,p99,0.5,19.5,22,1100.0,[22],1,18.7286,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,p99,0.5,19.5,3,150.0,[3],1,13.9331,boundary_refine
+dinov2_small,small,DINOv2-Small,20.0,single_batch,host_wall_clock,p99,1.0,19.0,169,8450.0,[169],1,18.2079,boundary_refine
+dinov2_base,base,DINOv2-Base,20.0,single_batch,host_wall_clock,p99,1.0,19.0,65,3250.0,[65],1,18.7145,boundary_refine
+dinov2_large,large,DINOv2-Large,20.0,single_batch,host_wall_clock,p99,1.0,19.0,22,1100.0,[22],1,18.7286,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,single_batch,host_wall_clock,p99,1.0,19.0,3,150.0,[3],1,13.9331,boundary_refine
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,mean,0.0,20.0,204,10200.0,"[102, 102]",2,17.6382,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,mean,0.0,20.0,80,4000.0,"[40, 40]",2,19.8086,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,mean,0.0,20.0,23,1150.0,[23],1,18.5488,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,mean,0.0,20.0,5,250.0,[5],1,17.8117,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,mean,0.5,19.5,204,10200.0,"[102, 102]",2,17.6382,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,mean,0.5,19.5,78,3900.0,"[39, 39]",2,19.3035,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,mean,0.5,19.5,23,1150.0,[23],1,18.5488,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,mean,0.5,19.5,5,250.0,[5],1,17.8117,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,mean,1.0,19.0,204,10200.0,"[102, 102]",2,17.6382,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,mean,1.0,19.0,70,3500.0,"[35, 35]",2,17.943,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,mean,1.0,19.0,23,1150.0,[23],1,18.5488,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,mean,1.0,19.0,5,250.0,[5],1,17.8117,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,p95,0.0,20.0,204,10200.0,"[102, 102]",2,18.0634,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,p95,0.0,20.0,78,3900.0,"[39, 39]",2,19.7435,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,p95,0.0,20.0,23,1150.0,[23],1,19.3454,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,p95,0.0,20.0,5,250.0,[5],1,19.9742,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,p95,0.5,19.5,204,10200.0,"[102, 102]",2,18.0634,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,p95,0.5,19.5,74,3700.0,"[37, 37]",2,19.4295,screened_200runs
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,p95,0.5,19.5,23,1150.0,[23],1,19.3454,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,p95,0.5,19.5,4,200.0,[4],1,16.1678,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,p95,1.0,19.0,204,10200.0,"[102, 102]",2,18.0634,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,p95,1.0,19.0,70,3500.0,"[35, 35]",2,18.3564,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,p95,1.0,19.0,22,1100.0,[22],1,18.5951,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,p95,1.0,19.0,4,200.0,[4],1,16.1678,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,p99,0.0,20.0,204,10200.0,"[102, 102]",2,18.1924,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,p99,0.0,20.0,78,3900.0,"[39, 39]",2,19.882,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,p99,0.0,20.0,23,1150.0,[23],1,19.877,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,p99,0.0,20.0,4,200.0,[4],1,17.5568,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,p99,0.5,19.5,204,10200.0,"[102, 102]",2,18.1924,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,p99,0.5,19.5,70,3500.0,"[35, 35]",2,18.4668,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,p99,0.5,19.5,22,1100.0,[22],1,18.6789,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,p99,0.5,19.5,4,200.0,[4],1,17.5568,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,gpu_event,p99,1.0,19.0,204,10200.0,"[102, 102]",2,18.1924,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,gpu_event,p99,1.0,19.0,70,3500.0,"[35, 35]",2,18.4668,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,gpu_event,p99,1.0,19.0,22,1100.0,[22],1,18.6789,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,gpu_event,p99,1.0,19.0,4,200.0,[4],1,17.5568,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,mean,0.0,20.0,204,10200.0,"[102, 102]",2,17.6938,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,mean,0.0,20.0,80,4000.0,"[40, 40]",2,19.8653,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,mean,0.0,20.0,23,1150.0,[23],1,18.6806,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,mean,0.0,20.0,5,250.0,[5],1,17.9363,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,mean,0.5,19.5,204,10200.0,"[102, 102]",2,17.6938,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,mean,0.5,19.5,78,3900.0,"[39, 39]",2,19.3595,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,mean,0.5,19.5,23,1150.0,[23],1,18.6806,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,mean,0.5,19.5,5,250.0,[5],1,17.9363,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,mean,1.0,19.0,204,10200.0,"[102, 102]",2,17.6938,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,mean,1.0,19.0,70,3500.0,"[35, 35]",2,17.9974,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,mean,1.0,19.0,23,1150.0,[23],1,18.6806,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,mean,1.0,19.0,5,250.0,[5],1,17.9363,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,p95,0.0,20.0,204,10200.0,"[102, 102]",2,18.1121,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,p95,0.0,20.0,78,3900.0,"[39, 39]",2,19.7958,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,p95,0.0,20.0,23,1150.0,[23],1,19.5199,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,p95,0.0,20.0,4,200.0,[4],1,16.496,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,p95,0.5,19.5,204,10200.0,"[102, 102]",2,18.1121,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,p95,0.5,19.5,74,3700.0,"[37, 37]",2,19.4822,screened_200runs
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,p95,0.5,19.5,22,1100.0,[22],1,18.6536,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,p95,0.5,19.5,4,200.0,[4],1,16.496,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,p95,1.0,19.0,204,10200.0,"[102, 102]",2,18.1121,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,p95,1.0,19.0,70,3500.0,"[35, 35]",2,18.4121,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,p95,1.0,19.0,22,1100.0,[22],1,18.6536,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,p95,1.0,19.0,4,200.0,[4],1,16.496,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,p99,0.0,20.0,204,10200.0,"[102, 102]",2,18.2547,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,p99,0.0,20.0,78,3900.0,"[39, 39]",2,19.9388,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,p99,0.0,20.0,22,1100.0,[22],1,18.7286,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,p99,0.0,20.0,4,200.0,"[2, 2]",2,19.5972,verified_high_repeat
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,p99,0.5,19.5,204,10200.0,"[102, 102]",2,18.2547,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,p99,0.5,19.5,70,3500.0,"[35, 35]",2,18.522,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,p99,0.5,19.5,22,1100.0,[22],1,18.7286,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,p99,0.5,19.5,3,150.0,[3],1,13.9331,boundary_refine
+dinov2_small,small,DINOv2-Small,20.0,multi_microbatch,host_wall_clock,p99,1.0,19.0,204,10200.0,"[102, 102]",2,18.2547,verified_high_repeat
+dinov2_base,base,DINOv2-Base,20.0,multi_microbatch,host_wall_clock,p99,1.0,19.0,70,3500.0,"[35, 35]",2,18.522,verified_high_repeat
+dinov2_large,large,DINOv2-Large,20.0,multi_microbatch,host_wall_clock,p99,1.0,19.0,22,1100.0,[22],1,18.7286,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,20.0,multi_microbatch,host_wall_clock,p99,1.0,19.0,3,150.0,[3],1,13.9331,boundary_refine
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,mean,0.0,50.0,419,8380.0,[419],1,48.662,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,mean,0.0,50.0,167,3340.0,[167],1,49.7831,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,mean,0.0,50.0,54,1080.0,[54],1,49.5469,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,mean,0.0,50.0,16,320.0,[16],1,48.9854,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,mean,0.5,49.5,419,8380.0,[419],1,48.662,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,mean,0.5,49.5,164,3280.0,[164],1,48.8919,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,mean,0.5,49.5,51,1020.0,[51],1,45.7281,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,mean,0.5,49.5,16,320.0,[16],1,48.9854,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,mean,1.0,49.0,419,8380.0,[419],1,48.662,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,mean,1.0,49.0,164,3280.0,[164],1,48.8919,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,mean,1.0,49.0,51,1020.0,[51],1,45.7281,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,mean,1.0,49.0,16,320.0,[16],1,48.9854,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,p95,0.0,50.0,419,8380.0,[419],1,49.2415,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,p95,0.0,50.0,164,3280.0,[164],1,49.4234,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,p95,0.0,50.0,48,960.0,[48],1,47.9044,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,p95,0.0,50.0,15,300.0,[15],1,47.2161,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,p95,0.5,49.5,419,8380.0,[419],1,49.2415,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,p95,0.5,49.5,164,3280.0,[164],1,49.4234,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,p95,0.5,49.5,48,960.0,[48],1,47.9044,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,p95,0.5,49.5,15,300.0,[15],1,47.2161,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,p95,1.0,49.0,412,8240.0,[412],1,48.5082,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,p95,1.0,49.0,160,3200.0,[160],1,48.6173,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,p95,1.0,49.0,48,960.0,[48],1,47.9044,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,p95,1.0,49.0,15,300.0,[15],1,47.2161,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,p99,0.0,50.0,416,8320.0,[416],1,49.1359,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,p99,0.0,50.0,164,3280.0,[164],1,49.6654,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,p99,0.0,50.0,48,960.0,[48],1,49.2833,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,p99,0.0,50.0,15,300.0,[15],1,47.6444,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,p99,0.5,49.5,416,8320.0,[416],1,49.1359,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,p99,0.5,49.5,163,3260.0,[163],1,49.3101,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,p99,0.5,49.5,48,960.0,[48],1,49.2833,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,p99,0.5,49.5,15,300.0,[15],1,47.6444,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,gpu_event,p99,1.0,49.0,412,8240.0,[412],1,48.6996,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,gpu_event,p99,1.0,49.0,160,3200.0,[160],1,48.8145,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,gpu_event,p99,1.0,49.0,32,640.0,[32],1,26.9099,coarse
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,gpu_event,p99,1.0,49.0,15,300.0,[15],1,47.6444,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,mean,0.0,50.0,419,8380.0,[419],1,48.7225,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,mean,0.0,50.0,167,3340.0,[167],1,49.8427,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,mean,0.0,50.0,54,1080.0,[54],1,49.855,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,mean,0.0,50.0,16,320.0,[16],1,49.1305,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,mean,0.5,49.5,419,8380.0,[419],1,48.7225,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,mean,0.5,49.5,164,3280.0,[164],1,48.9508,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,mean,0.5,49.5,51,1020.0,[51],1,46.0899,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,mean,0.5,49.5,16,320.0,[16],1,49.1305,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,mean,1.0,49.0,419,8380.0,[419],1,48.7225,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,mean,1.0,49.0,164,3280.0,[164],1,48.9508,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,mean,1.0,49.0,51,1020.0,[51],1,46.0899,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,mean,1.0,49.0,15,300.0,[15],1,46.3478,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,p95,0.0,50.0,419,8380.0,[419],1,49.3032,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,p95,0.0,50.0,164,3280.0,[164],1,49.4885,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,p95,0.0,50.0,48,960.0,[48],1,47.989,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,p95,0.0,50.0,15,300.0,[15],1,47.4525,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,p95,0.5,49.5,419,8380.0,[419],1,49.3032,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,p95,0.5,49.5,164,3280.0,[164],1,49.4885,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,p95,0.5,49.5,48,960.0,[48],1,47.989,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,p95,0.5,49.5,15,300.0,[15],1,47.4525,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,p95,1.0,49.0,412,8240.0,[412],1,48.5688,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,p95,1.0,49.0,160,3200.0,[160],1,48.6693,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,p95,1.0,49.0,48,960.0,[48],1,47.989,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,p95,1.0,49.0,15,300.0,[15],1,47.4525,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,p99,0.0,50.0,416,8320.0,[416],1,49.1924,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,p99,0.0,50.0,164,3280.0,[164],1,49.7222,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,p99,0.0,50.0,48,960.0,[48],1,49.3393,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,p99,0.0,50.0,13,260.0,[13],1,47.7526,boundary_refine
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,p99,0.5,49.5,416,8320.0,[416],1,49.1924,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,p99,0.5,49.5,163,3260.0,[163],1,49.3645,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,p99,0.5,49.5,48,960.0,[48],1,49.3393,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,p99,0.5,49.5,13,260.0,[13],1,47.7526,boundary_refine
+dinov2_small,small,DINOv2-Small,50.0,single_batch,host_wall_clock,p99,1.0,49.0,412,8240.0,[412],1,48.7567,boundary_refine
+dinov2_base,base,DINOv2-Base,50.0,single_batch,host_wall_clock,p99,1.0,49.0,160,3200.0,[160],1,48.8896,boundary_refine
+dinov2_large,large,DINOv2-Large,50.0,single_batch,host_wall_clock,p99,1.0,49.0,32,640.0,[32],1,26.9632,coarse
+dinov2_giant,giant,DINOv2-Giant,50.0,single_batch,host_wall_clock,p99,1.0,49.0,13,260.0,[13],1,47.7526,boundary_refine
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,mean,0.0,50.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,47.9738,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,mean,0.0,50.0,195,3900.0,"[39, 39, 39, 39, 39]",5,48.3216,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,mean,0.0,50.0,60,1200.0,"[15, 15, 15, 15]",4,48.983,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,mean,0.0,50.0,16,320.0,[16],1,48.9854,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,mean,0.5,49.5,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,47.9738,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,mean,0.5,49.5,195,3900.0,"[39, 39, 39, 39, 39]",5,48.3216,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,mean,0.5,49.5,60,1200.0,"[15, 15, 15, 15]",4,48.983,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,mean,0.5,49.5,16,320.0,[16],1,48.9854,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,mean,1.0,49.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,47.9738,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,mean,1.0,49.0,195,3900.0,"[39, 39, 39, 39, 39]",5,48.3216,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,mean,1.0,49.0,60,1200.0,"[15, 15, 15, 15]",4,48.983,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,mean,1.0,49.0,16,320.0,[16],1,48.9854,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,p95,0.0,50.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.5725,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,p95,0.0,50.0,195,3900.0,"[39, 39, 39, 39, 39]",5,48.9411,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,p95,0.0,50.0,60,1200.0,"[15, 15, 15, 15]",4,49.6659,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,p95,0.0,50.0,15,300.0,[15],1,47.2161,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,p95,0.5,49.5,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.5725,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,p95,0.5,49.5,195,3900.0,"[39, 39, 39, 39, 39]",5,48.9411,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,p95,0.5,49.5,57,1140.0,"[19, 19, 19]",3,47.2548,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,p95,0.5,49.5,15,300.0,[15],1,47.2161,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,p95,1.0,49.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.5725,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,p95,1.0,49.0,195,3900.0,"[39, 39, 39, 39, 39]",5,48.9411,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,p95,1.0,49.0,57,1140.0,"[19, 19, 19]",3,47.2548,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,p95,1.0,49.0,15,300.0,[15],1,47.2161,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,p99,0.0,50.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.7422,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,p99,0.0,50.0,195,3900.0,"[39, 39, 39, 39, 39]",5,49.1743,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,p99,0.0,50.0,60,1200.0,"[15, 15, 15, 15]",4,49.8625,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,p99,0.0,50.0,15,300.0,[15],1,47.6444,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,p99,0.5,49.5,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.7422,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,p99,0.5,49.5,195,3900.0,"[39, 39, 39, 39, 39]",5,49.1743,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,p99,0.5,49.5,57,1140.0,"[19, 19, 19]",3,47.5239,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,p99,0.5,49.5,15,300.0,[15],1,47.6444,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,gpu_event,p99,1.0,49.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.7422,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,gpu_event,p99,1.0,49.0,190,3800.0,"[38, 38, 38, 38, 38]",5,48.635,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,gpu_event,p99,1.0,49.0,57,1140.0,"[19, 19, 19]",3,47.5239,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,gpu_event,p99,1.0,49.0,15,300.0,[15],1,47.6444,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,mean,0.0,50.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.0363,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,mean,0.0,50.0,195,3900.0,"[39, 39, 39, 39, 39]",5,48.3851,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,mean,0.0,50.0,60,1200.0,"[15, 15, 15, 15]",4,49.0457,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,mean,0.0,50.0,16,320.0,[16],1,49.1305,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,mean,0.5,49.5,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.0363,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,mean,0.5,49.5,195,3900.0,"[39, 39, 39, 39, 39]",5,48.3851,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,mean,0.5,49.5,60,1200.0,"[15, 15, 15, 15]",4,49.0457,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,mean,0.5,49.5,16,320.0,[16],1,49.1305,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,mean,1.0,49.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.0363,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,mean,1.0,49.0,195,3900.0,"[39, 39, 39, 39, 39]",5,48.3851,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,mean,1.0,49.0,57,1140.0,"[19, 19, 19]",3,46.5963,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,mean,1.0,49.0,15,300.0,[15],1,46.3478,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,p95,0.0,50.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.6357,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,p95,0.0,50.0,195,3900.0,"[39, 39, 39, 39, 39]",5,49.0083,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,p95,0.0,50.0,60,1200.0,"[15, 15, 15, 15]",4,49.7314,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,p95,0.0,50.0,15,300.0,[15],1,47.4525,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,p95,0.5,49.5,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.6357,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,p95,0.5,49.5,195,3900.0,"[39, 39, 39, 39, 39]",5,49.0083,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,p95,0.5,49.5,57,1140.0,"[19, 19, 19]",3,47.3218,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,p95,0.5,49.5,15,300.0,[15],1,47.4525,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,p95,1.0,49.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.6357,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,p95,1.0,49.0,190,3800.0,"[38, 38, 38, 38, 38]",5,48.4807,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,p95,1.0,49.0,57,1140.0,"[19, 19, 19]",3,47.3218,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,p95,1.0,49.0,15,300.0,[15],1,47.4525,verified_high_repeat
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,p99,0.0,50.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.797,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,p99,0.0,50.0,195,3900.0,"[39, 39, 39, 39, 39]",5,49.2287,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,p99,0.0,50.0,60,1200.0,"[15, 15, 15, 15]",4,49.9227,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,p99,0.0,50.0,13,260.0,[13],1,47.7526,boundary_refine
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,p99,0.5,49.5,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.797,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,p99,0.5,49.5,195,3900.0,"[39, 39, 39, 39, 39]",5,49.2287,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,p99,0.5,49.5,57,1140.0,"[19, 19, 19]",3,47.5782,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,p99,0.5,49.5,13,260.0,[13],1,47.7526,boundary_refine
+dinov2_small,small,DINOv2-Small,50.0,multi_microbatch,host_wall_clock,p99,1.0,49.0,564,11280.0,"[94, 94, 94, 94, 94, 94]",6,48.797,verified_high_repeat
+dinov2_base,base,DINOv2-Base,50.0,multi_microbatch,host_wall_clock,p99,1.0,49.0,190,3800.0,"[38, 38, 38, 38, 38]",5,48.6941,verified_high_repeat
+dinov2_large,large,DINOv2-Large,50.0,multi_microbatch,host_wall_clock,p99,1.0,49.0,57,1140.0,"[19, 19, 19]",3,47.5782,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,50.0,multi_microbatch,host_wall_clock,p99,1.0,49.0,13,260.0,[13],1,47.7526,boundary_refine
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,mean,0.0,100.0,822,8220.0,[822],1,98.4357,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,mean,0.0,100.0,335,3350.0,[335],1,99.9877,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,mean,0.0,100.0,103,1030.0,[103],1,99.1093,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,mean,0.0,100.0,31,310.0,[31],1,94.4233,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,mean,0.5,99.5,822,8220.0,[822],1,98.4357,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,mean,0.5,99.5,333,3330.0,[333],1,99.0795,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,mean,0.5,99.5,103,1030.0,[103],1,99.1093,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,mean,0.5,99.5,31,310.0,[31],1,94.4233,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,mean,1.0,99.0,822,8220.0,[822],1,98.4357,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,mean,1.0,99.0,323,3230.0,[323],1,98.9701,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,mean,1.0,99.0,102,1020.0,[102],1,98.9738,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,mean,1.0,99.0,31,310.0,[31],1,94.4233,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,p95,0.0,100.0,819,8190.0,[819],1,94.9257,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,p95,0.0,100.0,319,3190.0,[319],1,99.651,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,p95,0.0,100.0,97,970.0,[97],1,97.3083,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,p95,0.0,100.0,31,310.0,[31],1,97.0944,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,p95,0.5,99.5,819,8190.0,[819],1,94.9257,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,p95,0.5,99.5,318,3180.0,[318],1,98.1074,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,p95,0.5,99.5,97,970.0,[97],1,97.3083,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,p95,0.5,99.5,31,310.0,[31],1,97.0944,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,p95,1.0,99.0,819,8190.0,[819],1,94.9257,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,p95,1.0,99.0,318,3180.0,[318],1,98.1074,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,p95,1.0,99.0,97,970.0,[97],1,97.3083,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,p95,1.0,99.0,31,310.0,[31],1,97.0944,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,p99,0.0,100.0,819,8190.0,[819],1,95.1101,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,p99,0.0,100.0,318,3180.0,[318],1,99.6761,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,p99,0.0,100.0,96,960.0,[96],1,94.0693,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,p99,0.0,100.0,31,310.0,[31],1,98.5335,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,p99,0.5,99.5,819,8190.0,[819],1,95.1101,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,p99,0.5,99.5,317,3170.0,[317],1,99.0322,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,p99,0.5,99.5,96,960.0,[96],1,94.0693,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,p99,0.5,99.5,31,310.0,[31],1,98.5335,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,gpu_event,p99,1.0,99.0,819,8190.0,[819],1,95.1101,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,gpu_event,p99,1.0,99.0,314,3140.0,[314],1,97.8441,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,gpu_event,p99,1.0,99.0,96,960.0,[96],1,94.0693,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,gpu_event,p99,1.0,99.0,31,310.0,[31],1,98.5335,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,mean,0.0,100.0,822,8220.0,[822],1,98.5012,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,mean,0.0,100.0,333,3330.0,[333],1,99.6226,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,mean,0.0,100.0,103,1030.0,[103],1,99.8729,boundary_refine
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,mean,0.0,100.0,31,310.0,[31],1,94.5993,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,mean,0.5,99.5,822,8220.0,[822],1,98.5012,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,mean,0.5,99.5,319,3190.0,[319],1,98.5177,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,mean,0.5,99.5,102,1020.0,[102],1,99.045,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,mean,0.5,99.5,31,310.0,[31],1,94.5993,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,mean,1.0,99.0,822,8220.0,[822],1,98.5012,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,mean,1.0,99.0,319,3190.0,[319],1,98.5177,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,mean,1.0,99.0,101,1010.0,[101],1,98.4948,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,mean,1.0,99.0,31,310.0,[31],1,94.5993,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,p95,0.0,100.0,819,8190.0,[819],1,94.9824,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,p95,0.0,100.0,318,3180.0,[318],1,98.3602,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,p95,0.0,100.0,96,960.0,[96],1,93.6969,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,p95,0.0,100.0,31,310.0,[31],1,97.284,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,p95,0.5,99.5,819,8190.0,[819],1,94.9824,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,p95,0.5,99.5,318,3180.0,[318],1,98.3602,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,p95,0.5,99.5,96,960.0,[96],1,93.6969,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,p95,0.5,99.5,31,310.0,[31],1,97.284,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,p95,1.0,99.0,819,8190.0,[819],1,94.9824,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,p95,1.0,99.0,318,3180.0,[318],1,98.3602,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,p95,1.0,99.0,96,960.0,[96],1,93.6969,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,p95,1.0,99.0,31,310.0,[31],1,97.284,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,p99,0.0,100.0,819,8190.0,[819],1,95.2425,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,p99,0.0,100.0,295,2950.0,[295],1,88.5707,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,p99,0.0,100.0,96,960.0,[96],1,94.1213,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,p99,0.0,100.0,28,280.0,[28],1,99.0893,boundary_refine
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,p99,0.5,99.5,819,8190.0,[819],1,95.2425,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,p99,0.5,99.5,295,2950.0,[295],1,88.5707,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,p99,0.5,99.5,96,960.0,[96],1,94.1213,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,p99,0.5,99.5,28,280.0,[28],1,99.0893,boundary_refine
+dinov2_small,small,DINOv2-Small,100.0,single_batch,host_wall_clock,p99,1.0,99.0,819,8190.0,[819],1,95.2425,boundary_refine
+dinov2_base,base,DINOv2-Base,100.0,single_batch,host_wall_clock,p99,1.0,99.0,295,2950.0,[295],1,88.5707,boundary_refine
+dinov2_large,large,DINOv2-Large,100.0,single_batch,host_wall_clock,p99,1.0,99.0,96,960.0,[96],1,94.1213,coarse
+dinov2_giant,giant,DINOv2-Giant,100.0,single_batch,host_wall_clock,p99,1.0,99.0,27,270.0,[27],1,88.7996,boundary_refine
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,mean,0.0,100.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,95.8452,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,mean,0.0,100.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,96.1937,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,mean,0.0,100.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,98.0286,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,mean,0.0,100.0,34,340.0,"[17, 17]",2,99.5072,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,mean,0.5,99.5,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,95.8452,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,mean,0.5,99.5,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,96.1937,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,mean,0.5,99.5,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,98.0286,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,mean,0.5,99.5,32,320.0,"[16, 16]",2,97.0447,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,mean,1.0,99.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,95.8452,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,mean,1.0,99.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,96.1937,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,mean,1.0,99.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,98.0286,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,mean,1.0,99.0,32,320.0,"[16, 16]",2,97.0447,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,p95,0.0,100.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,96.9121,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,p95,0.0,100.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.2721,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,p95,0.0,100.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,99.0936,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,p95,0.0,100.0,32,320.0,"[16, 16]",2,98.0039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,p95,0.5,99.5,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,96.9121,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,p95,0.5,99.5,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.2721,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,p95,0.5,99.5,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,99.0936,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,p95,0.5,99.5,32,320.0,"[16, 16]",2,98.0039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,p95,1.0,99.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,96.9121,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,p95,1.0,99.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.2721,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,p95,1.0,99.0,115,1150.0,"[23, 23, 23, 23, 23]",5,92.9816,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,p95,1.0,99.0,32,320.0,"[16, 16]",2,98.0039,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,p99,0.0,100.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,97.2319,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,p99,0.0,100.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.7799,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,p99,0.0,100.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,99.4347,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,p99,0.0,100.0,32,320.0,"[16, 16]",2,98.3139,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,p99,0.5,99.5,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,97.2319,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,p99,0.5,99.5,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.7799,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,p99,0.5,99.5,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,99.4347,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,p99,0.5,99.5,32,320.0,"[16, 16]",2,98.3139,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,gpu_event,p99,1.0,99.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,97.2319,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,gpu_event,p99,1.0,99.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.7799,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,gpu_event,p99,1.0,99.0,115,1150.0,"[23, 23, 23, 23, 23]",5,93.2707,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,gpu_event,p99,1.0,99.0,32,320.0,"[16, 16]",2,98.3139,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,mean,0.0,100.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,95.909,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,mean,0.0,100.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,96.2583,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,mean,0.0,100.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,98.0921,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,mean,0.0,100.0,34,340.0,"[17, 17]",2,99.5708,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,mean,0.5,99.5,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,95.909,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,mean,0.5,99.5,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,96.2583,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,mean,0.5,99.5,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,98.0921,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,mean,0.5,99.5,32,320.0,"[16, 16]",2,97.1079,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,mean,1.0,99.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,95.909,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,mean,1.0,99.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,96.2583,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,mean,1.0,99.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,98.0921,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,mean,1.0,99.0,32,320.0,"[16, 16]",2,97.1079,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,p95,0.0,100.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,96.9695,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,p95,0.0,100.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.3743,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,p95,0.0,100.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,99.1529,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,p95,0.0,100.0,32,320.0,"[16, 16]",2,98.0616,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,p95,0.5,99.5,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,96.9695,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,p95,0.5,99.5,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.3743,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,p95,0.5,99.5,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,99.1529,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,p95,0.5,99.5,32,320.0,"[16, 16]",2,98.0616,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,p95,1.0,99.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,96.9695,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,p95,1.0,99.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.3743,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,p95,1.0,99.0,115,1150.0,"[23, 23, 23, 23, 23]",5,93.054,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,p95,1.0,99.0,32,320.0,"[16, 16]",2,98.0616,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,p99,0.0,100.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,97.3171,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,p99,0.0,100.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.8396,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,p99,0.0,100.0,120,1200.0,"[15, 15, 15, 15, 15, 15, 15, 15]",8,99.5604,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,p99,0.0,100.0,32,320.0,"[16, 16]",2,98.3665,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,p99,0.5,99.5,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,97.3171,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,p99,0.5,99.5,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.8396,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,p99,0.5,99.5,115,1150.0,"[23, 23, 23, 23, 23]",5,93.3304,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,p99,0.5,99.5,32,320.0,"[16, 16]",2,98.3665,verified_high_repeat
+dinov2_small,small,DINOv2-Small,100.0,multi_microbatch,host_wall_clock,p99,1.0,99.0,1128,11280.0,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,97.3171,verified_high_repeat
+dinov2_base,base,DINOv2-Base,100.0,multi_microbatch,host_wall_clock,p99,1.0,99.0,390,3900.0,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,97.8396,verified_high_repeat
+dinov2_large,large,DINOv2-Large,100.0,multi_microbatch,host_wall_clock,p99,1.0,99.0,115,1150.0,"[23, 23, 23, 23, 23]",5,93.3304,verified_high_repeat
+dinov2_giant,giant,DINOv2-Giant,100.0,multi_microbatch,host_wall_clock,p99,1.0,99.0,32,320.0,"[16, 16]",2,98.3665,verified_high_repeat

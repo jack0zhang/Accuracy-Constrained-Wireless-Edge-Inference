@@ -1,0 +1,5 @@
+model_id,short_name,display_name,precision,params_m,engine_file_mb,engine_device_mem_mb,max_batch_profile,num_val_samples,top1_acc_50k,top5_acc_50k,top1_acc_50k_pct,top5_acc_50k_pct,top1_acc_5k_pct,acc_diff_50k_minus_5k_pp,top1_correct_count,top5_correct_count,top1_se_pp,top1_ci95_low_pct,top1_ci95_high_pct,eval_gpu_time_s
+dinov2_small,small,DINOv2-Small,fp16,22.83,47.47,1736.01,1024,50000,0.81132,0.95306,81.132,95.306,80.86,0.272,40566,47653,0.175,80.7891,81.4749,6.62
+dinov2_base,base,DINOv2-Base,fp16,88.12,171.08,1932.76,512,50000,0.84286,0.96848,84.286,96.848,84.44,-0.154,42143,48424,0.1628,83.967,84.605,14.86
+dinov2_large,large,DINOv2-Large,fp16,306.42,592.1,1161.35,256,50000,0.86128,0.97582,86.128,97.582,85.6,0.528,43064,48791,0.1546,85.825,86.431,47.7
+dinov2_giant,giant,DINOv2-Giant,fp16,1139.55,2182.74,1260.52,128,50000,0.86562,0.97686,86.562,97.686,86.42,0.142,43281,48843,0.1525,86.263,86.861,175.71

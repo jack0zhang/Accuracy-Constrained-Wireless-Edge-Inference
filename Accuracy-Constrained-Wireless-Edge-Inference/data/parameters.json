@@ -1,0 +1,162 @@
+{
+  "hardware_and_models": {
+    "gpu": "NVIDIA RTX 4090",
+    "runtime": "TensorRT FP16",
+    "dataset": "ImageNet-1K validation set (50,000 images)",
+    "execution_mode": "multi_microbatch",
+    "capacity_statistic": "p95",
+    "latency_source": "host_wall_clock",
+    "slot_duration_ms": 20.0,
+    "service_guard_ms": 1.0,
+    "effective_budget_ms": 19.0,
+    "capacities_tasks_per_slot": {
+      "small": 204,
+      "base": 70,
+      "large": 22,
+      "giant": 4
+    },
+    "execution_sequences": {
+      "small": [
+        102,
+        102
+      ],
+      "base": [
+        35,
+        35
+      ],
+      "large": [
+        22
+      ],
+      "giant": [
+        4
+      ]
+    }
+  },
+  "wireless_channel": {
+    "model": "Log-distance path loss with i.i.d. unit-mean Rayleigh block fading",
+    "num_users": 10,
+    "bandwidths_mhz": [
+      5.0,
+      10.0,
+      20.0,
+      50.0,
+      100.0
+    ],
+    "task_size_kb": 50.0,
+    "task_size_bits": 400000,
+    "tx_power_dbm": 23.0,
+    "noise_psd_dbm_hz": -174.0,
+    "receiver_noise_figure_db": 7.0,
+    "pathloss_reference_db": 43.3,
+    "pathloss_exponent": 3.0,
+    "default_user_distance_m": 100.0
+  },
+  "scheduler": {
+    "eta_effective": 1000.0,
+    "accuracy_margin": 0.0001,
+    "kappa_infinite_buffer": 0.01,
+    "beta_infinite_buffer": 0.001,
+    "kappa_finite_buffer": 1.0,
+    "beta_finite_buffer": 0.1,
+    "calibrated_lp_mixtures": {
+      "0.15pp": {
+        "BA-MW-Random": {
+          "slot_probs": {
+            "small": 0.0,
+            "base": 0.0,
+            "large": 0.08761682242990496,
+            "giant": 0.912383177570095
+          },
+          "calibrated_a_lp": 0.86412,
+          "tuning_mean_accuracy": 0.864697
+        },
+        "BA-MW-Periodic": {
+          "slot_probs": {
+            "small": 0.0,
+            "base": 0.0,
+            "large": 0.08761682242990496,
+            "giant": 0.912383177570095
+          },
+          "calibrated_a_lp": 0.86412,
+          "tuning_mean_accuracy": 0.864637
+        }
+      },
+      "0.25pp": {
+        "BA-MW-Random": {
+          "slot_probs": {
+            "small": 0.0,
+            "base": 0.0,
+            "large": 0.19809825673534143,
+            "giant": 0.8019017432646586
+          },
+          "calibrated_a_lp": 0.86312,
+          "tuning_mean_accuracy": 0.863569
+        },
+        "BA-MW-Periodic": {
+          "slot_probs": {
+            "small": 0.0,
+            "base": 0.0,
+            "large": 0.19809825673534143,
+            "giant": 0.8019017432646586
+          },
+          "calibrated_a_lp": 0.86312,
+          "tuning_mean_accuracy": 0.863557
+        }
+      },
+      "0.35pp": {
+        "BA-MW-Random": {
+          "slot_probs": {
+            "small": 0.0,
+            "base": 0.0,
+            "large": 0.43103448275863104,
+            "giant": 0.568965517241369
+          },
+          "calibrated_a_lp": 0.86212,
+          "tuning_mean_accuracy": 0.86285
+        },
+        "BA-MW-Periodic": {
+          "slot_probs": {
+            "small": 0.0,
+            "base": 0.0,
+            "large": 0.43103448275863104,
+            "giant": 0.568965517241369
+          },
+          "calibrated_a_lp": 0.86212,
+          "tuning_mean_accuracy": 0.862836
+        }
+      }
+    }
+  },
+  "simulation_protocol": {
+    "horizon_slots": 100000,
+    "warmup_slots": 10000,
+    "tuning_slots": 20000,
+    "tuning_seeds": [
+      2026,
+      2027
+    ],
+    "evaluation_seeds": [
+      6101,
+      6102,
+      6103,
+      6104,
+      6105,
+      6106,
+      6107,
+      6108,
+      6109,
+      6110
+    ],
+    "units": {
+      "latency": "ms (FIFO end-to-end from arrival slot to inference completion slot)",
+      "throughput_and_capacity": "tasks/s (or tasks/slot where column specifies per_slot)",
+      "accuracy": "fraction in [0, 1] in CSV files; percentage in figures and tables",
+      "accuracy_budget": "percentage points (pp)",
+      "payload": "decimal kilobytes (1 KB = 1,000 bytes = 8,000 bits)"
+    },
+    "statistics": "Metrics (including P95/P99 latency) are computed per seed over post-warmup completed tasks and summarized across 10 seeds with mean and two-sided 95% Student-t confidence intervals.",
+    "schema_notes": {
+      "edge_bp_beta": "Policies with wireless_mode in {equal, uplink_maxweight} do not apply edge backpressure; their edge_bp_beta column holds the unused default value 1.0."
+    }
+  }
+}

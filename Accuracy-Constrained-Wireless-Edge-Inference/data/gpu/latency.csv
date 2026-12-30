@@ -1,0 +1,854 @@
+model_id,short_name,execution_mode,microbatch_sequence,num_microbatches,total_batch_size,verification_stage,total_measure_runs,gpu_mean_ms,gpu_p50_ms,gpu_p95_ms,gpu_p99_ms,host_mean_ms,host_p50_ms,host_p95_ms,host_p99_ms
+dinov2_base,base,multi_microbatch,[1],1,1,coarse,200,1.8637,1.838,2.0265,2.0728,1.8877,1.8593,2.0503,2.1055
+dinov2_base,base,multi_microbatch,[2],1,2,coarse,200,1.9055,1.8555,2.0848,2.1893,1.9321,1.8779,2.1204,2.2088
+dinov2_base,base,multi_microbatch,[4],1,4,coarse,200,2.1267,2.0859,2.3147,2.4783,2.167,2.1137,2.3643,2.527
+dinov2_base,base,multi_microbatch,[8],1,8,coarse,200,2.9116,2.8754,3.0878,3.2659,2.94,2.8988,3.1155,3.3013
+dinov2_base,base,multi_microbatch,[12],1,12,coarse,200,3.5472,3.4693,3.8218,3.9917,3.5765,3.5069,3.8487,4.0382
+dinov2_base,base,multi_microbatch,[16],1,16,coarse,200,4.4026,4.3284,4.7199,4.9496,4.4392,4.3818,4.7558,4.9862
+dinov2_base,base,multi_microbatch,[24],1,24,coarse,200,6.8241,6.8342,7.1307,7.2119,6.8649,6.8809,7.1664,7.2562
+dinov2_base,base,multi_microbatch,"[16, 12]",2,28,screened_200runs,200,10.7424,10.6563,11.4452,12.2542,10.7763,10.6924,11.4758,12.2889
+dinov2_base,base,multi_microbatch,[30],1,30,boundary_refine,200,8.2854,8.134,9.0132,10.0123,8.56,8.2607,10.0217,13.3928
+dinov2_base,base,multi_microbatch,[31],1,31,verified_high_repeat,3000,8.4045,8.2064,9.6677,10.2925,8.4516,8.2479,9.7188,10.3617
+dinov2_base,base,multi_microbatch,[32],1,32,verified_high_repeat,3000,8.6476,8.5361,9.0971,10.315,8.996,8.591,9.6337,23.7205
+dinov2_base,base,multi_microbatch,"[16, 16]",2,32,verified_high_repeat,3000,8.8072,8.8054,9.1065,9.2323,8.849,8.8456,9.1483,9.2709
+dinov2_base,base,multi_microbatch,[33],1,33,boundary_refine,200,8.7062,8.7122,9.0196,9.1556,8.7491,8.754,9.0533,9.1967
+dinov2_base,base,multi_microbatch,[34],1,34,boundary_refine,200,8.8448,8.853,9.1545,9.2539,8.8916,8.8968,9.2095,9.29
+dinov2_base,base,multi_microbatch,[35],1,35,boundary_refine,200,9.0287,9.0348,9.3742,9.5103,9.0782,9.0747,9.4109,9.5637
+dinov2_base,base,multi_microbatch,[36],1,36,boundary_refine,200,9.3433,9.344,9.6637,9.7261,9.3877,9.3866,9.7071,9.7882
+dinov2_base,base,multi_microbatch,[37],1,37,verified_high_repeat,3000,9.5873,9.5086,10.1072,11.1342,9.7772,9.5563,10.395,13.9383
+dinov2_base,base,multi_microbatch,[38],1,38,boundary_refine,200,9.7082,9.7084,10.0275,10.0638,9.7529,9.7498,10.0677,10.1028
+dinov2_base,base,multi_microbatch,[39],1,39,verified_high_repeat,3000,9.7005,9.7055,10.039,10.1468,9.7455,9.7472,10.0834,10.1909
+dinov2_base,base,multi_microbatch,[40],1,40,boundary_refine,200,10.1743,10.1509,10.4557,10.5245,10.2167,10.1891,10.512,10.5612
+dinov2_base,base,multi_microbatch,[41],1,41,boundary_refine,200,10.2893,10.287,10.6076,10.6846,10.3361,10.3264,10.6484,10.7319
+dinov2_base,base,multi_microbatch,[42],1,42,verified_high_repeat,3000,10.6437,10.2973,12.3966,12.9146,10.7057,10.3442,12.4729,12.9742
+dinov2_base,base,multi_microbatch,[43],1,43,boundary_refine,200,11.706,11.6058,12.1307,13.5542,11.7558,11.6531,12.1982,13.6099
+dinov2_base,base,multi_microbatch,[44],1,44,boundary_refine,200,11.7986,11.7474,12.1055,12.2971,11.8465,11.7944,12.1755,12.3587
+dinov2_base,base,multi_microbatch,[45],1,45,boundary_refine,200,11.9521,11.9091,12.2626,12.3727,11.9987,11.9544,12.3115,12.4258
+dinov2_base,base,multi_microbatch,[46],1,46,boundary_refine,200,12.1267,12.093,12.4363,12.5977,12.1782,12.1409,12.5024,12.6541
+dinov2_base,base,multi_microbatch,[47],1,47,boundary_refine,200,12.2661,12.2419,12.6278,12.8145,12.3136,12.2931,12.6751,12.8599
+dinov2_base,base,multi_microbatch,[48],1,48,coarse,200,12.7219,12.61,13.2061,15.7979,12.7758,12.6626,13.2532,15.8554
+dinov2_base,base,multi_microbatch,[49],1,49,boundary_refine,200,12.7135,12.6892,13.0466,13.2047,12.7594,12.7317,13.1124,13.2494
+dinov2_base,base,multi_microbatch,[57],1,57,boundary_refine,200,14.9735,14.9496,15.4449,15.611,15.0233,15.0097,15.5121,15.658
+dinov2_base,base,multi_microbatch,[59],1,59,boundary_refine,200,15.4924,15.4798,15.897,16.0311,15.5525,15.5344,15.968,16.0905
+dinov2_base,base,multi_microbatch,[60],1,60,boundary_refine,200,15.7386,15.7121,16.2066,16.2819,15.7871,15.7659,16.2687,16.3482
+dinov2_base,base,multi_microbatch,[61],1,61,boundary_refine,200,15.9638,15.914,16.4977,16.7909,16.017,15.9674,16.5754,16.8787
+dinov2_base,base,multi_microbatch,[62],1,62,boundary_refine,200,16.3217,16.341,16.7405,16.8562,16.3752,16.3966,16.7946,16.9138
+dinov2_base,base,multi_microbatch,[63],1,63,boundary_refine,200,16.5103,16.5356,16.9739,17.0602,16.5618,16.5844,17.0235,17.1065
+dinov2_base,base,multi_microbatch,[64],1,64,coarse,200,18.1264,18.1344,18.605,18.7393,18.1817,18.1832,18.6726,18.7811
+dinov2_base,base,multi_microbatch,[65],1,65,boundary_refine,200,18.1324,18.1443,18.5863,18.6527,18.1862,18.1898,18.6346,18.7145
+dinov2_base,base,multi_microbatch,[66],1,66,verified_high_repeat,3000,18.7405,18.5436,19.8451,21.0139,18.9393,18.6401,20.1821,25.0591
+dinov2_base,base,multi_microbatch,[67],1,67,boundary_refine,200,18.6385,18.6551,19.0114,19.1101,18.6936,18.7117,19.0692,19.1629
+dinov2_base,base,multi_microbatch,[68],1,68,boundary_refine,200,18.8781,18.8539,19.2513,19.4128,18.9353,18.9179,19.3089,19.4945
+dinov2_base,base,multi_microbatch,"[34, 34]",2,68,screened_200runs,200,17.4858,17.5022,17.9148,18.0264,17.5413,17.5513,17.9745,18.0845
+dinov2_base,base,multi_microbatch,[69],1,69,boundary_refine,200,19.0704,19.1022,19.5055,19.6199,19.1283,19.1511,19.5694,19.6791
+dinov2_base,base,multi_microbatch,"[35, 34]",2,69,screened_200runs,200,20.051,20.0417,20.4475,20.6521,20.1014,20.0914,20.4909,20.7095
+dinov2_base,base,multi_microbatch,[70],1,70,verified_high_repeat,3000,20.4629,19.7765,23.2676,25.5766,20.5259,19.8335,23.3926,25.6253
+dinov2_base,base,multi_microbatch,"[35, 35]",2,70,verified_high_repeat,3000,17.943,17.9538,18.3564,18.4668,17.9974,18.0075,18.4121,18.522
+dinov2_base,base,multi_microbatch,[71],1,71,verified_high_repeat,3000,19.8901,19.797,20.7566,21.6276,20.1103,19.8598,21.1137,26.1302
+dinov2_base,base,multi_microbatch,[72],1,72,boundary_refine,200,19.9384,19.9356,20.3474,20.434,19.9953,19.995,20.4124,20.4918
+dinov2_base,base,multi_microbatch,[73],1,73,boundary_refine,200,20.1592,20.1498,20.5457,20.6572,20.2143,20.2168,20.5939,20.7053
+dinov2_base,base,multi_microbatch,[74],1,74,boundary_refine,200,20.2931,20.2946,20.7061,20.7657,20.3485,20.3524,20.7594,20.8196
+dinov2_base,base,multi_microbatch,"[37, 37]",2,74,screened_200runs,200,19.05,19.055,19.4295,19.534,19.1083,19.109,19.4822,19.5905
+dinov2_base,base,multi_microbatch,[75],1,75,boundary_refine,200,20.682,20.6662,21.0729,21.1632,20.7387,20.7241,21.1279,21.2062
+dinov2_base,base,multi_microbatch,"[41, 34]",2,75,screened_200runs,200,21.0778,21.0651,21.6709,21.9281,21.1282,21.1169,21.7429,21.9691
+dinov2_base,base,multi_microbatch,"[38, 38]",2,76,verified_high_repeat,3000,19.1144,19.1179,19.5941,19.7253,19.171,19.1737,19.6497,19.7813
+dinov2_base,base,multi_microbatch,[76],1,76,boundary_refine,200,20.9101,20.9009,21.2912,21.4115,20.9672,20.9576,21.3523,21.464
+dinov2_base,base,multi_microbatch,"[41, 35]",2,76,screened_200runs,200,21.36,21.3737,21.885,22.2334,21.4116,21.4219,21.9336,22.2766
+dinov2_base,base,multi_microbatch,[77],1,77,boundary_refine,200,21.2023,21.2004,21.6627,21.7582,21.2611,21.2626,21.7289,21.8127
+dinov2_base,base,multi_microbatch,"[39, 39]",2,78,verified_high_repeat,3000,19.3035,19.2991,19.7435,19.882,19.3595,19.3538,19.7958,19.9388
+dinov2_base,base,multi_microbatch,"[40, 40]",2,80,verified_high_repeat,3000,19.8086,19.8016,20.2783,20.4667,19.8653,19.8602,20.3325,20.5197
+dinov2_base,base,multi_microbatch,"[41, 41]",2,82,screened_200runs,200,20.2375,20.2376,20.6214,20.8182,20.2948,20.2931,20.6798,20.8719
+dinov2_base,base,multi_microbatch,[96],1,96,coarse,200,29.0872,29.1205,29.5548,29.6907,29.1485,29.1849,29.6039,29.7399
+dinov2_base,base,multi_microbatch,[128],1,128,coarse,200,40.3884,40.4484,40.829,41.0993,40.4512,40.5101,40.8893,41.1482
+dinov2_base,base,multi_microbatch,[146],1,146,boundary_refine,200,43.4468,43.594,43.9717,44.2685,43.5092,43.6589,44.0278,44.3249
+dinov2_base,base,multi_microbatch,[148],1,148,boundary_refine,200,43.9423,44.0919,44.4183,44.5657,44.0046,44.1464,44.4775,44.6406
+dinov2_base,base,multi_microbatch,[150],1,150,boundary_refine,200,45.3525,45.4741,45.9462,46.0176,45.4127,45.5412,46.0067,46.0673
+dinov2_base,base,multi_microbatch,[151],1,151,boundary_refine,200,45.7643,45.8475,46.3566,46.5518,45.8247,45.9162,46.4094,46.6102
+dinov2_base,base,multi_microbatch,[152],1,152,boundary_refine,200,45.9778,46.058,46.4642,46.6846,46.0377,46.1193,46.5222,46.7415
+dinov2_base,base,multi_microbatch,[153],1,153,boundary_refine,200,46.1788,46.2801,46.7337,46.9986,46.2393,46.3509,46.7947,47.0544
+dinov2_base,base,multi_microbatch,[154],1,154,boundary_refine,200,46.3482,46.4963,46.9095,47.0652,46.4086,46.555,46.9649,47.1246
+dinov2_base,base,multi_microbatch,[155],1,155,boundary_refine,200,46.7039,46.7055,47.1952,50.3604,46.7677,46.7727,47.2497,50.4235
+dinov2_base,base,multi_microbatch,[156],1,156,boundary_refine,200,46.9375,47.0164,47.3755,47.4932,47.0795,47.0814,47.4346,47.5645
+dinov2_base,base,multi_microbatch,[157],1,157,boundary_refine,200,47.3261,47.2959,47.727,49.558,47.3852,47.3538,47.7819,49.6173
+dinov2_base,base,multi_microbatch,[158],1,158,boundary_refine,200,47.3343,47.4597,47.8808,48.0125,47.4013,47.5203,47.9468,48.0661
+dinov2_base,base,multi_microbatch,[159],1,159,boundary_refine,200,47.6947,47.8111,48.2223,48.4048,47.7557,47.871,48.2797,48.465
+dinov2_base,base,multi_microbatch,[160],1,160,boundary_refine,200,48.0715,48.1489,48.6173,48.8145,48.1317,48.2113,48.6693,48.8896
+dinov2_base,base,multi_microbatch,[161],1,161,verified_high_repeat,900,48.7113,48.4437,50.5234,51.6073,48.8868,48.5093,50.7953,54.3039
+dinov2_base,base,multi_microbatch,[162],1,162,verified_high_repeat,900,49.0869,48.6359,50.7536,58.8114,49.1499,48.7035,50.8078,58.8671
+dinov2_base,base,multi_microbatch,[163],1,163,boundary_refine,200,48.6333,48.751,49.1491,49.3101,48.6948,48.8078,49.2131,49.3645
+dinov2_base,base,multi_microbatch,[164],1,164,boundary_refine,200,48.8919,49.0394,49.4234,49.6654,48.9508,49.0984,49.4885,49.7222
+dinov2_base,base,multi_microbatch,"[41, 41, 41, 41]",4,164,screened_200runs,100,40.2004,40.2985,40.7495,40.8765,40.2575,40.3588,40.8043,40.936
+dinov2_base,base,multi_microbatch,[165],1,165,verified_high_repeat,900,49.6766,49.4139,51.5544,52.6601,49.8209,49.4726,51.884,53.9064
+dinov2_base,base,multi_microbatch,[166],1,166,verified_high_repeat,900,50.5232,50.6264,52.2505,52.8597,50.8581,50.8281,52.6709,60.4391
+dinov2_base,base,multi_microbatch,[167],1,167,boundary_refine,200,49.7831,49.9572,50.3663,50.5591,49.8427,50.0195,50.4197,50.6111
+dinov2_base,base,multi_microbatch,"[42, 42, 42, 41]",4,167,screened_200runs,100,42.8001,42.7954,43.7824,44.4107,42.8588,42.8552,43.8475,44.4713
+dinov2_base,base,multi_microbatch,"[42, 42, 42, 42]",4,168,screened_200runs,100,40.8865,40.7735,41.3926,45.4334,40.9483,40.8385,41.4549,45.4871
+dinov2_base,base,multi_microbatch,"[35, 35, 35, 35, 35]",5,175,screened_200runs,100,44.7849,44.8751,45.4506,45.563,44.8502,44.9351,45.4997,45.711
+dinov2_base,base,multi_microbatch,"[41, 41, 41, 41, 12]",5,176,screened_200runs,100,46.1239,46.1306,46.961,47.3979,46.1811,46.1887,47.0165,47.4601
+dinov2_base,base,multi_microbatch,"[61, 41, 41, 41]",4,184,screened_200runs,100,48.1872,48.2154,48.9239,49.0458,48.2507,48.271,48.9788,49.1103
+dinov2_base,base,multi_microbatch,"[37, 37, 37, 37, 37]",5,185,screened_200runs,100,47.2959,47.3871,47.9807,48.1401,47.3575,47.4446,48.0458,48.2017
+dinov2_base,base,multi_microbatch,"[38, 38, 38, 38, 38]",5,190,verified_high_repeat,900,47.6022,47.616,48.419,48.635,47.6661,47.6759,48.4807,48.6941
+dinov2_base,base,multi_microbatch,"[41, 41, 39, 35, 34]",5,190,screened_200runs,100,49.6246,49.6604,50.4041,50.5275,49.6838,49.7207,50.464,50.5878
+dinov2_base,base,multi_microbatch,[192],1,192,coarse,200,59.9554,60.0087,60.6482,61.7248,60.0191,60.0676,60.7136,61.7836
+dinov2_base,base,multi_microbatch,"[39, 39, 39, 39, 39]",5,195,verified_high_repeat,900,48.3216,48.4059,48.9411,49.1743,48.3851,48.4695,49.0083,49.2287
+dinov2_base,base,multi_microbatch,"[41, 41, 41, 41, 41]",5,205,screened_200runs,100,50.1749,50.2149,50.8973,51.0986,50.2454,50.2777,50.9802,51.1681
+dinov2_base,base,multi_microbatch,[256],1,256,coarse,200,78.8724,79.1369,79.786,79.9602,78.9334,79.1942,79.84,80.0115
+dinov2_base,base,multi_microbatch,[295],1,295,boundary_refine,200,87.4287,87.6624,88.2174,88.5169,87.4933,87.7242,88.3224,88.5707
+dinov2_base,base,multi_microbatch,[297],1,297,boundary_refine,200,100.0717,98.4033,114.5623,122.6594,100.2502,98.5948,114.6394,122.7496
+dinov2_base,base,multi_microbatch,[298],1,298,boundary_refine,200,102.6498,104.0876,110.1303,112.753,102.724,104.1767,110.1882,112.8063
+dinov2_base,base,multi_microbatch,[299],1,299,boundary_refine,200,101.0369,99.9393,114.5325,120.5968,101.3495,100.1678,115.5169,120.7538
+dinov2_base,base,multi_microbatch,[301],1,301,boundary_refine,200,96.3532,92.8565,115.1652,121.1012,96.7667,93.1126,115.2329,121.1764
+dinov2_base,base,multi_microbatch,[302],1,302,boundary_refine,200,98.7747,96.084,111.3432,114.7608,99.114,96.3192,112.0994,114.8388
+dinov2_base,base,multi_microbatch,[303],1,303,boundary_refine,200,96.6535,93.9636,111.4813,114.5003,97.154,94.2371,111.9441,115.7415
+dinov2_base,base,multi_microbatch,[305],1,305,boundary_refine,200,98.5477,94.4864,112.83,120.9974,98.8173,94.6615,112.9068,121.0762
+dinov2_base,base,multi_microbatch,[306],1,306,boundary_refine,200,98.0304,95.3907,109.7449,112.1157,98.7663,95.7894,111.0959,116.5644
+dinov2_base,base,multi_microbatch,[307],1,307,boundary_refine,200,97.5294,95.0886,109.086,114.9335,97.7727,95.3358,109.1494,115.1757
+dinov2_base,base,multi_microbatch,[309],1,309,boundary_refine,200,96.9886,94.8519,110.7386,114.8801,97.2221,94.9839,110.8178,114.9542
+dinov2_base,base,multi_microbatch,[310],1,310,boundary_refine,200,95.0129,94.901,96.6584,109.0886,95.5448,95.0378,97.5214,114.2391
+dinov2_base,base,multi_microbatch,[311],1,311,boundary_refine,200,95.3497,95.3374,97.3838,104.257,95.767,95.5056,97.6782,111.1644
+dinov2_base,base,multi_microbatch,[313],1,313,boundary_refine,200,95.5178,95.8694,97.1934,97.7729,96.1467,96.0319,97.7228,115.9077
+dinov2_base,base,multi_microbatch,[314],1,314,boundary_refine,200,95.8994,96.2058,97.5075,97.8441,96.414,96.3753,98.2786,105.3448
+dinov2_base,base,multi_microbatch,[315],1,315,verified_high_repeat,600,94.6871,93.697,98.3078,111.5507,94.7973,93.7687,98.9223,111.6204
+dinov2_base,base,multi_microbatch,[317],1,317,boundary_refine,200,96.6537,96.8146,98.5371,99.0322,97.1076,96.9644,99.0252,109.0805
+dinov2_base,base,multi_microbatch,[318],1,318,verified_high_repeat,600,94.9948,94.4205,98.1074,99.6761,95.2641,94.4935,98.3602,104.0011
+dinov2_base,base,multi_microbatch,[319],1,319,boundary_refine,200,98.0388,98.2763,99.651,100.155,98.5177,98.4459,100.2373,106.7046
+dinov2_base,base,multi_microbatch,[321],1,321,boundary_refine,200,102.3428,99.1728,116.3705,118.0489,102.7009,99.3131,116.4399,118.2053
+dinov2_base,base,multi_microbatch,[322],1,322,boundary_refine,200,102.2665,99.3678,114.5641,115.8282,102.7858,99.6584,115.1606,116.7647
+dinov2_base,base,multi_microbatch,[323],1,323,boundary_refine,200,98.9701,99.3725,100.6943,101.2874,99.5558,99.4926,102.7932,112.0749
+dinov2_base,base,multi_microbatch,[325],1,325,boundary_refine,200,99.3819,99.7016,101.0899,101.7356,99.9878,99.8799,102.4545,107.1049
+dinov2_base,base,multi_microbatch,[326],1,326,boundary_refine,200,99.5617,99.8851,101.551,102.3203,100.2766,100.0649,105.1919,109.6866
+dinov2_base,base,multi_microbatch,[327],1,327,boundary_refine,200,102.0371,100.4855,114.8767,118.4767,102.3303,100.6595,114.9476,118.5582
+dinov2_base,base,multi_microbatch,[329],1,329,boundary_refine,200,107.0252,110.618,121.5089,130.7056,107.2197,110.7208,121.7243,130.778
+dinov2_base,base,multi_microbatch,[330],1,330,verified_high_repeat,600,103.3193,100.8456,118.0049,124.9529,103.5177,100.9746,118.0595,125.0056
+dinov2_base,base,multi_microbatch,[331],1,331,verified_high_repeat,600,99.3467,98.7345,102.6657,104.3819,99.5049,98.7974,102.9394,105.3919
+dinov2_base,base,multi_microbatch,[333],1,333,boundary_refine,200,99.0795,98.9501,100.4315,101.1105,99.6226,99.0728,101.7747,109.1794
+dinov2_base,base,multi_microbatch,[334],1,334,boundary_refine,200,99.8193,99.347,101.1203,108.9565,100.3847,99.459,104.1752,120.6569
+dinov2_base,base,multi_microbatch,[335],1,335,boundary_refine,200,99.9877,99.4451,101.3325,116.7678,100.4946,99.5834,106.0925,118.3765
+dinov2_base,base,multi_microbatch,"[49, 41, 41, 41, 41, 41, 41, 41]",8,336,screened_200runs,80,85.0761,85.1204,86.3209,87.56,85.1433,85.1883,86.3901,87.6233
+dinov2_base,base,multi_microbatch,[337],1,337,boundary_refine,200,109.8579,108.2168,124.9911,129.3236,110.1326,108.5531,125.8284,129.4065
+dinov2_base,base,multi_microbatch,[338],1,338,boundary_refine,200,106.3145,100.7609,123.2509,127.8366,106.5882,100.8705,123.3148,127.9068
+dinov2_base,base,multi_microbatch,[339],1,339,boundary_refine,200,106.0856,103.5252,117.2954,138.152,114.3903,103.7784,119.0561,330.5607
+dinov2_base,base,multi_microbatch,[341],1,341,boundary_refine,200,104.7544,105.5012,106.3899,106.8832,104.8297,105.5731,106.4736,106.9404
+dinov2_base,base,multi_microbatch,[342],1,342,boundary_refine,200,105.0492,105.7971,106.7633,106.9583,105.1143,105.8623,106.8376,107.0192
+dinov2_base,base,multi_microbatch,[343],1,343,boundary_refine,200,102.1393,102.4209,103.0836,103.2736,102.2045,102.484,103.1495,103.3441
+dinov2_base,base,multi_microbatch,[345],1,345,boundary_refine,200,102.8339,103.1209,103.6948,104.0507,102.8977,103.1858,103.7501,104.1105
+dinov2_base,base,multi_microbatch,[346],1,346,boundary_refine,200,103.1091,103.3615,104.1178,104.5389,103.174,103.4197,104.1889,104.5967
+dinov2_base,base,multi_microbatch,[349],1,349,boundary_refine,200,104.2926,104.5729,105.3442,105.8282,104.3543,104.6324,105.4135,105.8862
+dinov2_base,base,multi_microbatch,"[35, 35, 35, 35, 35, 35, 35, 35, 35, 35]",10,350,screened_200runs,80,89.4729,89.601,90.3206,90.4327,89.5391,89.6659,90.3909,90.4967
+dinov2_base,base,multi_microbatch,"[39, 39, 39, 39, 39, 39, 39, 39, 39]",9,351,screened_200runs,80,87.0293,87.2192,87.9438,88.078,87.0956,87.2839,88.0107,88.1411
+dinov2_base,base,multi_microbatch,"[41, 41, 41, 41, 41, 41, 41, 34, 34]",9,355,screened_200runs,80,90.2539,90.3798,92.4434,92.7568,90.3178,90.4376,92.5023,92.8156
+dinov2_base,base,multi_microbatch,"[40, 40, 40, 40, 40, 40, 40, 40, 40]",9,360,screened_200runs,80,88.9988,89.051,90.2604,90.4678,89.064,89.1431,90.3188,90.524
+dinov2_base,base,multi_microbatch,"[42, 42, 42, 41, 41, 41, 41, 41, 41]",9,372,screened_200runs,80,92.9729,93.1108,94.1186,95.2441,93.034,93.1778,94.1748,95.3288
+dinov2_base,base,multi_microbatch,"[38, 38, 38, 38, 38, 38, 38, 38, 38, 38]",10,380,screened_200runs,80,95.5658,95.6712,96.697,96.8877,95.6289,95.7291,96.7573,96.9615
+dinov2_base,base,multi_microbatch,"[57, 41, 41, 41, 41, 41, 41, 41, 39]",9,383,screened_200runs,80,96.844,96.8964,97.9922,99.1328,96.9044,96.9516,98.0501,99.201
+dinov2_base,base,multi_microbatch,[384],1,384,coarse,200,118.3396,118.5484,119.11,119.4277,118.4016,118.607,119.1625,119.4896
+dinov2_base,base,multi_microbatch,"[35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35]",11,385,verified_high_repeat,600,98.4336,98.5964,99.5708,99.9179,98.4976,98.6622,99.6265,99.9745
+dinov2_base,base,multi_microbatch,"[39, 39, 39, 39, 39, 39, 39, 39, 39, 39]",10,390,verified_high_repeat,600,96.1937,96.3082,97.2721,97.7799,96.2583,96.3723,97.3743,97.8396
+dinov2_base,base,multi_microbatch,"[41, 41, 41, 41, 41, 41, 41, 41, 41, 41]",10,410,screened_200runs,80,101.1431,101.4532,102.0321,102.1413,101.2082,101.5122,102.0895,102.1982
+dinov2_base,base,multi_microbatch,[512],1,512,coarse,200,157.1566,157.1383,158.7587,159.9389,157.2221,157.1972,158.8208,160.0001
+dinov2_base,base,single_batch,[1],1,1,coarse,200,1.8637,1.838,2.0265,2.0728,1.8877,1.8593,2.0503,2.1055
+dinov2_base,base,single_batch,[2],1,2,coarse,200,1.9055,1.8555,2.0848,2.1893,1.9321,1.8779,2.1204,2.2088
+dinov2_base,base,single_batch,[4],1,4,coarse,200,2.1267,2.0859,2.3147,2.4783,2.167,2.1137,2.3643,2.527
+dinov2_base,base,single_batch,[8],1,8,coarse,200,2.9116,2.8754,3.0878,3.2659,2.94,2.8988,3.1155,3.3013
+dinov2_base,base,single_batch,[12],1,12,coarse,200,3.5472,3.4693,3.8218,3.9917,3.5765,3.5069,3.8487,4.0382
+dinov2_base,base,single_batch,[16],1,16,coarse,200,4.4026,4.3284,4.7199,4.9496,4.4392,4.3818,4.7558,4.9862
+dinov2_base,base,single_batch,[24],1,24,coarse,200,6.8241,6.8342,7.1307,7.2119,6.8649,6.8809,7.1664,7.2562
+dinov2_base,base,single_batch,[30],1,30,boundary_refine,200,8.2854,8.134,9.0132,10.0123,8.56,8.2607,10.0217,13.3928
+dinov2_base,base,single_batch,[31],1,31,verified_high_repeat,3000,8.4045,8.2064,9.6677,10.2925,8.4516,8.2479,9.7188,10.3617
+dinov2_base,base,single_batch,[32],1,32,verified_high_repeat,3000,8.6476,8.5361,9.0971,10.315,8.996,8.591,9.6337,23.7205
+dinov2_base,base,single_batch,[33],1,33,boundary_refine,200,8.7062,8.7122,9.0196,9.1556,8.7491,8.754,9.0533,9.1967
+dinov2_base,base,single_batch,[34],1,34,boundary_refine,200,8.8448,8.853,9.1545,9.2539,8.8916,8.8968,9.2095,9.29
+dinov2_base,base,single_batch,[35],1,35,boundary_refine,200,9.0287,9.0348,9.3742,9.5103,9.0782,9.0747,9.4109,9.5637
+dinov2_base,base,single_batch,[36],1,36,boundary_refine,200,9.3433,9.344,9.6637,9.7261,9.3877,9.3866,9.7071,9.7882
+dinov2_base,base,single_batch,[37],1,37,verified_high_repeat,3000,9.5873,9.5086,10.1072,11.1342,9.7772,9.5563,10.395,13.9383
+dinov2_base,base,single_batch,[38],1,38,boundary_refine,200,9.7082,9.7084,10.0275,10.0638,9.7529,9.7498,10.0677,10.1028
+dinov2_base,base,single_batch,[39],1,39,boundary_refine,200,9.8621,9.8667,10.1829,10.2593,9.9023,9.9061,10.2229,10.3035
+dinov2_base,base,single_batch,[40],1,40,boundary_refine,200,10.1743,10.1509,10.4557,10.5245,10.2167,10.1891,10.512,10.5612
+dinov2_base,base,single_batch,[41],1,41,boundary_refine,200,10.2893,10.287,10.6076,10.6846,10.3361,10.3264,10.6484,10.7319
+dinov2_base,base,single_batch,[42],1,42,verified_high_repeat,3000,10.6437,10.2973,12.3966,12.9146,10.7057,10.3442,12.4729,12.9742
+dinov2_base,base,single_batch,[43],1,43,boundary_refine,200,11.706,11.6058,12.1307,13.5542,11.7558,11.6531,12.1982,13.6099
+dinov2_base,base,single_batch,[44],1,44,boundary_refine,200,11.7986,11.7474,12.1055,12.2971,11.8465,11.7944,12.1755,12.3587
+dinov2_base,base,single_batch,[45],1,45,boundary_refine,200,11.9521,11.9091,12.2626,12.3727,11.9987,11.9544,12.3115,12.4258
+dinov2_base,base,single_batch,[46],1,46,boundary_refine,200,12.1267,12.093,12.4363,12.5977,12.1782,12.1409,12.5024,12.6541
+dinov2_base,base,single_batch,[47],1,47,boundary_refine,200,12.2661,12.2419,12.6278,12.8145,12.3136,12.2931,12.6751,12.8599
+dinov2_base,base,single_batch,[48],1,48,coarse,200,12.7219,12.61,13.2061,15.7979,12.7758,12.6626,13.2532,15.8554
+dinov2_base,base,single_batch,[49],1,49,boundary_refine,200,12.7135,12.6892,13.0466,13.2047,12.7594,12.7317,13.1124,13.2494
+dinov2_base,base,single_batch,[57],1,57,boundary_refine,200,14.9735,14.9496,15.4449,15.611,15.0233,15.0097,15.5121,15.658
+dinov2_base,base,single_batch,[59],1,59,boundary_refine,200,15.4924,15.4798,15.897,16.0311,15.5525,15.5344,15.968,16.0905
+dinov2_base,base,single_batch,[60],1,60,boundary_refine,200,15.7386,15.7121,16.2066,16.2819,15.7871,15.7659,16.2687,16.3482
+dinov2_base,base,single_batch,[61],1,61,boundary_refine,200,15.9638,15.914,16.4977,16.7909,16.017,15.9674,16.5754,16.8787
+dinov2_base,base,single_batch,[62],1,62,boundary_refine,200,16.3217,16.341,16.7405,16.8562,16.3752,16.3966,16.7946,16.9138
+dinov2_base,base,single_batch,[63],1,63,boundary_refine,200,16.5103,16.5356,16.9739,17.0602,16.5618,16.5844,17.0235,17.1065
+dinov2_base,base,single_batch,[64],1,64,coarse,200,18.1264,18.1344,18.605,18.7393,18.1817,18.1832,18.6726,18.7811
+dinov2_base,base,single_batch,[65],1,65,boundary_refine,200,18.1324,18.1443,18.5863,18.6527,18.1862,18.1898,18.6346,18.7145
+dinov2_base,base,single_batch,[66],1,66,verified_high_repeat,3000,18.7405,18.5436,19.8451,21.0139,18.9393,18.6401,20.1821,25.0591
+dinov2_base,base,single_batch,[67],1,67,boundary_refine,200,18.6385,18.6551,19.0114,19.1101,18.6936,18.7117,19.0692,19.1629
+dinov2_base,base,single_batch,[68],1,68,boundary_refine,200,18.8781,18.8539,19.2513,19.4128,18.9353,18.9179,19.3089,19.4945
+dinov2_base,base,single_batch,[69],1,69,boundary_refine,200,19.0704,19.1022,19.5055,19.6199,19.1283,19.1511,19.5694,19.6791
+dinov2_base,base,single_batch,[70],1,70,verified_high_repeat,3000,20.4629,19.7765,23.2676,25.5766,20.5259,19.8335,23.3926,25.6253
+dinov2_base,base,single_batch,[71],1,71,verified_high_repeat,3000,19.8901,19.797,20.7566,21.6276,20.1103,19.8598,21.1137,26.1302
+dinov2_base,base,single_batch,[72],1,72,boundary_refine,200,19.9384,19.9356,20.3474,20.434,19.9953,19.995,20.4124,20.4918
+dinov2_base,base,single_batch,[73],1,73,boundary_refine,200,20.1592,20.1498,20.5457,20.6572,20.2143,20.2168,20.5939,20.7053
+dinov2_base,base,single_batch,[74],1,74,boundary_refine,200,20.2931,20.2946,20.7061,20.7657,20.3485,20.3524,20.7594,20.8196
+dinov2_base,base,single_batch,[75],1,75,boundary_refine,200,20.682,20.6662,21.0729,21.1632,20.7387,20.7241,21.1279,21.2062
+dinov2_base,base,single_batch,[76],1,76,boundary_refine,200,20.9101,20.9009,21.2912,21.4115,20.9672,20.9576,21.3523,21.464
+dinov2_base,base,single_batch,[77],1,77,boundary_refine,200,21.2023,21.2004,21.6627,21.7582,21.2611,21.2626,21.7289,21.8127
+dinov2_base,base,single_batch,[96],1,96,coarse,200,29.0872,29.1205,29.5548,29.6907,29.1485,29.1849,29.6039,29.7399
+dinov2_base,base,single_batch,[128],1,128,coarse,200,40.3884,40.4484,40.829,41.0993,40.4512,40.5101,40.8893,41.1482
+dinov2_base,base,single_batch,[146],1,146,boundary_refine,200,43.4468,43.594,43.9717,44.2685,43.5092,43.6589,44.0278,44.3249
+dinov2_base,base,single_batch,[148],1,148,boundary_refine,200,43.9423,44.0919,44.4183,44.5657,44.0046,44.1464,44.4775,44.6406
+dinov2_base,base,single_batch,[150],1,150,boundary_refine,200,45.3525,45.4741,45.9462,46.0176,45.4127,45.5412,46.0067,46.0673
+dinov2_base,base,single_batch,[151],1,151,boundary_refine,200,45.7643,45.8475,46.3566,46.5518,45.8247,45.9162,46.4094,46.6102
+dinov2_base,base,single_batch,[152],1,152,boundary_refine,200,45.9778,46.058,46.4642,46.6846,46.0377,46.1193,46.5222,46.7415
+dinov2_base,base,single_batch,[153],1,153,boundary_refine,200,46.1788,46.2801,46.7337,46.9986,46.2393,46.3509,46.7947,47.0544
+dinov2_base,base,single_batch,[154],1,154,boundary_refine,200,46.3482,46.4963,46.9095,47.0652,46.4086,46.555,46.9649,47.1246
+dinov2_base,base,single_batch,[155],1,155,boundary_refine,200,46.7039,46.7055,47.1952,50.3604,46.7677,46.7727,47.2497,50.4235
+dinov2_base,base,single_batch,[156],1,156,boundary_refine,200,46.9375,47.0164,47.3755,47.4932,47.0795,47.0814,47.4346,47.5645
+dinov2_base,base,single_batch,[157],1,157,boundary_refine,200,47.3261,47.2959,47.727,49.558,47.3852,47.3538,47.7819,49.6173
+dinov2_base,base,single_batch,[158],1,158,boundary_refine,200,47.3343,47.4597,47.8808,48.0125,47.4013,47.5203,47.9468,48.0661
+dinov2_base,base,single_batch,[159],1,159,boundary_refine,200,47.6947,47.8111,48.2223,48.4048,47.7557,47.871,48.2797,48.465
+dinov2_base,base,single_batch,[160],1,160,boundary_refine,200,48.0715,48.1489,48.6173,48.8145,48.1317,48.2113,48.6693,48.8896
+dinov2_base,base,single_batch,[161],1,161,verified_high_repeat,900,48.7113,48.4437,50.5234,51.6073,48.8868,48.5093,50.7953,54.3039
+dinov2_base,base,single_batch,[162],1,162,verified_high_repeat,900,49.0869,48.6359,50.7536,58.8114,49.1499,48.7035,50.8078,58.8671
+dinov2_base,base,single_batch,[163],1,163,boundary_refine,200,48.6333,48.751,49.1491,49.3101,48.6948,48.8078,49.2131,49.3645
+dinov2_base,base,single_batch,[164],1,164,boundary_refine,200,48.8919,49.0394,49.4234,49.6654,48.9508,49.0984,49.4885,49.7222
+dinov2_base,base,single_batch,[165],1,165,verified_high_repeat,900,49.6766,49.4139,51.5544,52.6601,49.8209,49.4726,51.884,53.9064
+dinov2_base,base,single_batch,[166],1,166,verified_high_repeat,900,50.5232,50.6264,52.2505,52.8597,50.8581,50.8281,52.6709,60.4391
+dinov2_base,base,single_batch,[167],1,167,boundary_refine,200,49.7831,49.9572,50.3663,50.5591,49.8427,50.0195,50.4197,50.6111
+dinov2_base,base,single_batch,[192],1,192,coarse,200,59.9554,60.0087,60.6482,61.7248,60.0191,60.0676,60.7136,61.7836
+dinov2_base,base,single_batch,[256],1,256,coarse,200,78.8724,79.1369,79.786,79.9602,78.9334,79.1942,79.84,80.0115
+dinov2_base,base,single_batch,[295],1,295,boundary_refine,200,87.4287,87.6624,88.2174,88.5169,87.4933,87.7242,88.3224,88.5707
+dinov2_base,base,single_batch,[297],1,297,boundary_refine,200,100.0717,98.4033,114.5623,122.6594,100.2502,98.5948,114.6394,122.7496
+dinov2_base,base,single_batch,[298],1,298,boundary_refine,200,102.6498,104.0876,110.1303,112.753,102.724,104.1767,110.1882,112.8063
+dinov2_base,base,single_batch,[299],1,299,boundary_refine,200,101.0369,99.9393,114.5325,120.5968,101.3495,100.1678,115.5169,120.7538
+dinov2_base,base,single_batch,[301],1,301,boundary_refine,200,96.3532,92.8565,115.1652,121.1012,96.7667,93.1126,115.2329,121.1764
+dinov2_base,base,single_batch,[302],1,302,boundary_refine,200,98.7747,96.084,111.3432,114.7608,99.114,96.3192,112.0994,114.8388
+dinov2_base,base,single_batch,[303],1,303,boundary_refine,200,96.6535,93.9636,111.4813,114.5003,97.154,94.2371,111.9441,115.7415
+dinov2_base,base,single_batch,[305],1,305,boundary_refine,200,98.5477,94.4864,112.83,120.9974,98.8173,94.6615,112.9068,121.0762
+dinov2_base,base,single_batch,[306],1,306,boundary_refine,200,98.0304,95.3907,109.7449,112.1157,98.7663,95.7894,111.0959,116.5644
+dinov2_base,base,single_batch,[307],1,307,boundary_refine,200,97.5294,95.0886,109.086,114.9335,97.7727,95.3358,109.1494,115.1757
+dinov2_base,base,single_batch,[309],1,309,boundary_refine,200,96.9886,94.8519,110.7386,114.8801,97.2221,94.9839,110.8178,114.9542
+dinov2_base,base,single_batch,[310],1,310,boundary_refine,200,95.0129,94.901,96.6584,109.0886,95.5448,95.0378,97.5214,114.2391
+dinov2_base,base,single_batch,[311],1,311,boundary_refine,200,95.3497,95.3374,97.3838,104.257,95.767,95.5056,97.6782,111.1644
+dinov2_base,base,single_batch,[313],1,313,boundary_refine,200,95.5178,95.8694,97.1934,97.7729,96.1467,96.0319,97.7228,115.9077
+dinov2_base,base,single_batch,[314],1,314,boundary_refine,200,95.8994,96.2058,97.5075,97.8441,96.414,96.3753,98.2786,105.3448
+dinov2_base,base,single_batch,[315],1,315,verified_high_repeat,600,94.6871,93.697,98.3078,111.5507,94.7973,93.7687,98.9223,111.6204
+dinov2_base,base,single_batch,[317],1,317,boundary_refine,200,96.6537,96.8146,98.5371,99.0322,97.1076,96.9644,99.0252,109.0805
+dinov2_base,base,single_batch,[318],1,318,verified_high_repeat,600,94.9948,94.4205,98.1074,99.6761,95.2641,94.4935,98.3602,104.0011
+dinov2_base,base,single_batch,[319],1,319,boundary_refine,200,98.0388,98.2763,99.651,100.155,98.5177,98.4459,100.2373,106.7046
+dinov2_base,base,single_batch,[321],1,321,boundary_refine,200,102.3428,99.1728,116.3705,118.0489,102.7009,99.3131,116.4399,118.2053
+dinov2_base,base,single_batch,[322],1,322,boundary_refine,200,102.2665,99.3678,114.5641,115.8282,102.7858,99.6584,115.1606,116.7647
+dinov2_base,base,single_batch,[323],1,323,boundary_refine,200,98.9701,99.3725,100.6943,101.2874,99.5558,99.4926,102.7932,112.0749
+dinov2_base,base,single_batch,[325],1,325,boundary_refine,200,99.3819,99.7016,101.0899,101.7356,99.9878,99.8799,102.4545,107.1049
+dinov2_base,base,single_batch,[326],1,326,boundary_refine,200,99.5617,99.8851,101.551,102.3203,100.2766,100.0649,105.1919,109.6866
+dinov2_base,base,single_batch,[327],1,327,boundary_refine,200,102.0371,100.4855,114.8767,118.4767,102.3303,100.6595,114.9476,118.5582
+dinov2_base,base,single_batch,[329],1,329,boundary_refine,200,107.0252,110.618,121.5089,130.7056,107.2197,110.7208,121.7243,130.778
+dinov2_base,base,single_batch,[330],1,330,verified_high_repeat,600,103.3193,100.8456,118.0049,124.9529,103.5177,100.9746,118.0595,125.0056
+dinov2_base,base,single_batch,[331],1,331,verified_high_repeat,600,99.3467,98.7345,102.6657,104.3819,99.5049,98.7974,102.9394,105.3919
+dinov2_base,base,single_batch,[333],1,333,boundary_refine,200,99.0795,98.9501,100.4315,101.1105,99.6226,99.0728,101.7747,109.1794
+dinov2_base,base,single_batch,[334],1,334,boundary_refine,200,99.8193,99.347,101.1203,108.9565,100.3847,99.459,104.1752,120.6569
+dinov2_base,base,single_batch,[335],1,335,boundary_refine,200,99.9877,99.4451,101.3325,116.7678,100.4946,99.5834,106.0925,118.3765
+dinov2_base,base,single_batch,[337],1,337,boundary_refine,200,109.8579,108.2168,124.9911,129.3236,110.1326,108.5531,125.8284,129.4065
+dinov2_base,base,single_batch,[338],1,338,boundary_refine,200,106.3145,100.7609,123.2509,127.8366,106.5882,100.8705,123.3148,127.9068
+dinov2_base,base,single_batch,[339],1,339,boundary_refine,200,106.0856,103.5252,117.2954,138.152,114.3903,103.7784,119.0561,330.5607
+dinov2_base,base,single_batch,[341],1,341,boundary_refine,200,104.7544,105.5012,106.3899,106.8832,104.8297,105.5731,106.4736,106.9404
+dinov2_base,base,single_batch,[342],1,342,boundary_refine,200,105.0492,105.7971,106.7633,106.9583,105.1143,105.8623,106.8376,107.0192
+dinov2_base,base,single_batch,[343],1,343,boundary_refine,200,102.1393,102.4209,103.0836,103.2736,102.2045,102.484,103.1495,103.3441
+dinov2_base,base,single_batch,[345],1,345,boundary_refine,200,102.8339,103.1209,103.6948,104.0507,102.8977,103.1858,103.7501,104.1105
+dinov2_base,base,single_batch,[346],1,346,boundary_refine,200,103.1091,103.3615,104.1178,104.5389,103.174,103.4197,104.1889,104.5967
+dinov2_base,base,single_batch,[349],1,349,boundary_refine,200,104.2926,104.5729,105.3442,105.8282,104.3543,104.6324,105.4135,105.8862
+dinov2_base,base,single_batch,[384],1,384,coarse,200,118.3396,118.5484,119.11,119.4277,118.4016,118.607,119.1625,119.4896
+dinov2_base,base,single_batch,[512],1,512,coarse,200,157.1566,157.1383,158.7587,159.9389,157.2221,157.1972,158.8208,160.0001
+dinov2_giant,giant,multi_microbatch,[1],1,1,verified_high_repeat,3000,7.7039,7.5324,8.1992,9.8625,7.8167,7.5881,8.3768,12.7586
+dinov2_giant,giant,multi_microbatch,[2],1,2,verified_high_repeat,3000,10.1249,9.7247,12.0038,14.4489,10.3787,9.7878,12.4965,20.8916
+dinov2_giant,giant,multi_microbatch,"[1, 1]",2,2,verified_high_repeat,3000,14.8783,14.8424,15.2419,15.3498,14.9261,14.894,15.2876,15.3999
+dinov2_giant,giant,multi_microbatch,[3],1,3,boundary_refine,200,11.6922,11.5957,12.3446,13.2447,11.7965,11.6837,12.6002,13.9331
+dinov2_giant,giant,multi_microbatch,"[2, 1]",2,3,screened_200runs,200,32.3357,32.1157,34.8439,36.8873,32.3784,32.1548,34.8877,36.9251
+dinov2_giant,giant,multi_microbatch,[4],1,4,verified_high_repeat,3000,15.3239,15.201,16.1678,17.5568,15.5073,15.2561,16.496,21.0586
+dinov2_giant,giant,multi_microbatch,"[2, 2]",2,4,verified_high_repeat,3000,19.0587,19.081,19.4436,19.5461,19.1114,19.1351,19.4956,19.5972
+dinov2_giant,giant,multi_microbatch,"[3, 1]",2,4,screened_200runs,200,32.2489,32.1257,34.1076,35.66,32.289,32.1624,34.1435,35.6896
+dinov2_giant,giant,multi_microbatch,[5],1,5,verified_high_repeat,3000,17.8117,17.367,19.9742,21.5292,17.9363,17.42,20.1882,22.7729
+dinov2_giant,giant,multi_microbatch,[6],1,6,verified_high_repeat,3000,20.0343,19.928,20.7811,21.8872,20.2396,20.0,21.1572,26.7357
+dinov2_giant,giant,multi_microbatch,[7],1,7,boundary_refine,200,22.9811,22.8114,24.1837,27.5212,23.4319,22.9375,25.6451,34.6193
+dinov2_giant,giant,multi_microbatch,[8],1,8,coarse,200,25.8859,25.8964,26.3978,26.5402,25.9477,25.9591,26.4608,26.6045
+dinov2_giant,giant,multi_microbatch,[9],1,9,boundary_refine,200,27.5544,27.5972,28.5496,28.9472,28.0793,27.7469,30.0245,34.9052
+dinov2_giant,giant,multi_microbatch,[10],1,10,boundary_refine,200,31.9113,31.7863,32.9881,38.304,32.4503,31.9225,36.1808,43.0679
+dinov2_giant,giant,multi_microbatch,[11],1,11,boundary_refine,200,35.3585,35.4067,36.2159,36.5083,35.8972,35.5521,38.0491,47.1292
+dinov2_giant,giant,multi_microbatch,[12],1,12,coarse,200,37.6728,37.7266,38.2253,38.3783,37.7319,37.7841,38.2755,38.4456
+dinov2_giant,giant,multi_microbatch,[13],1,13,boundary_refine,200,40.8164,40.6614,41.8597,46.7755,41.1369,40.81,44.2836,47.7526
+dinov2_giant,giant,multi_microbatch,"[9, 4]",2,13,screened_200runs,100,51.8882,51.9551,52.8806,53.6635,51.9451,52.0085,52.9313,53.7169
+dinov2_giant,giant,multi_microbatch,[14],1,14,boundary_refine,200,44.5911,44.4854,45.7449,48.6406,44.8754,44.6816,46.6854,50.1379
+dinov2_giant,giant,multi_microbatch,[15],1,15,verified_high_repeat,900,46.0772,45.5352,47.2161,47.6444,46.3478,45.6416,47.4525,52.9875
+dinov2_giant,giant,multi_microbatch,"[9, 6]",2,15,screened_200runs,100,56.0805,55.9722,57.1994,58.887,56.1422,56.029,57.2567,58.9438
+dinov2_giant,giant,multi_microbatch,[16],1,16,verified_high_repeat,900,48.9854,48.7838,50.624,51.6366,49.1305,48.8422,50.9177,52.8429
+dinov2_giant,giant,multi_microbatch,"[9, 7]",2,16,screened_200runs,100,58.9824,58.8493,61.4231,64.0541,59.0423,58.9132,61.4846,64.1232
+dinov2_giant,giant,multi_microbatch,[17],1,17,verified_high_repeat,900,50.6499,50.5906,52.2386,53.2372,50.8125,50.6682,52.6387,55.9907
+dinov2_giant,giant,multi_microbatch,[18],1,18,boundary_refine,200,55.5537,55.622,57.0375,57.8711,56.464,55.8587,61.8497,67.6112
+dinov2_giant,giant,multi_microbatch,[19],1,19,boundary_refine,200,58.0199,58.0659,59.4383,61.1725,58.7566,58.3803,63.4275,68.664
+dinov2_giant,giant,multi_microbatch,[20],1,20,boundary_refine,200,60.7093,60.7947,62.3113,64.277,61.2452,60.9501,65.4782,71.1825
+dinov2_giant,giant,multi_microbatch,[21],1,21,boundary_refine,200,65.9429,66.0193,67.0772,71.1166,66.8822,66.1583,72.6829,86.8095
+dinov2_giant,giant,multi_microbatch,[22],1,22,boundary_refine,200,68.6281,68.8399,70.0642,72.5271,68.9719,68.9682,71.6479,76.238
+dinov2_giant,giant,multi_microbatch,[23],1,23,boundary_refine,200,70.3482,70.3913,71.8961,74.4258,70.9577,70.5717,76.1941,81.8368
+dinov2_giant,giant,multi_microbatch,[24],1,24,coarse,200,73.297,73.4146,74.2867,74.4467,73.3615,73.4708,74.3529,74.5256
+dinov2_giant,giant,multi_microbatch,[25],1,25,boundary_refine,200,77.3886,77.2838,79.5006,86.7465,78.0203,77.4607,82.8045,90.5467
+dinov2_giant,giant,multi_microbatch,[26],1,26,boundary_refine,200,80.4546,80.5868,82.0737,86.2783,81.3466,80.7781,86.3547,98.4769
+dinov2_giant,giant,multi_microbatch,[27],1,27,boundary_refine,200,82.86,83.0975,84.8122,85.4605,83.1537,83.2293,85.3852,88.7996
+dinov2_giant,giant,multi_microbatch,"[9, 9, 9]",3,27,screened_200runs,80,80.8435,80.9554,81.8602,82.0523,80.9042,81.0126,81.9106,82.1093
+dinov2_giant,giant,multi_microbatch,[28],1,28,boundary_refine,200,87.2774,87.5267,89.0492,89.8408,87.835,87.7157,89.9213,99.0893
+dinov2_giant,giant,multi_microbatch,[29],1,29,boundary_refine,200,91.4356,90.4443,101.7759,109.8603,92.0935,90.7325,105.9268,111.6506
+dinov2_giant,giant,multi_microbatch,"[20, 9]",2,29,screened_200runs,80,94.9383,95.0779,96.2049,97.2205,95.008,95.1385,96.2615,97.3597
+dinov2_giant,giant,multi_microbatch,[30],1,30,verified_high_repeat,600,94.3409,91.4447,104.3627,107.4251,94.4091,91.5145,104.4165,107.4786
+dinov2_giant,giant,multi_microbatch,"[17, 13]",2,30,verified_high_repeat,600,98.3921,98.4328,99.844,101.3948,98.4562,98.5012,99.8972,101.4659
+dinov2_giant,giant,multi_microbatch,[31],1,31,verified_high_repeat,600,94.4233,93.9546,97.0944,98.5335,94.5993,94.0154,97.284,100.8022
+dinov2_giant,giant,multi_microbatch,"[16, 15]",2,31,screened_200runs,80,102.0414,102.2084,103.3886,103.8532,102.1038,102.2683,103.4436,103.9112
+dinov2_giant,giant,multi_microbatch,"[16, 16]",2,32,verified_high_repeat,600,97.0447,97.2399,98.0039,98.3139,97.1079,97.3043,98.0616,98.3665
+dinov2_giant,giant,multi_microbatch,[32],1,32,coarse,200,100.9644,101.0642,102.0427,102.6578,101.0282,101.162,102.1017,102.7172
+dinov2_giant,giant,multi_microbatch,"[17, 15]",2,32,screened_200runs,80,103.8304,103.6508,105.7885,108.6078,103.8951,103.7118,105.8439,108.6724
+dinov2_giant,giant,multi_microbatch,"[17, 16]",2,33,screened_200runs,80,107.1365,107.3182,108.3865,110.5388,107.2017,107.3794,108.4516,110.5987
+dinov2_giant,giant,multi_microbatch,"[17, 17]",2,34,verified_high_repeat,600,99.5072,99.6797,100.8588,101.208,99.5708,99.7436,100.9207,101.2635
+dinov2_giant,giant,multi_microbatch,[48],1,48,coarse,200,158.5962,159.0342,159.7829,160.1062,158.6569,159.0913,159.8421,160.1597
+dinov2_giant,giant,multi_microbatch,[64],1,64,coarse,200,212.9283,213.5117,214.4455,214.8915,212.9877,213.5655,214.5016,214.9529
+dinov2_giant,giant,single_batch,[1],1,1,verified_high_repeat,3000,7.7039,7.5324,8.1992,9.8625,7.8167,7.5881,8.3768,12.7586
+dinov2_giant,giant,single_batch,[2],1,2,verified_high_repeat,3000,10.1249,9.7247,12.0038,14.4489,10.3787,9.7878,12.4965,20.8916
+dinov2_giant,giant,single_batch,[3],1,3,boundary_refine,200,11.6922,11.5957,12.3446,13.2447,11.7965,11.6837,12.6002,13.9331
+dinov2_giant,giant,single_batch,[4],1,4,verified_high_repeat,3000,15.3239,15.201,16.1678,17.5568,15.5073,15.2561,16.496,21.0586
+dinov2_giant,giant,single_batch,[5],1,5,verified_high_repeat,3000,17.8117,17.367,19.9742,21.5292,17.9363,17.42,20.1882,22.7729
+dinov2_giant,giant,single_batch,[6],1,6,verified_high_repeat,3000,20.0343,19.928,20.7811,21.8872,20.2396,20.0,21.1572,26.7357
+dinov2_giant,giant,single_batch,[7],1,7,boundary_refine,200,22.9811,22.8114,24.1837,27.5212,23.4319,22.9375,25.6451,34.6193
+dinov2_giant,giant,single_batch,[8],1,8,coarse,200,25.8859,25.8964,26.3978,26.5402,25.9477,25.9591,26.4608,26.6045
+dinov2_giant,giant,single_batch,[9],1,9,boundary_refine,200,27.5544,27.5972,28.5496,28.9472,28.0793,27.7469,30.0245,34.9052
+dinov2_giant,giant,single_batch,[10],1,10,boundary_refine,200,31.9113,31.7863,32.9881,38.304,32.4503,31.9225,36.1808,43.0679
+dinov2_giant,giant,single_batch,[11],1,11,boundary_refine,200,35.3585,35.4067,36.2159,36.5083,35.8972,35.5521,38.0491,47.1292
+dinov2_giant,giant,single_batch,[12],1,12,coarse,200,37.6728,37.7266,38.2253,38.3783,37.7319,37.7841,38.2755,38.4456
+dinov2_giant,giant,single_batch,[13],1,13,boundary_refine,200,40.8164,40.6614,41.8597,46.7755,41.1369,40.81,44.2836,47.7526
+dinov2_giant,giant,single_batch,[14],1,14,boundary_refine,200,44.5911,44.4854,45.7449,48.6406,44.8754,44.6816,46.6854,50.1379
+dinov2_giant,giant,single_batch,[15],1,15,verified_high_repeat,900,46.0772,45.5352,47.2161,47.6444,46.3478,45.6416,47.4525,52.9875
+dinov2_giant,giant,single_batch,[16],1,16,verified_high_repeat,900,48.9854,48.7838,50.624,51.6366,49.1305,48.8422,50.9177,52.8429
+dinov2_giant,giant,single_batch,[17],1,17,verified_high_repeat,900,50.6499,50.5906,52.2386,53.2372,50.8125,50.6682,52.6387,55.9907
+dinov2_giant,giant,single_batch,[18],1,18,boundary_refine,200,55.5537,55.622,57.0375,57.8711,56.464,55.8587,61.8497,67.6112
+dinov2_giant,giant,single_batch,[19],1,19,boundary_refine,200,58.0199,58.0659,59.4383,61.1725,58.7566,58.3803,63.4275,68.664
+dinov2_giant,giant,single_batch,[20],1,20,boundary_refine,200,60.7093,60.7947,62.3113,64.277,61.2452,60.9501,65.4782,71.1825
+dinov2_giant,giant,single_batch,[21],1,21,boundary_refine,200,65.9429,66.0193,67.0772,71.1166,66.8822,66.1583,72.6829,86.8095
+dinov2_giant,giant,single_batch,[22],1,22,boundary_refine,200,68.6281,68.8399,70.0642,72.5271,68.9719,68.9682,71.6479,76.238
+dinov2_giant,giant,single_batch,[23],1,23,boundary_refine,200,70.3482,70.3913,71.8961,74.4258,70.9577,70.5717,76.1941,81.8368
+dinov2_giant,giant,single_batch,[24],1,24,coarse,200,73.297,73.4146,74.2867,74.4467,73.3615,73.4708,74.3529,74.5256
+dinov2_giant,giant,single_batch,[25],1,25,boundary_refine,200,77.3886,77.2838,79.5006,86.7465,78.0203,77.4607,82.8045,90.5467
+dinov2_giant,giant,single_batch,[26],1,26,boundary_refine,200,80.4546,80.5868,82.0737,86.2783,81.3466,80.7781,86.3547,98.4769
+dinov2_giant,giant,single_batch,[27],1,27,boundary_refine,200,82.86,83.0975,84.8122,85.4605,83.1537,83.2293,85.3852,88.7996
+dinov2_giant,giant,single_batch,[28],1,28,boundary_refine,200,87.2774,87.5267,89.0492,89.8408,87.835,87.7157,89.9213,99.0893
+dinov2_giant,giant,single_batch,[29],1,29,boundary_refine,200,91.4356,90.4443,101.7759,109.8603,92.0935,90.7325,105.9268,111.6506
+dinov2_giant,giant,single_batch,[30],1,30,verified_high_repeat,600,94.3409,91.4447,104.3627,107.4251,94.4091,91.5145,104.4165,107.4786
+dinov2_giant,giant,single_batch,[31],1,31,verified_high_repeat,600,94.4233,93.9546,97.0944,98.5335,94.5993,94.0154,97.284,100.8022
+dinov2_giant,giant,single_batch,[32],1,32,coarse,200,100.9644,101.0642,102.0427,102.6578,101.0282,101.162,102.1017,102.7172
+dinov2_giant,giant,single_batch,[48],1,48,coarse,200,158.5962,159.0342,159.7829,160.1062,158.6569,159.0913,159.8421,160.1597
+dinov2_giant,giant,single_batch,[64],1,64,coarse,200,212.9283,213.5117,214.4455,214.8915,212.9877,213.5655,214.5016,214.9529
+dinov2_large,large,multi_microbatch,[1],1,1,coarse,200,2.9027,2.8385,3.1186,3.2199,2.9375,2.8682,3.1725,3.3533
+dinov2_large,large,multi_microbatch,[2],1,2,coarse,200,3.0307,2.9563,3.3029,3.3706,3.0618,2.9877,3.3354,3.3986
+dinov2_large,large,multi_microbatch,[3],1,3,boundary_refine,200,3.5301,3.4729,3.6957,3.9253,3.5627,3.5094,3.7313,3.9573
+dinov2_large,large,multi_microbatch,[4],1,4,coarse,200,4.9645,4.9899,5.2113,5.3133,4.999,5.0206,5.2501,5.3897
+dinov2_large,large,multi_microbatch,[5],1,5,boundary_refine,200,5.5174,5.4287,5.8362,5.9322,5.551,5.4671,5.8929,5.9864
+dinov2_large,large,multi_microbatch,"[3, 3]",2,6,verified_high_repeat,3000,7.0085,7.0051,7.2755,7.3841,7.0447,7.0414,7.3117,7.4193
+dinov2_large,large,multi_microbatch,[6],1,6,boundary_refine,200,5.8159,5.8556,5.9812,6.1596,5.8556,5.8918,6.0236,6.2023
+dinov2_large,large,multi_microbatch,[7],1,7,boundary_refine,200,6.2124,6.1286,6.4894,6.6492,6.2482,6.1723,6.5308,6.6864
+dinov2_large,large,multi_microbatch,[8],1,8,verified_high_repeat,3000,8.0561,8.0715,8.3547,8.4419,8.0987,8.1096,8.3946,8.4878
+dinov2_large,large,multi_microbatch,"[6, 2]",2,8,screened_200runs,200,16.068,15.9118,17.2386,19.5484,16.1028,15.9469,17.2715,19.5752
+dinov2_large,large,multi_microbatch,"[4, 4]",2,8,screened_200runs,200,9.8239,9.8156,10.0568,10.1386,9.8671,9.852,10.1109,10.1827
+dinov2_large,large,multi_microbatch,[9],1,9,verified_high_repeat,3000,8.5697,8.4736,9.1065,10.1715,8.6963,8.5156,9.3581,12.3309
+dinov2_large,large,multi_microbatch,"[7, 2]",2,9,screened_200runs,200,16.3495,16.1104,17.8381,23.7783,16.3832,16.1588,17.8629,23.8053
+dinov2_large,large,multi_microbatch,"[3, 3, 3]",3,9,screened_200runs,200,10.4261,10.4196,10.6754,10.7884,10.4706,10.4636,10.722,10.8319
+dinov2_large,large,multi_microbatch,[10],1,10,boundary_refine,200,8.9817,8.9948,9.2899,9.3398,9.0219,9.0362,9.33,9.3777
+dinov2_large,large,multi_microbatch,"[7, 3]",2,10,screened_200runs,200,16.8691,16.6932,18.4648,19.298,16.898,16.7177,18.4915,19.3318
+dinov2_large,large,multi_microbatch,[11],1,11,verified_high_repeat,3000,9.697,9.5944,10.2832,11.7363,9.8631,9.669,10.536,14.1276
+dinov2_large,large,multi_microbatch,[12],1,12,coarse,200,10.8665,10.8237,11.2224,11.4199,10.9097,10.8716,11.2755,11.4603
+dinov2_large,large,multi_microbatch,[13],1,13,boundary_refine,200,11.5895,11.5654,11.8764,11.9339,11.6384,11.6098,11.9328,12.0748
+dinov2_large,large,multi_microbatch,[14],1,14,boundary_refine,200,11.9182,11.8764,12.2239,12.2831,11.9661,11.9352,12.2676,12.3511
+dinov2_large,large,multi_microbatch,[15],1,15,boundary_refine,200,12.4142,12.3745,12.7531,13.1322,12.4712,12.434,12.7953,13.1923
+dinov2_large,large,multi_microbatch,[16],1,16,coarse,200,14.1352,14.1279,14.5215,14.6948,14.1873,14.1774,14.5655,14.7486
+dinov2_large,large,multi_microbatch,[17],1,17,boundary_refine,200,14.7856,14.7657,15.1663,15.3104,14.8352,14.8215,15.2098,15.3773
+dinov2_large,large,multi_microbatch,[18],1,18,boundary_refine,200,15.2175,15.1949,15.594,15.7422,15.2654,15.2539,15.6392,15.8024
+dinov2_large,large,multi_microbatch,[19],1,19,boundary_refine,200,15.7402,15.7193,16.1252,16.2304,15.7911,15.7864,16.1717,16.2673
+dinov2_large,large,multi_microbatch,"[12, 7]",2,19,screened_200runs,200,21.9679,21.9284,22.5006,23.9535,22.0081,21.9674,22.5513,24.0096
+dinov2_large,large,multi_microbatch,[20],1,20,boundary_refine,200,17.2036,17.2054,17.5742,17.738,17.2583,17.2531,17.6104,17.8122
+dinov2_large,large,multi_microbatch,"[14, 6]",2,20,screened_200runs,200,22.5593,22.5095,23.1137,24.2855,22.6015,22.5479,23.159,24.3572
+dinov2_large,large,multi_microbatch,[21],1,21,boundary_refine,200,17.7458,17.7395,18.1528,18.2552,17.797,17.7859,18.2069,18.3105
+dinov2_large,large,multi_microbatch,"[14, 7]",2,21,screened_200runs,200,22.6885,22.656,23.1464,23.2679,22.736,22.7161,23.1921,23.3284
+dinov2_large,large,multi_microbatch,[22],1,22,boundary_refine,200,18.1361,18.1293,18.5951,18.6789,18.1891,18.1754,18.6536,18.7286
+dinov2_large,large,multi_microbatch,"[15, 7]",2,22,screened_200runs,200,23.0841,23.0527,23.6782,24.052,23.13,23.092,23.7281,24.0956
+dinov2_large,large,multi_microbatch,[23],1,23,verified_high_repeat,3000,18.5488,18.4754,19.3454,19.877,18.6806,18.5345,19.5199,20.9419
+dinov2_large,large,multi_microbatch,"[16, 7]",2,23,screened_200runs,200,25.1489,25.0858,25.6813,26.0219,25.197,25.1297,25.7213,26.0717
+dinov2_large,large,multi_microbatch,[24],1,24,verified_high_repeat,3000,20.5347,20.4666,21.2429,21.9372,20.7076,20.5299,21.4773,23.7485
+dinov2_large,large,multi_microbatch,[25],1,25,boundary_refine,200,21.3824,20.928,23.9747,26.8766,21.5757,20.9896,24.758,31.9264
+dinov2_large,large,multi_microbatch,[26],1,26,boundary_refine,200,22.796,22.0615,26.2772,27.7774,22.8841,22.1427,26.3545,27.8722
+dinov2_large,large,multi_microbatch,[27],1,27,boundary_refine,200,25.4311,25.4894,28.6156,30.9074,25.5371,25.5557,28.8437,30.9813
+dinov2_large,large,multi_microbatch,[28],1,28,boundary_refine,200,26.0699,26.2379,27.4924,28.1504,26.1458,26.3398,27.5561,28.2102
+dinov2_large,large,multi_microbatch,[32],1,32,coarse,200,26.1586,26.1676,26.661,26.9099,26.2195,26.2228,26.7152,26.9632
+dinov2_large,large,multi_microbatch,"[15, 15, 15]",3,45,screened_200runs,100,36.4961,36.4877,37.0465,37.1294,36.5595,36.5638,37.1067,37.1887
+dinov2_large,large,multi_microbatch,"[23, 23]",2,46,screened_200runs,100,36.2983,36.3616,36.7753,36.8183,36.361,36.4302,36.8371,36.8782
+dinov2_large,large,multi_microbatch,[47],1,47,boundary_refine,200,42.342,40.4838,49.7772,52.5443,42.5955,40.5993,50.2985,52.8833
+dinov2_large,large,multi_microbatch,[48],1,48,verified_high_repeat,900,43.2291,41.9103,47.9044,49.2833,43.2965,41.9642,47.989,49.3393
+dinov2_large,large,multi_microbatch,[49],1,49,boundary_refine,200,44.1464,43.0555,51.3576,54.1853,44.6203,43.164,52.5414,60.5321
+dinov2_large,large,multi_microbatch,[50],1,50,boundary_refine,200,46.4129,44.0032,53.8553,57.6804,46.7611,44.2195,54.11,58.6421
+dinov2_large,large,multi_microbatch,[51],1,51,boundary_refine,200,45.7281,44.632,53.4302,56.036,46.0899,44.7668,53.6594,56.7966
+dinov2_large,large,multi_microbatch,"[32, 19]",2,51,screened_200runs,100,46.3364,46.319,47.0868,48.819,46.4012,46.4052,47.1811,48.8861
+dinov2_large,large,multi_microbatch,[52],1,52,boundary_refine,200,50.607,49.2302,57.5148,59.8973,50.8988,49.7889,58.0547,60.2224
+dinov2_large,large,multi_microbatch,[53],1,53,boundary_refine,200,49.9306,48.7532,57.0897,60.1654,50.2436,48.8765,57.4239,60.6308
+dinov2_large,large,multi_microbatch,[54],1,54,boundary_refine,200,49.5469,47.8848,56.0569,59.6263,49.855,48.0244,56.6095,60.2653
+dinov2_large,large,multi_microbatch,"[18, 18, 18]",3,54,screened_200runs,100,44.3045,44.3704,44.7492,44.8816,44.3657,44.4261,44.8105,44.9429
+dinov2_large,large,multi_microbatch,[55],1,55,boundary_refine,200,51.4616,50.2702,56.4583,58.8183,51.7843,51.1746,56.8703,59.0147
+dinov2_large,large,multi_microbatch,"[32, 23]",2,55,screened_200runs,100,49.1395,49.1842,49.8207,50.0652,49.1995,49.2418,49.8767,50.1263
+dinov2_large,large,multi_microbatch,[56],1,56,boundary_refine,200,52.1476,50.4392,60.215,61.3871,52.5982,50.6372,60.6777,62.5569
+dinov2_large,large,multi_microbatch,"[14, 14, 14, 14]",4,56,screened_200runs,100,47.465,47.3937,47.8121,51.7108,47.5283,47.4517,47.8703,51.7769
+dinov2_large,large,multi_microbatch,"[19, 19, 19]",3,57,verified_high_repeat,900,46.5335,46.5338,47.2548,47.5239,46.5963,46.5992,47.3218,47.5782
+dinov2_large,large,multi_microbatch,[57],1,57,boundary_refine,200,53.2934,51.4861,58.7372,60.6519,53.6712,51.719,59.2182,63.1068
+dinov2_large,large,multi_microbatch,[58],1,58,boundary_refine,200,54.0748,52.2972,60.2488,61.5643,54.4187,52.4382,60.7514,70.7144
+dinov2_large,large,multi_microbatch,"[32, 26]",2,58,screened_200runs,100,51.7843,51.7427,52.769,54.418,51.8543,51.8072,52.837,54.4712
+dinov2_large,large,multi_microbatch,"[23, 23, 12]",3,58,screened_200runs,100,52.2194,52.2598,52.8076,54.1004,52.2835,52.3244,52.8689,54.168
+dinov2_large,large,multi_microbatch,[59],1,59,boundary_refine,200,52.6689,52.8246,53.7753,54.8002,53.3005,53.0083,55.563,68.049
+dinov2_large,large,multi_microbatch,"[15, 15, 15, 15]",4,60,verified_high_repeat,900,48.983,49.0598,49.6659,49.8625,49.0457,49.1335,49.7314,49.9227
+dinov2_large,large,multi_microbatch,[60],1,60,boundary_refine,200,55.6895,54.7041,63.7651,68.2128,56.3663,54.8641,65.0091,69.8092
+dinov2_large,large,multi_microbatch,[61],1,61,boundary_refine,200,59.263,57.5021,67.3463,69.5403,59.6163,57.7002,68.2354,70.0231
+dinov2_large,large,multi_microbatch,[62],1,62,boundary_refine,200,56.4963,56.5038,57.9211,59.5196,56.7545,56.6593,58.1718,62.1747
+dinov2_large,large,multi_microbatch,[63],1,63,boundary_refine,200,57.2948,57.3608,58.8773,59.4082,57.5186,57.469,59.1064,60.1132
+dinov2_large,large,multi_microbatch,[64],1,64,coarse,200,58.0403,58.1667,58.6902,58.9168,58.1037,58.2239,58.7639,58.9688
+dinov2_large,large,multi_microbatch,"[32, 32]",2,64,screened_200runs,100,52.0558,52.1681,52.5455,52.7696,52.1188,52.2302,52.602,52.8216
+dinov2_large,large,multi_microbatch,[65],1,65,boundary_refine,200,66.2699,66.6427,71.0112,72.3913,66.3581,66.6962,71.0853,72.4533
+dinov2_large,large,multi_microbatch,[94],1,94,boundary_refine,200,92.6042,90.3725,105.8988,110.5195,92.9209,90.4876,105.9837,110.5725
+dinov2_large,large,multi_microbatch,[95],1,95,boundary_refine,200,90.7666,91.0039,92.388,94.056,91.268,91.0946,93.6593,100.2571
+dinov2_large,large,multi_microbatch,[96],1,96,coarse,200,92.8494,93.0093,93.6279,94.0693,92.9127,93.0887,93.6969,94.1213
+dinov2_large,large,multi_microbatch,[97],1,97,boundary_refine,200,93.9959,93.5055,97.3083,110.3382,94.4071,93.6366,100.4658,113.7019
+dinov2_large,large,multi_microbatch,[98],1,98,boundary_refine,200,99.3498,95.5699,111.4663,118.0804,100.161,96.1038,113.3084,120.1126
+dinov2_large,large,multi_microbatch,[99],1,99,boundary_refine,200,100.7851,96.5151,115.8849,120.2488,101.101,96.7084,117.4973,122.9151
+dinov2_large,large,multi_microbatch,[100],1,100,verified_high_repeat,600,97.1469,94.0282,111.0911,114.9414,97.2096,94.0963,111.1578,115.0021
+dinov2_large,large,multi_microbatch,[101],1,101,verified_high_repeat,600,98.4268,94.8434,111.922,120.8995,98.4948,94.9037,111.9779,120.9564
+dinov2_large,large,multi_microbatch,[102],1,102,verified_high_repeat,600,98.9738,95.5197,110.5932,113.58,99.045,95.5798,110.6565,113.6341
+dinov2_large,large,multi_microbatch,[103],1,103,boundary_refine,200,99.1093,99.0162,100.6055,109.2508,99.8729,99.2815,103.9966,125.1755
+dinov2_large,large,multi_microbatch,"[32, 25, 23, 23]",4,103,screened_200runs,80,87.896,87.9651,89.0616,89.3124,87.9554,88.023,89.12,89.3763
+dinov2_large,large,multi_microbatch,[104],1,104,boundary_refine,200,100.6557,100.9315,102.5907,104.6271,101.3731,101.0737,106.3512,116.0523
+dinov2_large,large,multi_microbatch,[105],1,105,boundary_refine,200,103.8493,101.7266,120.5089,125.0411,104.3501,101.9352,121.279,125.2512
+dinov2_large,large,multi_microbatch,"[21, 21, 21, 21, 21]",5,105,screened_200runs,80,87.8471,88.0159,88.6109,89.1137,87.9091,88.0757,88.6687,89.1716
+dinov2_large,large,multi_microbatch,[106],1,106,boundary_refine,200,106.722,102.7589,124.2108,130.5419,107.281,102.9909,124.3725,130.6364
+dinov2_large,large,multi_microbatch,[107],1,107,boundary_refine,200,105.6095,102.9753,119.932,124.1897,106.1368,103.1233,120.161,124.713
+dinov2_large,large,multi_microbatch,"[59, 48]",2,107,screened_200runs,80,97.478,97.7167,98.3026,98.4627,97.5395,97.7738,98.3577,98.5174
+dinov2_large,large,multi_microbatch,[108],1,108,boundary_refine,200,111.3145,112.2861,124.4234,128.0743,111.4767,112.4259,124.4802,128.1312
+dinov2_large,large,multi_microbatch,"[18, 18, 18, 18, 18, 18]",6,108,screened_200runs,80,90.094,90.1446,91.0293,95.0264,90.1544,90.2003,91.0852,95.0856
+dinov2_large,large,multi_microbatch,[109],1,109,boundary_refine,200,108.1228,104.898,124.877,129.0856,108.5318,105.1255,124.9469,130.2726
+dinov2_large,large,multi_microbatch,[110],1,110,boundary_refine,200,105.7838,105.4689,109.2496,112.5034,106.465,105.656,110.8315,128.865
+dinov2_large,large,multi_microbatch,"[22, 22, 22, 22, 22]",5,110,screened_200runs,80,89.3191,89.4882,90.2779,90.4425,89.3852,89.5475,90.3339,90.5005
+dinov2_large,large,multi_microbatch,"[32, 32, 23, 23]",4,110,screened_200runs,80,93.5855,93.8689,94.5865,95.0109,93.6457,93.9271,94.6438,95.0671
+dinov2_large,large,multi_microbatch,[111],1,111,boundary_refine,200,111.9026,107.4494,126.8396,131.1983,112.5123,107.9062,128.4131,134.6733
+dinov2_large,large,multi_microbatch,[112],1,112,boundary_refine,200,113.0299,108.4681,131.3025,134.2351,113.4776,108.656,132.2011,135.4767
+dinov2_large,large,multi_microbatch,[113],1,113,boundary_refine,200,108.4574,108.7436,110.0463,110.8025,108.6678,108.8361,110.3159,112.1703
+dinov2_large,large,multi_microbatch,"[19, 19, 19, 19, 19, 19]",6,114,screened_200runs,80,93.5988,93.7389,94.4498,94.6031,93.6642,93.8159,94.5071,94.6628
+dinov2_large,large,multi_microbatch,"[23, 23, 23, 23, 23]",5,115,verified_high_repeat,600,91.8374,91.9731,92.9816,93.2707,91.9028,92.0359,93.054,93.3304
+dinov2_large,large,multi_microbatch,"[32, 32, 32, 22]",4,118,screened_200runs,80,100.964,101.1159,102.0667,102.2019,101.027,101.174,102.1394,102.2607
+dinov2_large,large,multi_microbatch,"[15, 15, 15, 15, 15, 15, 15, 15]",8,120,verified_high_repeat,600,98.0286,98.1835,99.0936,99.4347,98.0921,98.2453,99.1529,99.5604
+dinov2_large,large,multi_microbatch,[128],1,128,coarse,200,119.7019,119.9682,120.6313,120.8356,119.7636,120.037,120.6897,120.9097
+dinov2_large,large,multi_microbatch,"[32, 32, 32, 32]",4,128,screened_200runs,80,104.6941,104.7839,105.6642,106.2548,104.7586,104.8415,105.7261,106.311
+dinov2_large,large,multi_microbatch,[192],1,192,coarse,200,182.4257,183.0041,183.7201,184.0622,182.4854,183.0664,183.7818,184.1207
+dinov2_large,large,single_batch,[1],1,1,coarse,200,2.9027,2.8385,3.1186,3.2199,2.9375,2.8682,3.1725,3.3533
+dinov2_large,large,single_batch,[2],1,2,coarse,200,3.0307,2.9563,3.3029,3.3706,3.0618,2.9877,3.3354,3.3986
+dinov2_large,large,single_batch,[3],1,3,boundary_refine,200,3.5301,3.4729,3.6957,3.9253,3.5627,3.5094,3.7313,3.9573
+dinov2_large,large,single_batch,[4],1,4,coarse,200,4.9645,4.9899,5.2113,5.3133,4.999,5.0206,5.2501,5.3897
+dinov2_large,large,single_batch,[5],1,5,boundary_refine,200,5.5174,5.4287,5.8362,5.9322,5.551,5.4671,5.8929,5.9864
+dinov2_large,large,single_batch,[6],1,6,boundary_refine,200,5.8159,5.8556,5.9812,6.1596,5.8556,5.8918,6.0236,6.2023
+dinov2_large,large,single_batch,[7],1,7,boundary_refine,200,6.2124,6.1286,6.4894,6.6492,6.2482,6.1723,6.5308,6.6864
+dinov2_large,large,single_batch,[8],1,8,coarse,200,8.113,8.0993,8.4161,8.5948,8.1533,8.1379,8.4572,8.6346
+dinov2_large,large,single_batch,[9],1,9,verified_high_repeat,3000,8.5697,8.4736,9.1065,10.1715,8.6963,8.5156,9.3581,12.3309
+dinov2_large,large,single_batch,[10],1,10,boundary_refine,200,8.9817,8.9948,9.2899,9.3398,9.0219,9.0362,9.33,9.3777
+dinov2_large,large,single_batch,[11],1,11,verified_high_repeat,3000,9.697,9.5944,10.2832,11.7363,9.8631,9.669,10.536,14.1276
+dinov2_large,large,single_batch,[12],1,12,coarse,200,10.8665,10.8237,11.2224,11.4199,10.9097,10.8716,11.2755,11.4603
+dinov2_large,large,single_batch,[13],1,13,boundary_refine,200,11.5895,11.5654,11.8764,11.9339,11.6384,11.6098,11.9328,12.0748
+dinov2_large,large,single_batch,[14],1,14,boundary_refine,200,11.9182,11.8764,12.2239,12.2831,11.9661,11.9352,12.2676,12.3511
+dinov2_large,large,single_batch,[15],1,15,boundary_refine,200,12.4142,12.3745,12.7531,13.1322,12.4712,12.434,12.7953,13.1923
+dinov2_large,large,single_batch,[16],1,16,coarse,200,14.1352,14.1279,14.5215,14.6948,14.1873,14.1774,14.5655,14.7486
+dinov2_large,large,single_batch,[17],1,17,boundary_refine,200,14.7856,14.7657,15.1663,15.3104,14.8352,14.8215,15.2098,15.3773
+dinov2_large,large,single_batch,[18],1,18,boundary_refine,200,15.2175,15.1949,15.594,15.7422,15.2654,15.2539,15.6392,15.8024
+dinov2_large,large,single_batch,[19],1,19,boundary_refine,200,15.7402,15.7193,16.1252,16.2304,15.7911,15.7864,16.1717,16.2673
+dinov2_large,large,single_batch,[20],1,20,boundary_refine,200,17.2036,17.2054,17.5742,17.738,17.2583,17.2531,17.6104,17.8122
+dinov2_large,large,single_batch,[21],1,21,boundary_refine,200,17.7458,17.7395,18.1528,18.2552,17.797,17.7859,18.2069,18.3105
+dinov2_large,large,single_batch,[22],1,22,boundary_refine,200,18.1361,18.1293,18.5951,18.6789,18.1891,18.1754,18.6536,18.7286
+dinov2_large,large,single_batch,[23],1,23,verified_high_repeat,3000,18.5488,18.4754,19.3454,19.877,18.6806,18.5345,19.5199,20.9419
+dinov2_large,large,single_batch,[24],1,24,verified_high_repeat,3000,20.5347,20.4666,21.2429,21.9372,20.7076,20.5299,21.4773,23.7485
+dinov2_large,large,single_batch,[25],1,25,boundary_refine,200,21.3824,20.928,23.9747,26.8766,21.5757,20.9896,24.758,31.9264
+dinov2_large,large,single_batch,[26],1,26,boundary_refine,200,22.796,22.0615,26.2772,27.7774,22.8841,22.1427,26.3545,27.8722
+dinov2_large,large,single_batch,[27],1,27,boundary_refine,200,25.4311,25.4894,28.6156,30.9074,25.5371,25.5557,28.8437,30.9813
+dinov2_large,large,single_batch,[28],1,28,boundary_refine,200,26.0699,26.2379,27.4924,28.1504,26.1458,26.3398,27.5561,28.2102
+dinov2_large,large,single_batch,[32],1,32,coarse,200,26.1586,26.1676,26.661,26.9099,26.2195,26.2228,26.7152,26.9632
+dinov2_large,large,single_batch,[47],1,47,boundary_refine,200,42.342,40.4838,49.7772,52.5443,42.5955,40.5993,50.2985,52.8833
+dinov2_large,large,single_batch,[48],1,48,verified_high_repeat,900,43.2291,41.9103,47.9044,49.2833,43.2965,41.9642,47.989,49.3393
+dinov2_large,large,single_batch,[49],1,49,boundary_refine,200,44.1464,43.0555,51.3576,54.1853,44.6203,43.164,52.5414,60.5321
+dinov2_large,large,single_batch,[50],1,50,boundary_refine,200,46.4129,44.0032,53.8553,57.6804,46.7611,44.2195,54.11,58.6421
+dinov2_large,large,single_batch,[51],1,51,boundary_refine,200,45.7281,44.632,53.4302,56.036,46.0899,44.7668,53.6594,56.7966
+dinov2_large,large,single_batch,[52],1,52,boundary_refine,200,50.607,49.2302,57.5148,59.8973,50.8988,49.7889,58.0547,60.2224
+dinov2_large,large,single_batch,[53],1,53,boundary_refine,200,49.9306,48.7532,57.0897,60.1654,50.2436,48.8765,57.4239,60.6308
+dinov2_large,large,single_batch,[54],1,54,boundary_refine,200,49.5469,47.8848,56.0569,59.6263,49.855,48.0244,56.6095,60.2653
+dinov2_large,large,single_batch,[55],1,55,boundary_refine,200,51.4616,50.2702,56.4583,58.8183,51.7843,51.1746,56.8703,59.0147
+dinov2_large,large,single_batch,[56],1,56,boundary_refine,200,52.1476,50.4392,60.215,61.3871,52.5982,50.6372,60.6777,62.5569
+dinov2_large,large,single_batch,[57],1,57,boundary_refine,200,53.2934,51.4861,58.7372,60.6519,53.6712,51.719,59.2182,63.1068
+dinov2_large,large,single_batch,[58],1,58,boundary_refine,200,54.0748,52.2972,60.2488,61.5643,54.4187,52.4382,60.7514,70.7144
+dinov2_large,large,single_batch,[59],1,59,boundary_refine,200,52.6689,52.8246,53.7753,54.8002,53.3005,53.0083,55.563,68.049
+dinov2_large,large,single_batch,[60],1,60,boundary_refine,200,55.6895,54.7041,63.7651,68.2128,56.3663,54.8641,65.0091,69.8092
+dinov2_large,large,single_batch,[61],1,61,boundary_refine,200,59.263,57.5021,67.3463,69.5403,59.6163,57.7002,68.2354,70.0231
+dinov2_large,large,single_batch,[62],1,62,boundary_refine,200,56.4963,56.5038,57.9211,59.5196,56.7545,56.6593,58.1718,62.1747
+dinov2_large,large,single_batch,[63],1,63,boundary_refine,200,57.2948,57.3608,58.8773,59.4082,57.5186,57.469,59.1064,60.1132
+dinov2_large,large,single_batch,[64],1,64,coarse,200,58.0403,58.1667,58.6902,58.9168,58.1037,58.2239,58.7639,58.9688
+dinov2_large,large,single_batch,[65],1,65,boundary_refine,200,66.2699,66.6427,71.0112,72.3913,66.3581,66.6962,71.0853,72.4533
+dinov2_large,large,single_batch,[94],1,94,boundary_refine,200,92.6042,90.3725,105.8988,110.5195,92.9209,90.4876,105.9837,110.5725
+dinov2_large,large,single_batch,[95],1,95,boundary_refine,200,90.7666,91.0039,92.388,94.056,91.268,91.0946,93.6593,100.2571
+dinov2_large,large,single_batch,[96],1,96,coarse,200,92.8494,93.0093,93.6279,94.0693,92.9127,93.0887,93.6969,94.1213
+dinov2_large,large,single_batch,[97],1,97,boundary_refine,200,93.9959,93.5055,97.3083,110.3382,94.4071,93.6366,100.4658,113.7019
+dinov2_large,large,single_batch,[98],1,98,boundary_refine,200,99.3498,95.5699,111.4663,118.0804,100.161,96.1038,113.3084,120.1126
+dinov2_large,large,single_batch,[99],1,99,boundary_refine,200,100.7851,96.5151,115.8849,120.2488,101.101,96.7084,117.4973,122.9151
+dinov2_large,large,single_batch,[100],1,100,verified_high_repeat,600,97.1469,94.0282,111.0911,114.9414,97.2096,94.0963,111.1578,115.0021
+dinov2_large,large,single_batch,[101],1,101,verified_high_repeat,600,98.4268,94.8434,111.922,120.8995,98.4948,94.9037,111.9779,120.9564
+dinov2_large,large,single_batch,[102],1,102,verified_high_repeat,600,98.9738,95.5197,110.5932,113.58,99.045,95.5798,110.6565,113.6341
+dinov2_large,large,single_batch,[103],1,103,boundary_refine,200,99.1093,99.0162,100.6055,109.2508,99.8729,99.2815,103.9966,125.1755
+dinov2_large,large,single_batch,[104],1,104,boundary_refine,200,100.6557,100.9315,102.5907,104.6271,101.3731,101.0737,106.3512,116.0523
+dinov2_large,large,single_batch,[105],1,105,boundary_refine,200,103.8493,101.7266,120.5089,125.0411,104.3501,101.9352,121.279,125.2512
+dinov2_large,large,single_batch,[106],1,106,boundary_refine,200,106.722,102.7589,124.2108,130.5419,107.281,102.9909,124.3725,130.6364
+dinov2_large,large,single_batch,[107],1,107,boundary_refine,200,105.6095,102.9753,119.932,124.1897,106.1368,103.1233,120.161,124.713
+dinov2_large,large,single_batch,[108],1,108,boundary_refine,200,111.3145,112.2861,124.4234,128.0743,111.4767,112.4259,124.4802,128.1312
+dinov2_large,large,single_batch,[109],1,109,boundary_refine,200,108.1228,104.898,124.877,129.0856,108.5318,105.1255,124.9469,130.2726
+dinov2_large,large,single_batch,[110],1,110,boundary_refine,200,105.7838,105.4689,109.2496,112.5034,106.465,105.656,110.8315,128.865
+dinov2_large,large,single_batch,[111],1,111,boundary_refine,200,111.9026,107.4494,126.8396,131.1983,112.5123,107.9062,128.4131,134.6733
+dinov2_large,large,single_batch,[112],1,112,boundary_refine,200,113.0299,108.4681,131.3025,134.2351,113.4776,108.656,132.2011,135.4767
+dinov2_large,large,single_batch,[113],1,113,boundary_refine,200,108.4574,108.7436,110.0463,110.8025,108.6678,108.8361,110.3159,112.1703
+dinov2_large,large,single_batch,[128],1,128,coarse,200,119.7019,119.9682,120.6313,120.8356,119.7636,120.037,120.6897,120.9097
+dinov2_large,large,single_batch,[192],1,192,coarse,200,182.4257,183.0041,183.7201,184.0622,182.4854,183.0664,183.7818,184.1207
+dinov2_small,small,multi_microbatch,[1],1,1,coarse,200,1.3381,1.2646,1.7826,1.8391,1.3794,1.2849,1.8197,1.8931
+dinov2_small,small,multi_microbatch,[2],1,2,coarse,200,1.3477,1.2711,1.7951,1.9387,1.395,1.2966,1.8702,1.981
+dinov2_small,small,multi_microbatch,[4],1,4,coarse,200,1.3875,1.3002,1.8006,1.9052,1.4124,1.3197,1.8248,1.9388
+dinov2_small,small,multi_microbatch,[8],1,8,coarse,200,1.4667,1.3803,1.9009,2.1306,1.507,1.4085,1.9513,2.1682
+dinov2_small,small,multi_microbatch,[12],1,12,coarse,200,1.692,1.6428,2.0827,2.2454,1.7247,1.6651,2.1487,2.2691
+dinov2_small,small,multi_microbatch,[16],1,16,coarse,200,1.953,1.9023,2.2615,2.5385,1.9837,1.9262,2.2877,2.5627
+dinov2_small,small,multi_microbatch,[24],1,24,coarse,200,2.4644,2.3112,2.9083,3.0778,2.4967,2.3452,2.9506,3.1051
+dinov2_small,small,multi_microbatch,[32],1,32,coarse,200,2.9693,2.817,3.4882,3.639,3.0085,2.8496,3.5197,3.6792
+dinov2_small,small,multi_microbatch,[48],1,48,coarse,200,4.4141,4.2266,4.9461,5.0549,4.4692,4.3227,4.9783,5.1093
+dinov2_small,small,multi_microbatch,[64],1,64,coarse,200,5.5761,5.7241,6.0266,6.1899,5.6161,5.7563,6.0554,6.2117
+dinov2_small,small,multi_microbatch,"[48, 32]",2,80,screened_200runs,200,10.2895,10.1849,11.1352,11.46,10.3235,10.2172,11.1681,11.5076
+dinov2_small,small,multi_microbatch,"[64, 24]",2,88,screened_200runs,200,10.4564,10.4509,10.7758,10.9629,10.4917,10.4825,10.811,10.9835
+dinov2_small,small,multi_microbatch,[89],1,89,boundary_refine,200,7.7396,7.7512,8.1004,8.2871,7.7818,7.7866,8.1481,8.3661
+dinov2_small,small,multi_microbatch,[91],1,91,boundary_refine,200,7.9016,7.8756,8.2594,8.4994,7.9437,7.9189,8.3062,8.5464
+dinov2_small,small,multi_microbatch,[92],1,92,boundary_refine,200,7.8896,7.9012,8.2211,8.3074,7.9295,7.9433,8.2718,8.3411
+dinov2_small,small,multi_microbatch,[93],1,93,boundary_refine,200,8.0038,8.0066,8.3395,8.5463,8.0478,8.049,8.4011,8.5895
+dinov2_small,small,multi_microbatch,[94],1,94,boundary_refine,200,8.0972,8.0901,8.3713,8.5806,8.1383,8.1314,8.411,8.6356
+dinov2_small,small,multi_microbatch,[95],1,95,verified_high_repeat,3000,8.4044,8.1937,9.7015,10.321,8.4534,8.2327,9.7864,10.3584
+dinov2_small,small,multi_microbatch,[96],1,96,verified_high_repeat,3000,8.2834,8.3043,8.615,8.7194,8.3281,8.3441,8.6594,8.7675
+dinov2_small,small,multi_microbatch,"[64, 32]",2,96,screened_200runs,200,11.011,10.9771,11.3553,11.8293,11.044,11.0166,11.3876,11.8594
+dinov2_small,small,multi_microbatch,[97],1,97,verified_high_repeat,3000,8.6996,8.4603,10.0999,10.7807,8.7452,8.5021,10.2015,10.848
+dinov2_small,small,multi_microbatch,[98],1,98,verified_high_repeat,3000,8.7796,8.5398,10.1633,10.8595,8.8261,8.5792,10.2442,10.9225
+dinov2_small,small,multi_microbatch,[99],1,99,boundary_refine,200,8.6742,8.5816,9.3011,10.8589,8.7254,8.6243,9.3321,10.8975
+dinov2_small,small,multi_microbatch,[100],1,100,boundary_refine,200,8.7649,8.7331,9.1551,9.3512,8.8087,8.7793,9.1908,9.4002
+dinov2_small,small,multi_microbatch,[101],1,101,boundary_refine,200,8.7424,8.747,9.1272,9.3972,8.7786,8.7823,9.1491,9.4508
+dinov2_small,small,multi_microbatch,[102],1,102,boundary_refine,200,8.8469,8.8458,9.2254,9.3534,8.8848,8.8851,9.251,9.3846
+dinov2_small,small,multi_microbatch,[103],1,103,boundary_refine,200,8.9984,8.9738,9.4558,9.5422,9.0472,9.0242,9.4849,9.5719
+dinov2_small,small,multi_microbatch,[104],1,104,boundary_refine,200,9.0612,9.0566,9.4803,9.5754,9.1062,9.0966,9.5121,9.6061
+dinov2_small,small,multi_microbatch,"[92, 12]",2,104,screened_200runs,200,12.0567,12.0172,12.5074,13.2438,12.0996,12.0562,12.5536,13.29
+dinov2_small,small,multi_microbatch,[105],1,105,boundary_refine,200,9.1886,9.1539,9.638,9.7046,9.2296,9.1977,9.6743,9.7746
+dinov2_small,small,multi_microbatch,[106],1,106,verified_high_repeat,3000,9.3924,9.3245,9.9951,10.58,9.5455,9.3747,10.1955,12.5213
+dinov2_small,small,multi_microbatch,[107],1,107,boundary_refine,200,9.4366,9.4263,9.8172,10.0117,9.48,9.4708,9.8538,10.0523
+dinov2_small,small,multi_microbatch,[108],1,108,verified_high_repeat,3000,9.5229,9.5222,9.8815,10.0947,9.5709,9.5643,9.9261,10.1398
+dinov2_small,small,multi_microbatch,[109],1,109,verified_high_repeat,3000,9.7437,9.6573,10.2845,11.0724,9.8728,9.706,10.4671,12.568
+dinov2_small,small,multi_microbatch,[110],1,110,boundary_refine,200,9.7991,9.7529,10.2175,10.3756,9.846,9.8012,10.2586,10.407
+dinov2_small,small,multi_microbatch,[111],1,111,boundary_refine,200,9.8598,9.8312,10.2288,10.4442,9.906,9.8728,10.2625,10.4859
+dinov2_small,small,multi_microbatch,[112],1,112,boundary_refine,200,10.1763,10.1074,10.8453,11.9405,10.388,10.199,11.3684,14.8776
+dinov2_small,small,multi_microbatch,"[64, 48]",2,112,screened_200runs,200,12.5004,12.4856,12.9187,13.1748,12.542,12.5199,12.9507,13.2069
+dinov2_small,small,multi_microbatch,[113],1,113,verified_high_repeat,3000,10.044,10.0382,10.3916,10.5175,10.0918,10.0829,10.4349,10.5633
+dinov2_small,small,multi_microbatch,"[89, 24]",2,113,screened_200runs,200,12.6473,12.6105,13.0462,13.8913,12.6926,12.6451,13.0821,13.9401
+dinov2_small,small,multi_microbatch,[115],1,115,boundary_refine,200,10.3327,10.2963,10.6856,10.807,10.3827,10.3414,10.7283,10.8568
+dinov2_small,small,multi_microbatch,[128],1,128,coarse,200,12.9748,12.9218,13.7502,13.9092,13.033,13.0033,13.8099,13.9551
+dinov2_small,small,multi_microbatch,[155],1,155,boundary_refine,200,15.46,15.4946,15.9118,16.0728,15.509,15.5414,15.9731,16.1245
+dinov2_small,small,multi_microbatch,[157],1,157,boundary_refine,200,15.6829,15.6795,16.1879,16.3479,15.7407,15.7379,16.2375,16.3942
+dinov2_small,small,multi_microbatch,[159],1,159,boundary_refine,200,16.0151,16.0077,16.3627,16.5862,16.0692,16.0561,16.4135,16.6469
+dinov2_small,small,multi_microbatch,[160],1,160,boundary_refine,200,16.3014,16.2964,16.7933,16.9393,16.3546,16.3474,16.8431,16.9973
+dinov2_small,small,multi_microbatch,[161],1,161,boundary_refine,200,16.3572,16.3692,16.8518,17.0136,16.4071,16.4233,16.9309,17.0739
+dinov2_small,small,multi_microbatch,[162],1,162,boundary_refine,200,16.4946,16.4997,16.9088,17.1633,16.5448,16.5459,17.0007,17.2159
+dinov2_small,small,multi_microbatch,[163],1,163,boundary_refine,200,16.5861,16.5755,17.0314,17.1901,16.6375,16.6258,17.0826,17.2681
+dinov2_small,small,multi_microbatch,[164],1,164,boundary_refine,200,16.7104,16.7374,17.3054,17.4501,16.7621,16.7918,17.3471,17.488
+dinov2_small,small,multi_microbatch,[165],1,165,boundary_refine,200,16.9268,16.9194,17.4249,17.5607,16.9799,16.9736,17.4685,17.6115
+dinov2_small,small,multi_microbatch,[166],1,166,boundary_refine,200,17.0656,17.0378,17.6243,17.7293,17.1195,17.0934,17.6795,17.7772
+dinov2_small,small,multi_microbatch,[167],1,167,boundary_refine,200,17.1563,17.1587,17.6065,17.7991,17.2118,17.2135,17.6548,17.8405
+dinov2_small,small,multi_microbatch,[168],1,168,boundary_refine,200,17.2527,17.2784,17.7717,17.9014,17.3072,17.338,17.8167,17.964
+dinov2_small,small,multi_microbatch,[169],1,169,boundary_refine,200,17.5749,17.5534,18.0747,18.1496,17.6262,17.609,18.126,18.2079
+dinov2_small,small,multi_microbatch,[170],1,170,verified_high_repeat,3000,18.2863,18.1709,19.2224,20.0991,18.4602,18.2309,19.475,22.8419
+dinov2_small,small,multi_microbatch,[171],1,171,verified_high_repeat,3000,19.0245,18.5252,21.8792,23.2155,19.0852,18.5795,21.9796,23.3481
+dinov2_small,small,multi_microbatch,[172],1,172,boundary_refine,200,18.644,18.6328,19.1817,19.2944,18.6966,18.6812,19.2356,19.3502
+dinov2_small,small,multi_microbatch,[173],1,173,boundary_refine,200,18.8915,18.8667,19.3492,19.4993,18.9427,18.9189,19.4025,19.5449
+dinov2_small,small,multi_microbatch,[174],1,174,boundary_refine,200,19.0115,18.9909,19.5055,19.5836,19.0681,19.054,19.5541,19.6315
+dinov2_small,small,multi_microbatch,[175],1,175,verified_high_repeat,3000,19.2752,19.1384,20.172,21.075,19.4628,19.1988,20.4567,23.8169
+dinov2_small,small,multi_microbatch,[176],1,176,boundary_refine,200,19.3808,19.3463,19.8903,20.0501,19.4369,19.398,19.936,20.1004
+dinov2_small,small,multi_microbatch,[177],1,177,verified_high_repeat,3000,20.1467,19.4314,22.8027,23.8368,20.2093,19.4843,22.8951,23.9328
+dinov2_small,small,multi_microbatch,[178],1,178,verified_high_repeat,3000,19.7697,19.6137,20.6694,21.5579,19.9835,19.6788,21.0203,25.6904
+dinov2_small,small,multi_microbatch,[179],1,179,boundary_refine,200,19.7565,19.7386,20.2481,20.3458,19.814,19.7947,20.3184,20.4039
+dinov2_small,small,multi_microbatch,[180],1,180,boundary_refine,200,19.9845,20.0054,20.4124,20.5059,20.0398,20.0552,20.4622,20.5582
+dinov2_small,small,multi_microbatch,[182],1,182,boundary_refine,200,20.4294,20.46,20.8303,20.9146,20.49,20.5148,20.8806,20.9713
+dinov2_small,small,multi_microbatch,"[91, 91]",2,182,screened_200runs,200,15.7594,15.7433,16.1743,16.3446,15.8114,15.7932,16.2234,16.3926
+dinov2_small,small,multi_microbatch,[184],1,184,boundary_refine,200,20.6903,20.7042,21.1169,21.2518,20.7465,20.7591,21.1591,21.3003
+dinov2_small,small,multi_microbatch,"[92, 92]",2,184,screened_200runs,200,15.8709,15.8462,16.3119,16.3982,15.927,15.9065,16.372,16.4586
+dinov2_small,small,multi_microbatch,"[93, 93]",2,186,screened_200runs,200,16.0629,16.0691,16.4876,16.5331,16.1126,16.1139,16.5298,16.5823
+dinov2_small,small,multi_microbatch,"[94, 94]",2,188,screened_200runs,200,16.2017,16.2038,16.627,16.7814,16.2568,16.2587,16.6763,16.8378
+dinov2_small,small,multi_microbatch,[192],1,192,coarse,200,22.421,22.5346,23.2885,23.4726,22.4888,22.6145,23.3444,23.5294
+dinov2_small,small,multi_microbatch,"[64, 64, 64]",3,192,screened_200runs,200,16.41,16.4133,16.7435,16.7968,16.4627,16.4674,16.784,16.851
+dinov2_small,small,multi_microbatch,"[101, 101]",2,202,verified_high_repeat,3000,17.4569,17.4623,17.8975,18.056,17.5107,17.5145,17.9544,18.1109
+dinov2_small,small,multi_microbatch,"[102, 102]",2,204,verified_high_repeat,3000,17.6382,17.6497,18.0634,18.1924,17.6938,17.7047,18.1121,18.2547
+dinov2_small,small,multi_microbatch,"[104, 102]",2,206,screened_200runs,200,20.2627,20.223,20.7177,21.2854,20.3153,20.289,20.7875,21.3353
+dinov2_small,small,multi_microbatch,"[105, 101]",2,206,screened_200runs,200,20.1941,20.1552,20.6654,22.2079,20.2437,20.2043,20.704,22.2727
+dinov2_small,small,multi_microbatch,"[113, 104]",2,217,screened_200runs,200,21.3919,21.4142,21.8359,22.0197,21.443,21.4685,21.8784,22.0656
+dinov2_small,small,multi_microbatch,"[94, 64, 64]",3,222,screened_200runs,200,21.2079,21.1968,21.7393,22.1401,21.2599,21.2514,21.8079,22.1853
+dinov2_small,small,multi_microbatch,[256],1,256,coarse,200,32.3757,32.452,33.4462,34.5455,32.4388,32.5085,33.5004,34.6038
+dinov2_small,small,multi_microbatch,[360],1,360,boundary_refine,200,42.1381,42.1482,42.7126,44.8942,42.2009,42.2299,42.7653,44.9631
+dinov2_small,small,multi_microbatch,[364],1,364,boundary_refine,200,42.4037,42.562,42.9809,43.0992,42.4668,42.6205,43.0339,43.1537
+dinov2_small,small,multi_microbatch,[366],1,366,boundary_refine,200,42.6209,42.7832,43.2027,43.387,42.6849,42.842,43.2671,43.4531
+dinov2_small,small,multi_microbatch,[368],1,368,boundary_refine,200,42.9327,43.0126,43.3829,43.5231,42.9936,43.0696,43.433,43.5796
+dinov2_small,small,multi_microbatch,[370],1,370,boundary_refine,200,43.1104,43.2136,43.634,43.834,43.1751,43.2856,43.7245,43.8893
+dinov2_small,small,multi_microbatch,[372],1,372,boundary_refine,200,43.3353,43.4673,43.7956,43.9365,43.3944,43.52,43.8525,43.9944
+dinov2_small,small,multi_microbatch,[374],1,374,boundary_refine,200,43.495,43.6357,44.0568,44.2635,43.5528,43.6909,44.1142,44.3243
+dinov2_small,small,multi_microbatch,[375],1,375,boundary_refine,200,43.5444,43.692,44.0944,44.2659,43.6044,43.7428,44.1578,44.3494
+dinov2_small,small,multi_microbatch,[376],1,376,boundary_refine,200,43.7583,43.7985,44.3402,45.9249,43.8204,43.8535,44.3942,45.9838
+dinov2_small,small,multi_microbatch,[378],1,378,boundary_refine,200,43.8832,44.0152,44.4501,44.6027,43.9455,44.0694,44.5123,44.6637
+dinov2_small,small,multi_microbatch,[379],1,379,boundary_refine,200,44.0201,44.1395,44.5576,44.9108,44.0802,44.1968,44.6081,44.9678
+dinov2_small,small,multi_microbatch,[380],1,380,boundary_refine,200,44.2523,44.2566,44.7929,47.9573,44.3139,44.3151,44.8542,48.0299
+dinov2_small,small,multi_microbatch,[382],1,382,boundary_refine,200,44.3838,44.5041,44.9588,45.1741,44.4446,44.5626,45.0195,45.233
+dinov2_small,small,multi_microbatch,[383],1,383,boundary_refine,200,44.6738,44.784,45.3086,45.5136,44.735,44.8507,45.3703,45.5752
+dinov2_small,small,multi_microbatch,[384],1,384,coarse,200,48.2469,48.4767,49.0167,49.2197,48.3249,48.5423,49.0759,49.2842
+dinov2_small,small,multi_microbatch,[386],1,386,boundary_refine,200,45.1161,45.2565,45.7589,45.952,45.1781,45.3143,45.8143,46.0126
+dinov2_small,small,multi_microbatch,[387],1,387,boundary_refine,200,45.2485,45.42,45.8685,46.0287,45.309,45.486,45.9251,46.0894
+dinov2_small,small,multi_microbatch,[388],1,388,boundary_refine,200,45.3539,45.5173,46.0349,46.203,45.4186,45.5804,46.0922,46.2596
+dinov2_small,small,multi_microbatch,[390],1,390,boundary_refine,200,45.668,45.7078,46.2315,46.9696,45.7281,45.7675,46.2884,47.0351
+dinov2_small,small,multi_microbatch,[391],1,391,boundary_refine,200,45.7133,45.8166,46.2968,46.4372,45.7732,45.8764,46.3545,46.4874
+dinov2_small,small,multi_microbatch,[392],1,392,boundary_refine,200,45.9013,45.9428,46.4301,50.1701,45.9634,46.0002,46.4979,50.2246
+dinov2_small,small,multi_microbatch,[394],1,394,boundary_refine,200,46.0303,46.1464,46.6671,46.7673,46.0898,46.1998,46.7237,46.8395
+dinov2_small,small,multi_microbatch,[395],1,395,boundary_refine,200,46.1248,46.2136,46.7116,46.8604,46.1863,46.2817,46.7678,46.92
+dinov2_small,small,multi_microbatch,[396],1,396,boundary_refine,200,46.3103,46.3702,46.8627,47.0689,46.3733,46.4265,46.9152,47.1337
+dinov2_small,small,multi_microbatch,[398],1,398,boundary_refine,200,46.4523,46.5028,47.0075,47.2441,46.5132,46.561,47.0646,47.2952
+dinov2_small,small,multi_microbatch,[399],1,399,boundary_refine,200,46.5167,46.6125,47.1155,47.2702,46.5741,46.6672,47.1729,47.3251
+dinov2_small,small,multi_microbatch,[400],1,400,boundary_refine,200,46.658,46.7763,47.2229,47.3723,46.7199,46.8478,47.2814,47.424
+dinov2_small,small,multi_microbatch,[402],1,402,boundary_refine,200,46.9682,47.027,47.5106,47.8099,47.0287,47.0852,47.5701,47.8668
+dinov2_small,small,multi_microbatch,[403],1,403,boundary_refine,200,47.1816,47.1609,47.6356,51.8569,47.2436,47.2183,47.6918,51.9157
+dinov2_small,small,multi_microbatch,[404],1,404,boundary_refine,200,47.2171,47.3088,47.7304,47.828,47.2778,47.3712,47.7825,47.8888
+dinov2_small,small,multi_microbatch,[406],1,406,boundary_refine,200,47.3292,47.4409,47.9855,48.171,47.3909,47.506,48.0394,48.2248
+dinov2_small,small,multi_microbatch,[407],1,407,boundary_refine,200,47.4177,47.51,48.0175,48.2019,47.4781,47.5852,48.0806,48.2588
+dinov2_small,small,multi_microbatch,[408],1,408,boundary_refine,200,47.5801,47.6503,48.1498,48.3278,47.6422,47.7099,48.2041,48.3853
+dinov2_small,small,multi_microbatch,[410],1,410,boundary_refine,200,47.7154,47.786,48.2777,48.4794,47.7792,47.852,48.3336,48.533
+dinov2_small,small,multi_microbatch,[411],1,411,boundary_refine,200,47.7243,47.7914,48.4173,48.7161,47.7902,47.8675,48.476,48.7894
+dinov2_small,small,multi_microbatch,[412],1,412,boundary_refine,200,47.8987,47.9913,48.5082,48.6996,47.9586,48.0525,48.5688,48.7567
+dinov2_small,small,multi_microbatch,[414],1,414,verified_high_repeat,900,48.2763,48.0265,50.0699,50.8204,48.4768,48.0961,50.4114,53.0642
+dinov2_small,small,multi_microbatch,[415],1,415,verified_high_repeat,900,48.6536,48.2422,50.847,57.7947,48.7136,48.3016,50.9057,57.8564
+dinov2_small,small,multi_microbatch,[416],1,416,boundary_refine,200,48.4329,48.5437,49.0224,49.1359,48.4944,48.5992,49.0799,49.1924
+dinov2_small,small,multi_microbatch,[419],1,419,boundary_refine,200,48.662,48.6854,49.2415,52.5219,48.7225,48.7406,49.3032,52.5813
+dinov2_small,small,multi_microbatch,[423],1,423,verified_high_repeat,900,50.6763,48.9548,56.4494,58.7244,50.7414,49.0216,56.5912,58.7778
+dinov2_small,small,multi_microbatch,"[92, 92, 92, 92, 92, 32]",6,492,screened_200runs,100,45.0312,44.9002,46.0675,46.4355,45.0931,44.9889,46.1277,46.4982
+dinov2_small,small,multi_microbatch,"[101, 101, 101, 101, 101]",5,505,screened_200runs,100,43.9174,43.9699,44.4385,44.5207,43.9807,44.028,44.5029,44.5999
+dinov2_small,small,multi_microbatch,"[102, 102, 102, 102, 102]",5,510,screened_200runs,100,44.352,44.4068,44.8749,44.9365,44.4186,44.4681,44.9329,44.9955
+dinov2_small,small,multi_microbatch,[512],1,512,coarse,200,63.5787,64.0492,64.7836,65.1494,63.6526,64.1145,64.9001,65.208
+dinov2_small,small,multi_microbatch,"[64, 64, 64, 64, 64, 64, 64, 64]",8,512,screened_200runs,100,43.5875,43.6089,44.0801,44.1858,43.6481,43.6663,44.1462,44.2593
+dinov2_small,small,multi_microbatch,"[92, 92, 92, 92, 89, 64]",6,521,screened_200runs,100,47.5111,47.445,48.7333,49.1482,47.5751,47.497,48.793,49.2024
+dinov2_small,small,multi_microbatch,"[102, 101, 92, 92, 92, 64]",6,543,screened_200runs,100,49.1379,49.0413,50.0312,50.335,49.1976,49.1033,50.0858,50.3898
+dinov2_small,small,multi_microbatch,"[92, 92, 92, 92, 92, 92]",6,552,screened_200runs,100,47.539,47.5709,47.9684,48.1025,47.6016,47.6465,48.0288,48.1623
+dinov2_small,small,multi_microbatch,"[93, 93, 93, 93, 93, 93]",6,558,verified_high_repeat,900,47.6293,47.7189,48.21,48.3881,47.6905,47.7815,48.2722,48.4477
+dinov2_small,small,multi_microbatch,"[103, 92, 92, 92, 92, 92]",6,563,screened_200runs,100,51.0235,51.126,51.7193,52.0326,51.0847,51.1895,51.777,52.0978
+dinov2_small,small,multi_microbatch,"[94, 94, 94, 94, 94, 94]",6,564,verified_high_repeat,900,47.9738,48.0691,48.5725,48.7422,48.0363,48.1339,48.6357,48.797
+dinov2_small,small,multi_microbatch,"[101, 101, 101, 101, 101, 101]",6,606,screened_200runs,100,52.6762,52.7744,53.2342,53.4074,52.7433,52.8322,53.2928,53.4658
+dinov2_small,small,multi_microbatch,[762],1,762,boundary_refine,200,88.1716,88.3143,88.9819,89.4898,88.236,88.3739,89.0387,89.5567
+dinov2_small,small,multi_microbatch,[764],1,764,boundary_refine,200,88.2042,88.5038,89.1498,89.2462,88.2652,88.5641,89.2246,89.3038
+dinov2_small,small,multi_microbatch,[766],1,766,boundary_refine,200,88.5655,88.79,89.4489,89.6401,88.6299,88.8483,89.5096,89.7014
+dinov2_small,small,multi_microbatch,[768],1,768,coarse,200,96.987,96.2222,97.1946,97.4095,97.0537,96.3127,97.2527,97.4655
+dinov2_small,small,multi_microbatch,[770],1,770,boundary_refine,200,89.1709,89.4606,90.0241,90.2839,89.233,89.5194,90.0793,90.343
+dinov2_small,small,multi_microbatch,[771],1,771,boundary_refine,200,89.3479,89.6297,90.2291,90.451,89.4095,89.697,90.2896,90.5119
+dinov2_small,small,multi_microbatch,[772],1,772,boundary_refine,200,89.4978,89.685,90.3415,90.5907,89.5599,89.7515,90.3984,90.6572
+dinov2_small,small,multi_microbatch,[774],1,774,boundary_refine,200,89.6164,89.92,90.5762,90.738,89.6808,89.9788,90.636,90.8686
+dinov2_small,small,multi_microbatch,[775],1,775,boundary_refine,200,89.4512,89.5584,90.2523,90.7117,89.5146,89.6243,90.3059,90.7699
+dinov2_small,small,multi_microbatch,[776],1,776,boundary_refine,200,90.9467,89.6814,97.6189,104.3488,91.0583,89.7446,97.7719,104.4217
+dinov2_small,small,multi_microbatch,[778],1,778,boundary_refine,200,103.3347,103.4029,118.4603,136.0784,110.2188,103.6484,118.7472,412.3727
+dinov2_small,small,multi_microbatch,[779],1,779,boundary_refine,200,93.0541,92.6991,99.2421,105.2437,93.2327,92.8175,99.4119,105.5485
+dinov2_small,small,multi_microbatch,[780],1,780,boundary_refine,200,90.9416,88.4352,94.9678,97.3897,91.0033,88.4919,95.0255,97.4472
+dinov2_small,small,multi_microbatch,[782],1,782,boundary_refine,200,92.8461,89.3711,95.3748,96.197,92.9132,89.4298,95.43,96.2568
+dinov2_small,small,multi_microbatch,[783],1,783,boundary_refine,200,89.3929,89.731,90.9453,91.3118,89.4959,89.7867,91.0479,91.878
+dinov2_small,small,multi_microbatch,[784],1,784,boundary_refine,200,89.3691,89.7426,90.781,90.9122,89.4305,89.7968,90.8496,90.9809
+dinov2_small,small,multi_microbatch,[786],1,786,boundary_refine,200,89.6732,90.145,91.0884,91.2523,89.7352,90.2049,91.1494,91.3202
+dinov2_small,small,multi_microbatch,[787],1,787,boundary_refine,200,89.724,90.3153,91.1776,91.2887,89.7843,90.3786,91.2454,91.3455
+dinov2_small,small,multi_microbatch,[788],1,788,boundary_refine,200,89.753,90.1915,91.2515,91.4565,89.8128,90.2486,91.3075,91.5192
+dinov2_small,small,multi_microbatch,[790],1,790,boundary_refine,200,89.9838,90.4218,91.3725,91.5447,90.0467,90.4769,91.4496,91.6127
+dinov2_small,small,multi_microbatch,[791],1,791,boundary_refine,200,90.2172,90.7525,91.535,91.8072,90.2789,90.8218,91.6077,91.8752
+dinov2_small,small,multi_microbatch,[792],1,792,boundary_refine,200,90.1767,90.7093,91.6463,91.8617,90.2377,90.7696,91.7046,91.9151
+dinov2_small,small,multi_microbatch,[794],1,794,boundary_refine,200,90.4122,90.8773,91.8571,92.0182,90.472,90.9327,91.913,92.0727
+dinov2_small,small,multi_microbatch,[795],1,795,boundary_refine,200,90.4778,90.5145,91.968,92.1784,90.5418,90.5729,92.0223,92.2336
+dinov2_small,small,multi_microbatch,[796],1,796,boundary_refine,200,90.5196,90.4786,92.0281,92.0935,90.5789,90.5406,92.0887,92.1487
+dinov2_small,small,multi_microbatch,[798],1,798,boundary_refine,200,90.6487,90.0408,92.1514,92.3025,90.7084,90.0945,92.2206,92.3611
+dinov2_small,small,multi_microbatch,[799],1,799,boundary_refine,200,90.7609,89.9302,92.3444,92.4972,90.8199,89.9901,92.4028,92.556
+dinov2_small,small,multi_microbatch,[800],1,800,boundary_refine,200,90.8961,90.413,92.4422,92.5605,90.9585,90.4704,92.5118,92.6113
+dinov2_small,small,multi_microbatch,[802],1,802,boundary_refine,200,91.1102,91.0366,92.5728,92.6444,91.1725,91.1056,92.6344,92.7056
+dinov2_small,small,multi_microbatch,[803],1,803,boundary_refine,200,91.2828,91.945,92.7386,92.8479,91.3455,92.0015,92.7934,92.9043
+dinov2_small,small,multi_microbatch,[804],1,804,boundary_refine,200,91.4344,91.9281,92.8926,93.1104,91.4993,91.9953,92.9534,93.1716
+dinov2_small,small,multi_microbatch,[806],1,806,boundary_refine,200,91.7902,91.765,93.2761,93.3509,91.8513,91.8234,93.3371,93.4096
+dinov2_small,small,multi_microbatch,[807],1,807,boundary_refine,200,91.8961,91.0862,93.4815,93.6013,91.9569,91.1466,93.5395,93.6672
+dinov2_small,small,multi_microbatch,[808],1,808,boundary_refine,200,92.1779,91.8456,93.6885,93.8244,92.2391,91.9075,93.7442,93.8784
+dinov2_small,small,multi_microbatch,[810],1,810,boundary_refine,200,93.0598,93.4825,94.4907,94.6035,93.1237,93.5379,94.5587,94.6685
+dinov2_small,small,multi_microbatch,[811],1,811,boundary_refine,200,101.7234,97.6209,126.0949,142.14,101.8713,97.7133,126.2598,142.2334
+dinov2_small,small,multi_microbatch,[812],1,812,boundary_refine,200,97.8364,95.3153,110.2925,130.5197,105.886,95.4844,120.5562,371.7572
+dinov2_small,small,multi_microbatch,[814],1,814,boundary_refine,200,94.2194,94.4635,95.138,95.9594,94.2802,94.5239,95.1937,96.1109
+dinov2_small,small,multi_microbatch,[815],1,815,boundary_refine,200,94.3338,94.6544,95.1558,95.3396,94.3972,94.7157,95.2119,95.3973
+dinov2_small,small,multi_microbatch,[818],1,818,boundary_refine,200,94.2778,94.5284,95.4116,96.0489,94.3426,94.5941,95.4837,96.1266
+dinov2_small,small,multi_microbatch,[819],1,819,boundary_refine,200,94.1661,94.4445,94.9257,95.1101,94.2299,94.5048,94.9824,95.2425
+dinov2_small,small,multi_microbatch,[822],1,822,verified_high_repeat,600,98.4357,94.8777,111.1631,114.4774,98.5012,94.9402,111.2186,114.5313
+dinov2_small,small,multi_microbatch,"[94, 94, 92, 92, 92, 92, 92, 92, 92, 92, 64]",11,988,screened_200runs,80,86.7858,86.8424,88.0763,88.6124,86.8496,86.918,88.1335,88.6772
+dinov2_small,small,multi_microbatch,"[93, 93, 93, 93, 93, 93, 93, 93, 93, 93, 93]",11,1023,screened_200runs,80,87.8318,88.0236,88.5997,88.6802,87.8954,88.0812,88.6609,88.7388
+dinov2_small,small,multi_microbatch,[1024],1,1024,coarse,200,122.3417,122.672,123.4216,123.7178,122.4048,122.7343,123.5133,123.9015
+dinov2_small,small,multi_microbatch,"[64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64]",16,1024,screened_200runs,80,87.2098,87.3881,87.8475,87.9571,87.2772,87.4562,87.9135,88.0503
+dinov2_small,small,multi_microbatch,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",11,1034,screened_200runs,80,88.4483,88.5481,89.1589,89.4109,88.5146,88.6095,89.2205,89.4891
+dinov2_small,small,multi_microbatch,"[92, 92, 92, 92, 92, 92, 92, 92, 92, 92, 92, 32]",12,1044,screened_200runs,80,92.0513,92.0586,94.2278,95.4704,92.1148,92.1166,94.2877,95.53
+dinov2_small,small,multi_microbatch,"[105, 94, 92, 92, 92, 92, 92, 92, 92, 92, 92, 64]",12,1091,screened_200runs,80,95.7811,95.7988,96.7117,97.1753,95.8447,95.8586,96.7755,97.2299
+dinov2_small,small,multi_microbatch,"[93, 93, 93, 93, 93, 93, 93, 93, 93, 93, 93, 93]",12,1116,screened_200runs,80,95.896,95.9775,96.6951,96.9096,95.9604,96.0342,96.7594,96.9643
+dinov2_small,small,multi_microbatch,"[102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102]",11,1122,verified_high_repeat,600,96.4785,96.6661,97.4108,97.8002,96.5423,96.7323,97.4744,97.8558
+dinov2_small,small,multi_microbatch,"[105, 101, 92, 92, 92, 92, 92, 92, 92, 92, 92, 92]",12,1126,screened_200runs,80,99.0274,99.0326,100.9324,101.4323,99.0892,99.0937,101.0297,101.49
+dinov2_small,small,multi_microbatch,"[94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94, 94]",12,1128,verified_high_repeat,600,95.8452,95.9882,96.9121,97.2319,95.909,96.0561,96.9695,97.3171
+dinov2_small,small,multi_microbatch,"[101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101]",12,1212,screened_200runs,80,105.5966,105.7022,106.5499,106.8057,105.6594,105.7762,106.6105,106.8689
+dinov2_small,small,single_batch,[1],1,1,coarse,200,1.3381,1.2646,1.7826,1.8391,1.3794,1.2849,1.8197,1.8931
+dinov2_small,small,single_batch,[2],1,2,coarse,200,1.3477,1.2711,1.7951,1.9387,1.395,1.2966,1.8702,1.981
+dinov2_small,small,single_batch,[4],1,4,coarse,200,1.3875,1.3002,1.8006,1.9052,1.4124,1.3197,1.8248,1.9388
+dinov2_small,small,single_batch,[8],1,8,coarse,200,1.4667,1.3803,1.9009,2.1306,1.507,1.4085,1.9513,2.1682
+dinov2_small,small,single_batch,[12],1,12,coarse,200,1.692,1.6428,2.0827,2.2454,1.7247,1.6651,2.1487,2.2691
+dinov2_small,small,single_batch,[16],1,16,coarse,200,1.953,1.9023,2.2615,2.5385,1.9837,1.9262,2.2877,2.5627
+dinov2_small,small,single_batch,[24],1,24,coarse,200,2.4644,2.3112,2.9083,3.0778,2.4967,2.3452,2.9506,3.1051
+dinov2_small,small,single_batch,[32],1,32,coarse,200,2.9693,2.817,3.4882,3.639,3.0085,2.8496,3.5197,3.6792
+dinov2_small,small,single_batch,[48],1,48,coarse,200,4.4141,4.2266,4.9461,5.0549,4.4692,4.3227,4.9783,5.1093
+dinov2_small,small,single_batch,[64],1,64,coarse,200,5.5761,5.7241,6.0266,6.1899,5.6161,5.7563,6.0554,6.2117
+dinov2_small,small,single_batch,[89],1,89,boundary_refine,200,7.7396,7.7512,8.1004,8.2871,7.7818,7.7866,8.1481,8.3661
+dinov2_small,small,single_batch,[91],1,91,boundary_refine,200,7.9016,7.8756,8.2594,8.4994,7.9437,7.9189,8.3062,8.5464
+dinov2_small,small,single_batch,[92],1,92,boundary_refine,200,7.8896,7.9012,8.2211,8.3074,7.9295,7.9433,8.2718,8.3411
+dinov2_small,small,single_batch,[93],1,93,boundary_refine,200,8.0038,8.0066,8.3395,8.5463,8.0478,8.049,8.4011,8.5895
+dinov2_small,small,single_batch,[94],1,94,boundary_refine,200,8.0972,8.0901,8.3713,8.5806,8.1383,8.1314,8.411,8.6356
+dinov2_small,small,single_batch,[95],1,95,verified_high_repeat,3000,8.4044,8.1937,9.7015,10.321,8.4534,8.2327,9.7864,10.3584
+dinov2_small,small,single_batch,[96],1,96,coarse,200,8.4073,8.5151,8.8848,9.1136,8.4652,8.5554,8.9303,9.1501
+dinov2_small,small,single_batch,[97],1,97,verified_high_repeat,3000,8.6996,8.4603,10.0999,10.7807,8.7452,8.5021,10.2015,10.848
+dinov2_small,small,single_batch,[98],1,98,verified_high_repeat,3000,8.7796,8.5398,10.1633,10.8595,8.8261,8.5792,10.2442,10.9225
+dinov2_small,small,single_batch,[99],1,99,boundary_refine,200,8.6742,8.5816,9.3011,10.8589,8.7254,8.6243,9.3321,10.8975
+dinov2_small,small,single_batch,[100],1,100,boundary_refine,200,8.7649,8.7331,9.1551,9.3512,8.8087,8.7793,9.1908,9.4002
+dinov2_small,small,single_batch,[101],1,101,boundary_refine,200,8.7424,8.747,9.1272,9.3972,8.7786,8.7823,9.1491,9.4508
+dinov2_small,small,single_batch,[102],1,102,boundary_refine,200,8.8469,8.8458,9.2254,9.3534,8.8848,8.8851,9.251,9.3846
+dinov2_small,small,single_batch,[103],1,103,boundary_refine,200,8.9984,8.9738,9.4558,9.5422,9.0472,9.0242,9.4849,9.5719
+dinov2_small,small,single_batch,[104],1,104,boundary_refine,200,9.0612,9.0566,9.4803,9.5754,9.1062,9.0966,9.5121,9.6061
+dinov2_small,small,single_batch,[105],1,105,boundary_refine,200,9.1886,9.1539,9.638,9.7046,9.2296,9.1977,9.6743,9.7746
+dinov2_small,small,single_batch,[106],1,106,verified_high_repeat,3000,9.3924,9.3245,9.9951,10.58,9.5455,9.3747,10.1955,12.5213
+dinov2_small,small,single_batch,[107],1,107,boundary_refine,200,9.4366,9.4263,9.8172,10.0117,9.48,9.4708,9.8538,10.0523
+dinov2_small,small,single_batch,[108],1,108,boundary_refine,200,9.5959,9.558,9.974,10.0654,9.6411,9.6033,10.0506,10.1213
+dinov2_small,small,single_batch,[109],1,109,verified_high_repeat,3000,9.7437,9.6573,10.2845,11.0724,9.8728,9.706,10.4671,12.568
+dinov2_small,small,single_batch,[110],1,110,boundary_refine,200,9.7991,9.7529,10.2175,10.3756,9.846,9.8012,10.2586,10.407
+dinov2_small,small,single_batch,[111],1,111,boundary_refine,200,9.8598,9.8312,10.2288,10.4442,9.906,9.8728,10.2625,10.4859
+dinov2_small,small,single_batch,[112],1,112,boundary_refine,200,10.1763,10.1074,10.8453,11.9405,10.388,10.199,11.3684,14.8776
+dinov2_small,small,single_batch,[113],1,113,boundary_refine,200,10.1061,10.071,10.4145,10.5657,10.1537,10.1196,10.4757,10.5998
+dinov2_small,small,single_batch,[115],1,115,boundary_refine,200,10.3327,10.2963,10.6856,10.807,10.3827,10.3414,10.7283,10.8568
+dinov2_small,small,single_batch,[128],1,128,coarse,200,12.9748,12.9218,13.7502,13.9092,13.033,13.0033,13.8099,13.9551
+dinov2_small,small,single_batch,[155],1,155,boundary_refine,200,15.46,15.4946,15.9118,16.0728,15.509,15.5414,15.9731,16.1245
+dinov2_small,small,single_batch,[157],1,157,boundary_refine,200,15.6829,15.6795,16.1879,16.3479,15.7407,15.7379,16.2375,16.3942
+dinov2_small,small,single_batch,[159],1,159,boundary_refine,200,16.0151,16.0077,16.3627,16.5862,16.0692,16.0561,16.4135,16.6469
+dinov2_small,small,single_batch,[160],1,160,boundary_refine,200,16.3014,16.2964,16.7933,16.9393,16.3546,16.3474,16.8431,16.9973
+dinov2_small,small,single_batch,[161],1,161,boundary_refine,200,16.3572,16.3692,16.8518,17.0136,16.4071,16.4233,16.9309,17.0739
+dinov2_small,small,single_batch,[162],1,162,boundary_refine,200,16.4946,16.4997,16.9088,17.1633,16.5448,16.5459,17.0007,17.2159
+dinov2_small,small,single_batch,[163],1,163,boundary_refine,200,16.5861,16.5755,17.0314,17.1901,16.6375,16.6258,17.0826,17.2681
+dinov2_small,small,single_batch,[164],1,164,boundary_refine,200,16.7104,16.7374,17.3054,17.4501,16.7621,16.7918,17.3471,17.488
+dinov2_small,small,single_batch,[165],1,165,boundary_refine,200,16.9268,16.9194,17.4249,17.5607,16.9799,16.9736,17.4685,17.6115
+dinov2_small,small,single_batch,[166],1,166,boundary_refine,200,17.0656,17.0378,17.6243,17.7293,17.1195,17.0934,17.6795,17.7772
+dinov2_small,small,single_batch,[167],1,167,boundary_refine,200,17.1563,17.1587,17.6065,17.7991,17.2118,17.2135,17.6548,17.8405
+dinov2_small,small,single_batch,[168],1,168,boundary_refine,200,17.2527,17.2784,17.7717,17.9014,17.3072,17.338,17.8167,17.964
+dinov2_small,small,single_batch,[169],1,169,boundary_refine,200,17.5749,17.5534,18.0747,18.1496,17.6262,17.609,18.126,18.2079
+dinov2_small,small,single_batch,[170],1,170,verified_high_repeat,3000,18.2863,18.1709,19.2224,20.0991,18.4602,18.2309,19.475,22.8419
+dinov2_small,small,single_batch,[171],1,171,verified_high_repeat,3000,19.0245,18.5252,21.8792,23.2155,19.0852,18.5795,21.9796,23.3481
+dinov2_small,small,single_batch,[172],1,172,boundary_refine,200,18.644,18.6328,19.1817,19.2944,18.6966,18.6812,19.2356,19.3502
+dinov2_small,small,single_batch,[173],1,173,boundary_refine,200,18.8915,18.8667,19.3492,19.4993,18.9427,18.9189,19.4025,19.5449
+dinov2_small,small,single_batch,[174],1,174,boundary_refine,200,19.0115,18.9909,19.5055,19.5836,19.0681,19.054,19.5541,19.6315
+dinov2_small,small,single_batch,[175],1,175,verified_high_repeat,3000,19.2752,19.1384,20.172,21.075,19.4628,19.1988,20.4567,23.8169
+dinov2_small,small,single_batch,[176],1,176,boundary_refine,200,19.3808,19.3463,19.8903,20.0501,19.4369,19.398,19.936,20.1004
+dinov2_small,small,single_batch,[177],1,177,verified_high_repeat,3000,20.1467,19.4314,22.8027,23.8368,20.2093,19.4843,22.8951,23.9328
+dinov2_small,small,single_batch,[178],1,178,verified_high_repeat,3000,19.7697,19.6137,20.6694,21.5579,19.9835,19.6788,21.0203,25.6904
+dinov2_small,small,single_batch,[179],1,179,boundary_refine,200,19.7565,19.7386,20.2481,20.3458,19.814,19.7947,20.3184,20.4039
+dinov2_small,small,single_batch,[180],1,180,boundary_refine,200,19.9845,20.0054,20.4124,20.5059,20.0398,20.0552,20.4622,20.5582
+dinov2_small,small,single_batch,[182],1,182,boundary_refine,200,20.4294,20.46,20.8303,20.9146,20.49,20.5148,20.8806,20.9713
+dinov2_small,small,single_batch,[184],1,184,boundary_refine,200,20.6903,20.7042,21.1169,21.2518,20.7465,20.7591,21.1591,21.3003
+dinov2_small,small,single_batch,[192],1,192,coarse,200,22.421,22.5346,23.2885,23.4726,22.4888,22.6145,23.3444,23.5294
+dinov2_small,small,single_batch,[256],1,256,coarse,200,32.3757,32.452,33.4462,34.5455,32.4388,32.5085,33.5004,34.6038
+dinov2_small,small,single_batch,[360],1,360,boundary_refine,200,42.1381,42.1482,42.7126,44.8942,42.2009,42.2299,42.7653,44.9631
+dinov2_small,small,single_batch,[364],1,364,boundary_refine,200,42.4037,42.562,42.9809,43.0992,42.4668,42.6205,43.0339,43.1537
+dinov2_small,small,single_batch,[366],1,366,boundary_refine,200,42.6209,42.7832,43.2027,43.387,42.6849,42.842,43.2671,43.4531
+dinov2_small,small,single_batch,[368],1,368,boundary_refine,200,42.9327,43.0126,43.3829,43.5231,42.9936,43.0696,43.433,43.5796
+dinov2_small,small,single_batch,[370],1,370,boundary_refine,200,43.1104,43.2136,43.634,43.834,43.1751,43.2856,43.7245,43.8893
+dinov2_small,small,single_batch,[372],1,372,boundary_refine,200,43.3353,43.4673,43.7956,43.9365,43.3944,43.52,43.8525,43.9944
+dinov2_small,small,single_batch,[374],1,374,boundary_refine,200,43.495,43.6357,44.0568,44.2635,43.5528,43.6909,44.1142,44.3243
+dinov2_small,small,single_batch,[375],1,375,boundary_refine,200,43.5444,43.692,44.0944,44.2659,43.6044,43.7428,44.1578,44.3494
+dinov2_small,small,single_batch,[376],1,376,boundary_refine,200,43.7583,43.7985,44.3402,45.9249,43.8204,43.8535,44.3942,45.9838
+dinov2_small,small,single_batch,[378],1,378,boundary_refine,200,43.8832,44.0152,44.4501,44.6027,43.9455,44.0694,44.5123,44.6637
+dinov2_small,small,single_batch,[379],1,379,boundary_refine,200,44.0201,44.1395,44.5576,44.9108,44.0802,44.1968,44.6081,44.9678
+dinov2_small,small,single_batch,[380],1,380,boundary_refine,200,44.2523,44.2566,44.7929,47.9573,44.3139,44.3151,44.8542,48.0299
+dinov2_small,small,single_batch,[382],1,382,boundary_refine,200,44.3838,44.5041,44.9588,45.1741,44.4446,44.5626,45.0195,45.233
+dinov2_small,small,single_batch,[383],1,383,boundary_refine,200,44.6738,44.784,45.3086,45.5136,44.735,44.8507,45.3703,45.5752
+dinov2_small,small,single_batch,[384],1,384,coarse,200,48.2469,48.4767,49.0167,49.2197,48.3249,48.5423,49.0759,49.2842
+dinov2_small,small,single_batch,[386],1,386,boundary_refine,200,45.1161,45.2565,45.7589,45.952,45.1781,45.3143,45.8143,46.0126
+dinov2_small,small,single_batch,[387],1,387,boundary_refine,200,45.2485,45.42,45.8685,46.0287,45.309,45.486,45.9251,46.0894
+dinov2_small,small,single_batch,[388],1,388,boundary_refine,200,45.3539,45.5173,46.0349,46.203,45.4186,45.5804,46.0922,46.2596
+dinov2_small,small,single_batch,[390],1,390,boundary_refine,200,45.668,45.7078,46.2315,46.9696,45.7281,45.7675,46.2884,47.0351
+dinov2_small,small,single_batch,[391],1,391,boundary_refine,200,45.7133,45.8166,46.2968,46.4372,45.7732,45.8764,46.3545,46.4874
+dinov2_small,small,single_batch,[392],1,392,boundary_refine,200,45.9013,45.9428,46.4301,50.1701,45.9634,46.0002,46.4979,50.2246
+dinov2_small,small,single_batch,[394],1,394,boundary_refine,200,46.0303,46.1464,46.6671,46.7673,46.0898,46.1998,46.7237,46.8395
+dinov2_small,small,single_batch,[395],1,395,boundary_refine,200,46.1248,46.2136,46.7116,46.8604,46.1863,46.2817,46.7678,46.92
+dinov2_small,small,single_batch,[396],1,396,boundary_refine,200,46.3103,46.3702,46.8627,47.0689,46.3733,46.4265,46.9152,47.1337
+dinov2_small,small,single_batch,[398],1,398,boundary_refine,200,46.4523,46.5028,47.0075,47.2441,46.5132,46.561,47.0646,47.2952
+dinov2_small,small,single_batch,[399],1,399,boundary_refine,200,46.5167,46.6125,47.1155,47.2702,46.5741,46.6672,47.1729,47.3251
+dinov2_small,small,single_batch,[400],1,400,boundary_refine,200,46.658,46.7763,47.2229,47.3723,46.7199,46.8478,47.2814,47.424
+dinov2_small,small,single_batch,[402],1,402,boundary_refine,200,46.9682,47.027,47.5106,47.8099,47.0287,47.0852,47.5701,47.8668
+dinov2_small,small,single_batch,[403],1,403,boundary_refine,200,47.1816,47.1609,47.6356,51.8569,47.2436,47.2183,47.6918,51.9157
+dinov2_small,small,single_batch,[404],1,404,boundary_refine,200,47.2171,47.3088,47.7304,47.828,47.2778,47.3712,47.7825,47.8888
+dinov2_small,small,single_batch,[406],1,406,boundary_refine,200,47.3292,47.4409,47.9855,48.171,47.3909,47.506,48.0394,48.2248
+dinov2_small,small,single_batch,[407],1,407,boundary_refine,200,47.4177,47.51,48.0175,48.2019,47.4781,47.5852,48.0806,48.2588
+dinov2_small,small,single_batch,[408],1,408,boundary_refine,200,47.5801,47.6503,48.1498,48.3278,47.6422,47.7099,48.2041,48.3853
+dinov2_small,small,single_batch,[410],1,410,boundary_refine,200,47.7154,47.786,48.2777,48.4794,47.7792,47.852,48.3336,48.533
+dinov2_small,small,single_batch,[411],1,411,boundary_refine,200,47.7243,47.7914,48.4173,48.7161,47.7902,47.8675,48.476,48.7894
+dinov2_small,small,single_batch,[412],1,412,boundary_refine,200,47.8987,47.9913,48.5082,48.6996,47.9586,48.0525,48.5688,48.7567
+dinov2_small,small,single_batch,[414],1,414,verified_high_repeat,900,48.2763,48.0265,50.0699,50.8204,48.4768,48.0961,50.4114,53.0642
+dinov2_small,small,single_batch,[415],1,415,verified_high_repeat,900,48.6536,48.2422,50.847,57.7947,48.7136,48.3016,50.9057,57.8564
+dinov2_small,small,single_batch,[416],1,416,boundary_refine,200,48.4329,48.5437,49.0224,49.1359,48.4944,48.5992,49.0799,49.1924
+dinov2_small,small,single_batch,[419],1,419,boundary_refine,200,48.662,48.6854,49.2415,52.5219,48.7225,48.7406,49.3032,52.5813
+dinov2_small,small,single_batch,[423],1,423,verified_high_repeat,900,50.6763,48.9548,56.4494,58.7244,50.7414,49.0216,56.5912,58.7778
+dinov2_small,small,single_batch,[512],1,512,coarse,200,63.5787,64.0492,64.7836,65.1494,63.6526,64.1145,64.9001,65.208
+dinov2_small,small,single_batch,[762],1,762,boundary_refine,200,88.1716,88.3143,88.9819,89.4898,88.236,88.3739,89.0387,89.5567
+dinov2_small,small,single_batch,[764],1,764,boundary_refine,200,88.2042,88.5038,89.1498,89.2462,88.2652,88.5641,89.2246,89.3038
+dinov2_small,small,single_batch,[766],1,766,boundary_refine,200,88.5655,88.79,89.4489,89.6401,88.6299,88.8483,89.5096,89.7014
+dinov2_small,small,single_batch,[768],1,768,coarse,200,96.987,96.2222,97.1946,97.4095,97.0537,96.3127,97.2527,97.4655
+dinov2_small,small,single_batch,[770],1,770,boundary_refine,200,89.1709,89.4606,90.0241,90.2839,89.233,89.5194,90.0793,90.343
+dinov2_small,small,single_batch,[771],1,771,boundary_refine,200,89.3479,89.6297,90.2291,90.451,89.4095,89.697,90.2896,90.5119
+dinov2_small,small,single_batch,[772],1,772,boundary_refine,200,89.4978,89.685,90.3415,90.5907,89.5599,89.7515,90.3984,90.6572
+dinov2_small,small,single_batch,[774],1,774,boundary_refine,200,89.6164,89.92,90.5762,90.738,89.6808,89.9788,90.636,90.8686
+dinov2_small,small,single_batch,[775],1,775,boundary_refine,200,89.4512,89.5584,90.2523,90.7117,89.5146,89.6243,90.3059,90.7699
+dinov2_small,small,single_batch,[776],1,776,boundary_refine,200,90.9467,89.6814,97.6189,104.3488,91.0583,89.7446,97.7719,104.4217
+dinov2_small,small,single_batch,[778],1,778,boundary_refine,200,103.3347,103.4029,118.4603,136.0784,110.2188,103.6484,118.7472,412.3727
+dinov2_small,small,single_batch,[779],1,779,boundary_refine,200,93.0541,92.6991,99.2421,105.2437,93.2327,92.8175,99.4119,105.5485
+dinov2_small,small,single_batch,[780],1,780,boundary_refine,200,90.9416,88.4352,94.9678,97.3897,91.0033,88.4919,95.0255,97.4472
+dinov2_small,small,single_batch,[782],1,782,boundary_refine,200,92.8461,89.3711,95.3748,96.197,92.9132,89.4298,95.43,96.2568
+dinov2_small,small,single_batch,[783],1,783,boundary_refine,200,89.3929,89.731,90.9453,91.3118,89.4959,89.7867,91.0479,91.878
+dinov2_small,small,single_batch,[784],1,784,boundary_refine,200,89.3691,89.7426,90.781,90.9122,89.4305,89.7968,90.8496,90.9809
+dinov2_small,small,single_batch,[786],1,786,boundary_refine,200,89.6732,90.145,91.0884,91.2523,89.7352,90.2049,91.1494,91.3202
+dinov2_small,small,single_batch,[787],1,787,boundary_refine,200,89.724,90.3153,91.1776,91.2887,89.7843,90.3786,91.2454,91.3455
+dinov2_small,small,single_batch,[788],1,788,boundary_refine,200,89.753,90.1915,91.2515,91.4565,89.8128,90.2486,91.3075,91.5192
+dinov2_small,small,single_batch,[790],1,790,boundary_refine,200,89.9838,90.4218,91.3725,91.5447,90.0467,90.4769,91.4496,91.6127
+dinov2_small,small,single_batch,[791],1,791,boundary_refine,200,90.2172,90.7525,91.535,91.8072,90.2789,90.8218,91.6077,91.8752
+dinov2_small,small,single_batch,[792],1,792,boundary_refine,200,90.1767,90.7093,91.6463,91.8617,90.2377,90.7696,91.7046,91.9151
+dinov2_small,small,single_batch,[794],1,794,boundary_refine,200,90.4122,90.8773,91.8571,92.0182,90.472,90.9327,91.913,92.0727
+dinov2_small,small,single_batch,[795],1,795,boundary_refine,200,90.4778,90.5145,91.968,92.1784,90.5418,90.5729,92.0223,92.2336
+dinov2_small,small,single_batch,[796],1,796,boundary_refine,200,90.5196,90.4786,92.0281,92.0935,90.5789,90.5406,92.0887,92.1487
+dinov2_small,small,single_batch,[798],1,798,boundary_refine,200,90.6487,90.0408,92.1514,92.3025,90.7084,90.0945,92.2206,92.3611
+dinov2_small,small,single_batch,[799],1,799,boundary_refine,200,90.7609,89.9302,92.3444,92.4972,90.8199,89.9901,92.4028,92.556
+dinov2_small,small,single_batch,[800],1,800,boundary_refine,200,90.8961,90.413,92.4422,92.5605,90.9585,90.4704,92.5118,92.6113
+dinov2_small,small,single_batch,[802],1,802,boundary_refine,200,91.1102,91.0366,92.5728,92.6444,91.1725,91.1056,92.6344,92.7056
+dinov2_small,small,single_batch,[803],1,803,boundary_refine,200,91.2828,91.945,92.7386,92.8479,91.3455,92.0015,92.7934,92.9043
+dinov2_small,small,single_batch,[804],1,804,boundary_refine,200,91.4344,91.9281,92.8926,93.1104,91.4993,91.9953,92.9534,93.1716
+dinov2_small,small,single_batch,[806],1,806,boundary_refine,200,91.7902,91.765,93.2761,93.3509,91.8513,91.8234,93.3371,93.4096
+dinov2_small,small,single_batch,[807],1,807,boundary_refine,200,91.8961,91.0862,93.4815,93.6013,91.9569,91.1466,93.5395,93.6672
+dinov2_small,small,single_batch,[808],1,808,boundary_refine,200,92.1779,91.8456,93.6885,93.8244,92.2391,91.9075,93.7442,93.8784
+dinov2_small,small,single_batch,[810],1,810,boundary_refine,200,93.0598,93.4825,94.4907,94.6035,93.1237,93.5379,94.5587,94.6685
+dinov2_small,small,single_batch,[811],1,811,boundary_refine,200,101.7234,97.6209,126.0949,142.14,101.8713,97.7133,126.2598,142.2334
+dinov2_small,small,single_batch,[812],1,812,boundary_refine,200,97.8364,95.3153,110.2925,130.5197,105.886,95.4844,120.5562,371.7572
+dinov2_small,small,single_batch,[814],1,814,boundary_refine,200,94.2194,94.4635,95.138,95.9594,94.2802,94.5239,95.1937,96.1109
+dinov2_small,small,single_batch,[815],1,815,boundary_refine,200,94.3338,94.6544,95.1558,95.3396,94.3972,94.7157,95.2119,95.3973
+dinov2_small,small,single_batch,[818],1,818,boundary_refine,200,94.2778,94.5284,95.4116,96.0489,94.3426,94.5941,95.4837,96.1266
+dinov2_small,small,single_batch,[819],1,819,boundary_refine,200,94.1661,94.4445,94.9257,95.1101,94.2299,94.5048,94.9824,95.2425
+dinov2_small,small,single_batch,[822],1,822,verified_high_repeat,600,98.4357,94.8777,111.1631,114.4774,98.5012,94.9402,111.2186,114.5313
+dinov2_small,small,single_batch,[1024],1,1024,coarse,200,122.3417,122.672,123.4216,123.7178,122.4048,122.7343,123.5133,123.9015
